@@ -30,8 +30,11 @@ import {ERC7540} from "./ERC7540.sol";
  * until that epoch is fulfilled (see {_fulfillDeposit}).
  *
  * NOTE: Each claim converts at the epoch's remaining `totalShares / totalAssets` ratio and rounds
- * down, against the claimant. The rounding loss (less than 1 share unit per claim) stays in the
- * epoch and goes to the controllers who claim later; the last claimant receives the exact remainder.
+ * against the claimant: {deposit} rounds the shares received down, and a partial {mint} rounds the
+ * assets consumed up. A {deposit} claim therefore loses less than 1 share unit, while a partial {mint}
+ * claim loses less than 1 asset unit, which is worth up to `totalShares / totalAssets` share units. The
+ * rounding loss stays in the epoch and goes to the controllers who claim later; the last claimant
+ * receives the exact remainder.
  * With very small amounts the loss can be the whole claim: if an epoch settles 3 assets for 2 shares
  * across 3 controllers who requested 1 asset each, the first to claim receives 0 shares and the other
  * two receive 1 share each. With realistic token decimals the loss is negligible. Unlike the ERC-4626

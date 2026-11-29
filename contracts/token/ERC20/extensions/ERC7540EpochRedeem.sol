@@ -30,8 +30,11 @@ import {ERC7540} from "./ERC7540.sol";
  * until that epoch is fulfilled (see {_fulfillRedeem}).
  *
  * NOTE: Each claim converts at the epoch's remaining `totalAssets / totalShares` ratio and rounds
- * down, against the claimant. The rounding loss (less than 1 asset unit per claim) stays in the
- * epoch and goes to the controllers who claim later; the last claimant receives the exact remainder.
+ * against the claimant: {redeem} rounds the assets received down, and a partial {withdraw} rounds the
+ * shares burned up. A {redeem} claim therefore loses less than 1 asset unit, while a partial {withdraw}
+ * claim loses less than 1 share unit, which is worth up to `totalAssets / totalShares` asset units. The
+ * rounding loss stays in the epoch and goes to the controllers who claim later; the last claimant
+ * receives the exact remainder.
  * With very small amounts the loss can be the whole claim: if an epoch settles 3 shares for 2 assets
  * across 3 controllers who requested 1 share each, the first to claim receives 0 assets and the other
  * two receive 1 asset each. With realistic token decimals the loss is negligible. Unlike the ERC-4626
