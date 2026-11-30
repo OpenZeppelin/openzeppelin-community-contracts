@@ -34,7 +34,8 @@ import {ERC7540} from "./ERC7540.sol";
  * assets consumed up. A {deposit} claim therefore loses less than 1 share unit, while a partial {mint}
  * claim loses less than 1 asset unit, which is worth up to `totalShares / totalAssets` share units. The
  * rounding loss stays in the epoch and goes to the controllers who claim later; the last claimant
- * receives the exact remainder.
+ * receives the exact remainder. If a partial {mint} rounds up to the last assets of the epoch while shares
+ * remain, those shares can no longer be claimed and are released to the vault (see {_consumeClaimableMint}).
  * With very small amounts the loss can be the whole claim: if an epoch settles 3 assets for 2 shares
  * across 3 controllers who requested 1 asset each, the first to claim receives 0 shares and the other
  * two receive 1 share each. With realistic token decimals the loss is negligible. Unlike the ERC-4626
