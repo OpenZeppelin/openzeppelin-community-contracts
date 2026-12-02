@@ -40,7 +40,7 @@ import {EnumerableSetExtended} from "./EnumerableSetExtended.sol";
  * array of EnumerableMap.
  * ====
  *
- * NOTE: Extensions of openzeppelin/contracts/utils/struct/EnumerableMap.sol.
+ * NOTE: Extensions of openzeppelin/contracts/utils/structs/EnumerableMap.sol.
  */
 library EnumerableMapExtended {
     using EnumerableSet for *;
@@ -65,7 +65,7 @@ library EnumerableMapExtended {
      * Returns true if the key was added to the map, that is if it was not
      * already present.
      */
-    function set(<%= name %> storage map, <%= key.typeLoc %> key, <%= value.typeLoc %> value) internal returns (bool) {
+    function set(<%= name %> storage map, <%= key.type %> <%= key.location %> key, <%= value.type %> <%= value.location %> value) internal returns (bool) {
         map._values[key] = value;
         return map._keys.add(key);
     }
@@ -75,7 +75,7 @@ library EnumerableMapExtended {
      *
      * Returns true if the key was removed from the map, that is if it was present.
      */
-    function remove(<%= name %> storage map, <%= key.typeLoc %> key) internal returns (bool) {
+    function remove(<%= name %> storage map, <%= key.type %> <%= key.location %> key) internal returns (bool) {
         delete map._values[key];
         return map._keys.remove(key);
     }
@@ -95,7 +95,7 @@ library EnumerableMapExtended {
      *
      * - `index` must be strictly less than {length}.
      */
-    function removeAt(<%= name %> storage map, uint256 index) internal returns (<%= key.typeLoc %> key, <%= value.typeLoc %> value) {
+    function removeAt(<%= name %> storage map, uint256 index) internal returns (<%= key.type %> <%= key.location %> key, <%= value.type %> <%= value.location %> value) {
         key = map._keys.removeAt(index);
         value = map._values[key];
         delete map._values[key];
@@ -110,7 +110,7 @@ library EnumerableMapExtended {
     function clear(<%= name %> storage map) internal {
         uint256 len = length(map);
         for (uint256 i = 0; i < len; ++i) {
-            delete map._values[map._keys.at(i)];
+            delete map._values[map._keys.pos(i)];
         }
         map._keys.clear();
     }
@@ -118,7 +118,7 @@ library EnumerableMapExtended {
     /**
      * @dev Returns true if the key is in the map. O(1).
      */
-    function contains(<%= name %> storage map, <%= key.typeLoc %> key) internal view returns (bool) {
+    function contains(<%= name %> storage map, <%= key.type %> <%= key.location %> key) internal view returns (bool) {
         return map._keys.contains(key);
     }
 
@@ -138,25 +138,46 @@ library EnumerableMapExtended {
      * Requirements:
      *
      * - `index` must be strictly less than {length}.
+     *
+     * IMPORTANT: Deprecated. This function's name clashes with a keyword scheduled for inclusion in Solidity. Developers
+     * should use {pos} instead.
      */
     function at(
         <%= name %> storage map,
         uint256 index
-    ) internal view returns (<%= key.typeLoc %> key, <%= value.typeLoc %> value) {
-        key = map._keys.at(index);
+    ) internal view returns (<%= key.type %> <%= key.location %> key, <%= value.type %> <%= value.location %> value) {
+        return pos(map, index);
+    }
+
+    /**
+     * @dev Returns the element stored at position `index` in the map. O(1).
+     * Note that there are no guarantees on the ordering of values inside the
+     * array, and it may change when more values are added or removed.
+     *
+     * Requirements:
+     *
+     * - `index` must be strictly less than {length}.
+     *
+     * Replacement of the deprecated {at} function.
+     */
+    function pos(
+        <%= name %> storage map,
+        uint256 index
+    ) internal view returns (<%= key.type %> <%= key.location %> key, <%= value.type %> <%= value.location %> value) {
+        key = map._keys.pos(index);
         value = map._values[key];
     }
 
     /**
-     * @dev Tries to returns the value associated with `key`. O(1).
+     * @dev Tries to return the value associated with `key`. O(1).
      * Does not revert if `key` is not in the map.
      */
     function tryGet(
         <%= name %> storage map,
-        <%= key.typeLoc %> key
-    ) internal view returns (bool exists, <%= value.typeLoc %> value) {
+        <%= key.type %> <%= key.location %> key
+    ) internal view returns (bool exists, <%= value.type %> <%= value.location %> value) {
         value = map._values[key];
-        exists = <%= value.memory ? 'bytes(value).length != 0' : `value != ${value.type}(0)` %> || contains(map, key);
+        exists = <%= value.size ? `value != ${value.type}(0)` : 'bytes(value).length != 0' %> || contains(map, key);
     }
 
     /**
@@ -166,7 +187,7 @@ library EnumerableMapExtended {
      *
      * - `key` must be in the map.
      */
-    function get(<%= name %> storage map, <%= key.typeLoc %> key) internal view returns (<%= value.typeLoc %> value) {
+    function get(<%= name %> storage map, <%= key.type %> <%= key.location %> key) internal view returns (<%= value.type %> <%= value.location %> value) {
         bool exists;
         (exists, value) = tryGet(map, key);
         if (!exists) {

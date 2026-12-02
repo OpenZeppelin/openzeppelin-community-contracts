@@ -23,7 +23,7 @@ async function fixture() {
         value,
         values: Array.from(
           { length: 3 },
-          value.size ? () => Array.from({ length: value.size }, randomOf(value.base)) : randomOf(value.type),
+          value.length ? () => Array.from({ length: value.length }, randomOf(value.base)) : randomOf(value.type),
         ),
         methods: mapValues(
           {

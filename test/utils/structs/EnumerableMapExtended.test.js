@@ -48,7 +48,7 @@ async function fixture() {
           setReturn: `return$set_EnumerableMapExtended_${name}_${key.type}_${value.type}`,
           removeReturn: `return$remove_EnumerableMapExtended_${name}_${key.type}`,
         },
-        error: key.memory || value.memory ? `EnumerableMapNonexistent${key.name}Key` : `EnumerableMapNonexistentKey`,
+        error: key.size && value.size ? `EnumerableMapNonexistentKey` : `EnumerableMapNonexistent${key.name}Key`,
       },
     ]),
   );

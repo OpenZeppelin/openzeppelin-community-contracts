@@ -183,8 +183,27 @@ library EnumerableSetExtended {
      * Requirements:
      *
      * - `index` must be strictly less than {length}.
+     *
+     * IMPORTANT: Deprecated. This function's name clashes with a keyword scheduled for inclusion in Solidity. Developers
+     * should use {pos} instead.
      */
     function at(Bytes32x2Set storage self, uint256 index) internal view returns (bytes32[2] memory) {
+        return pos(self, index);
+    }
+
+    /**
+     * @dev Returns the value stored at position `index` in the set. O(1).
+     *
+     * Note that there are no guarantees on the ordering of values inside the
+     * array, and it may change when more values are added or removed.
+     *
+     * Requirements:
+     *
+     * - `index` must be strictly less than {length}.
+     *
+     * Replacement of the deprecated {at} function.
+     */
+    function pos(Bytes32x2Set storage self, uint256 index) internal view returns (bytes32[2] memory) {
         return self._values[index];
     }
 
