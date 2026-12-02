@@ -3,7 +3,7 @@ import { mapValues } from '@openzeppelin/contracts/test/helpers/iterate';
 import * as random from '@openzeppelin/contracts/test/helpers/random';
 import { shouldBehaveLikeSet } from '@openzeppelin/contracts/test/utils/structs/EnumerableSet.behavior';
 
-import { SET_TYPES } from '../../../scripts/generate/templates/Enumerable.opts';
+import { SET_TYPES } from '../../../scripts/generate/data.js';
 
 const {
   ethers,
@@ -23,7 +23,7 @@ async function fixture() {
         value,
         values: Array.from(
           { length: 3 },
-          value.size ? () => Array.from({ length: value.size }, randomOf(value.base)) : randomOf(value.type),
+          value.length ? () => Array.from({ length: value.length }, randomOf(value.base)) : randomOf(value.type),
         ),
         methods: mapValues(
           {

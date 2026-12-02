@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// This file was procedurally generated from scripts/generate/templates/EnumerableMapExtended.js.
+// This file was procedurally generated from scripts/generate/templates/EnumerableMapExtended.sol.eta.
 
 pragma solidity ^0.8.31;
 
@@ -43,7 +43,7 @@ import {EnumerableSetExtended} from "./EnumerableSetExtended.sol";
  * array of EnumerableMap.
  * ====
  *
- * NOTE: Extensions of openzeppelin/contracts/utils/struct/EnumerableMap.sol.
+ * NOTE: Extensions of openzeppelin/contracts/utils/structs/EnumerableMap.sol.
  */
 library EnumerableMapExtended {
     using EnumerableSet for *;
@@ -112,7 +112,7 @@ library EnumerableMapExtended {
     function clear(BytesToUintMap storage map) internal {
         uint256 len = length(map);
         for (uint256 i = 0; i < len; ++i) {
-            delete map._values[map._keys.at(i)];
+            delete map._values[map._keys.pos(i)];
         }
         map._keys.clear();
     }
@@ -140,14 +140,32 @@ library EnumerableMapExtended {
      * Requirements:
      *
      * - `index` must be strictly less than {length}.
+     *
+     * IMPORTANT: Deprecated. This function's name clashes with a keyword scheduled for inclusion in Solidity. Developers
+     * should use {pos} instead.
      */
     function at(BytesToUintMap storage map, uint256 index) internal view returns (bytes memory key, uint256 value) {
-        key = map._keys.at(index);
+        return pos(map, index);
+    }
+
+    /**
+     * @dev Returns the element stored at position `index` in the map. O(1).
+     * Note that there are no guarantees on the ordering of values inside the
+     * array, and it may change when more values are added or removed.
+     *
+     * Requirements:
+     *
+     * - `index` must be strictly less than {length}.
+     *
+     * Replacement of the deprecated {at} function.
+     */
+    function pos(BytesToUintMap storage map, uint256 index) internal view returns (bytes memory key, uint256 value) {
+        key = map._keys.pos(index);
         value = map._values[key];
     }
 
     /**
-     * @dev Tries to returns the value associated with `key`. O(1).
+     * @dev Tries to return the value associated with `key`. O(1).
      * Does not revert if `key` is not in the map.
      */
     function tryGet(BytesToUintMap storage map, bytes memory key) internal view returns (bool exists, uint256 value) {
@@ -260,7 +278,7 @@ library EnumerableMapExtended {
     function clear(StringToStringMap storage map) internal {
         uint256 len = length(map);
         for (uint256 i = 0; i < len; ++i) {
-            delete map._values[map._keys.at(i)];
+            delete map._values[map._keys.pos(i)];
         }
         map._keys.clear();
     }
@@ -288,17 +306,38 @@ library EnumerableMapExtended {
      * Requirements:
      *
      * - `index` must be strictly less than {length}.
+     *
+     * IMPORTANT: Deprecated. This function's name clashes with a keyword scheduled for inclusion in Solidity. Developers
+     * should use {pos} instead.
      */
     function at(
         StringToStringMap storage map,
         uint256 index
     ) internal view returns (string memory key, string memory value) {
-        key = map._keys.at(index);
+        return pos(map, index);
+    }
+
+    /**
+     * @dev Returns the element stored at position `index` in the map. O(1).
+     * Note that there are no guarantees on the ordering of values inside the
+     * array, and it may change when more values are added or removed.
+     *
+     * Requirements:
+     *
+     * - `index` must be strictly less than {length}.
+     *
+     * Replacement of the deprecated {at} function.
+     */
+    function pos(
+        StringToStringMap storage map,
+        uint256 index
+    ) internal view returns (string memory key, string memory value) {
+        key = map._keys.pos(index);
         value = map._values[key];
     }
 
     /**
-     * @dev Tries to returns the value associated with `key`. O(1).
+     * @dev Tries to return the value associated with `key`. O(1).
      * Does not revert if `key` is not in the map.
      */
     function tryGet(
