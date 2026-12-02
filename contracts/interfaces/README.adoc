@@ -9,8 +9,8 @@ These interfaces are available as `.sol` files. These are useful to interact wit
 
 - {IERC7786Attributes}: Standard attributes for ERC-7786 cross-chain messaging.
 - {IERC7913SignatureVerifier}
-- {IERC7943}: ERC-20 based interface for RWA tokens with account restrictions, asset freezing, and forced transfers.
-- {IERC7969} (`IDKIMRegistry`): Onchain DKIM public key registry interface for email-based authentication.
+- {IERC7943Fungible}, {IERC7943MultiToken}, {IERC7943NonFungible}: ERC-7943 interfaces for RWA tokens with account restrictions, asset freezing, and forced transfers.
+- {IDKIMRegistry}: Onchain DKIM public key registry interface (ERC-7969) for email-based authentication.
 
 == Detailed ABI
 
@@ -18,6 +18,10 @@ These interfaces are available as `.sol` files. These are useful to interact wit
 
 {{IERC7913SignatureVerifier}}
 
-{{IERC7943}}
+{{IERC7943Fungible}}
 
-{{IERC7969}}
+{{IERC7943MultiToken}}
+
+{{IERC7943NonFungible}}
+
+{{IDKIMRegistry}}
