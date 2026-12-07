@@ -18,8 +18,6 @@ import {AxelarGatewayAdapter} from "@openzeppelin/community-contracts/crosschain
 import {ERC7786Attributes} from "@openzeppelin/community-contracts/crosschain/utils/ERC7786Attributes.sol";
 import {WormholeGatewayAdapter} from "@openzeppelin/community-contracts/crosschain/wormhole/WormholeGatewayAdapter.sol";
 import {TimelockControllerEnumerable} from "@openzeppelin/community-contracts/governance/TimelockControllerEnumerable.sol";
-import {IERC7540Operator, IERC7540Deposit, IERC7540Redeem, IERC7540} from "@openzeppelin/community-contracts/interfaces/IERC7540.sol";
-import {IERC7575, IERC7575Share} from "@openzeppelin/community-contracts/interfaces/IERC7575.sol";
 import {IERC7786Attributes} from "@openzeppelin/community-contracts/interfaces/IERC7786Attributes.sol";
 import {IERC7943Fungible, IERC7943NonFungible, IERC7943MultiToken} from "@openzeppelin/community-contracts/interfaces/IERC7943.sol";
 import {IDKIMRegistry} from "@openzeppelin/community-contracts/interfaces/IERC7969.sol";
@@ -49,12 +47,6 @@ import {ECDSAOwnedDKIMRegistry, AccessManager, UpgradeableBeacon, ERC721, ERC721
 import {ERC20CollateralMock} from "@openzeppelin/community-contracts/mocks/token/ERC20CollateralMock.sol";
 import {ERC20CustodianMock} from "@openzeppelin/community-contracts/mocks/token/ERC20CustodianMock.sol";
 import {ERC20uRWAMock} from "@openzeppelin/community-contracts/mocks/token/ERC20uRWAMock.sol";
-import {ERC7540AdminMock} from "@openzeppelin/community-contracts/mocks/token/ERC7540AdminMock.sol";
-import {ERC7540DelayMock, ERC7540DelayShareOriginMock, ERC7540DelayShareDestinationMock} from "@openzeppelin/community-contracts/mocks/token/ERC7540DelayMock.sol";
-import {ERC7540EpochMock} from "@openzeppelin/community-contracts/mocks/token/ERC7540EpochMock.sol";
-import {ERC7540SyncDepositMock} from "@openzeppelin/community-contracts/mocks/token/ERC7540SyncDepositMock.sol";
-import {ERC7540SyncMock} from "@openzeppelin/community-contracts/mocks/token/ERC7540SyncMock.sol";
-import {ERC7540SyncRedeemMock} from "@openzeppelin/community-contracts/mocks/token/ERC7540SyncRedeemMock.sol";
 import {ZKEmailGroth16VerifierMock} from "@openzeppelin/community-contracts/mocks/utils/cryptography/ZKEmailGroth16VerifierMock.sol";
 import {HybridProxy} from "@openzeppelin/community-contracts/proxy/HybridProxy.sol";
 import {ERC20Allowlist} from "@openzeppelin/community-contracts/token/ERC20/extensions/ERC20Allowlist.sol";
@@ -65,15 +57,6 @@ import {ERC20Freezable} from "@openzeppelin/community-contracts/token/ERC20/exte
 import {ERC20Restricted} from "@openzeppelin/community-contracts/token/ERC20/extensions/ERC20Restricted.sol";
 import {ERC20uRWA} from "@openzeppelin/community-contracts/token/ERC20/extensions/ERC20uRWA.sol";
 import {ERC4626Fees} from "@openzeppelin/community-contracts/token/ERC20/extensions/ERC4626Fees.sol";
-import {ERC7540} from "@openzeppelin/community-contracts/token/ERC20/extensions/ERC7540.sol";
-import {ERC7540AdminDeposit} from "@openzeppelin/community-contracts/token/ERC20/extensions/ERC7540AdminDeposit.sol";
-import {ERC7540AdminRedeem} from "@openzeppelin/community-contracts/token/ERC20/extensions/ERC7540AdminRedeem.sol";
-import {ERC7540DelayDeposit} from "@openzeppelin/community-contracts/token/ERC20/extensions/ERC7540DelayDeposit.sol";
-import {ERC7540DelayRedeem} from "@openzeppelin/community-contracts/token/ERC20/extensions/ERC7540DelayRedeem.sol";
-import {ERC7540EpochDeposit} from "@openzeppelin/community-contracts/token/ERC20/extensions/ERC7540EpochDeposit.sol";
-import {ERC7540EpochRedeem} from "@openzeppelin/community-contracts/token/ERC20/extensions/ERC7540EpochRedeem.sol";
-import {ERC7540SyncDeposit} from "@openzeppelin/community-contracts/token/ERC20/extensions/ERC7540SyncDeposit.sol";
-import {ERC7540SyncRedeem} from "@openzeppelin/community-contracts/token/ERC20/extensions/ERC7540SyncRedeem.sol";
 import {OnTokenTransferAdapter} from "@openzeppelin/community-contracts/token/OnTokenTransferAdapter.sol";
 import {Masks} from "@openzeppelin/community-contracts/utils/Masks.sol";
 import {DKIMRegistry} from "@openzeppelin/community-contracts/utils/cryptography/DKIMRegistry.sol";
