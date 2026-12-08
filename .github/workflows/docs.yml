@@ -21,6 +21,4 @@ jobs:
         env:
           # Publish the docs from master (the script defaults to release branches).
           DOCS_SOURCE_BRANCH_REGEX: '^master$'
-          # Skip the git hooks when committing the docs.
-          HUSKY: 0
       - run: git push --all origin
