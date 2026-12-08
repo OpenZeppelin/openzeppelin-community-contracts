@@ -1,0 +1,12 @@
+= Finance
+
+[.readme-notice]
+NOTE: This document is better viewed at https://docs.openzeppelin.com/community-contracts/finance
+
+This directory includes extensions for financial contracts from `@openzeppelin/contracts`.
+
+* {VestingWalletRevocable}: Extension of OpenZeppelin's VestingWallet that allows the owner to revoke the vesting schedule, returning the unvested assets to the owner while the vested assets remain claimable.
+
+== Vesting
+
+{{VestingWalletRevocable}}

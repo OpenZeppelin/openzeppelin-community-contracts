@@ -1,3 +1,7 @@
+## 08-12-2026
+
+- `VestingWalletRevocable`: Add an extension of `VestingWallet` that allows the owner to revoke the vesting schedule, returning the unvested assets to the owner while the vested assets remain claimable. Once revoked, the schedule is frozen at the revocation time and cannot be reinstated.
+
 ## 17-11-2026
 
 - Remove `IERC7540`, `IERC7575`, `ERC7540`, `ERC7540AdminDeposit`, `ERC7540AdminRedeem`, `ERC7540DelayDeposit`, `ERC7540DelayRedeem`, `ERC7540EpochDeposit`, `ERC7540EpochRedeem`, `ERC7540SyncDeposit` and `ERC7540SyncRedeem`. These contracts were migrated to `@openzeppelin/contracts` (OpenZeppelin/openzeppelin-contracts#6847).
