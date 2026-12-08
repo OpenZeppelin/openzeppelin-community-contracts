@@ -1,7 +1,7 @@
 = Finance
 
 [.readme-notice]
-NOTE: This document is better viewed at https://docs.openzeppelin.com/community-contracts/finance
+NOTE: This document is better viewed at https://docs.openzeppelin.com/community-contracts/api/finance
 
 This directory includes extensions for financial contracts from `@openzeppelin/contracts`.
 
