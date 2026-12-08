@@ -18,4 +18,6 @@ jobs:
         uses: ./.github/actions/setup
       - run: bash scripts/git-user-config.sh
       - run: node scripts/update-docs-branch.js
+        env:
+          DOCS_SOURCE_BRANCH_REGEX: '^master$'
       - run: git push --all origin
