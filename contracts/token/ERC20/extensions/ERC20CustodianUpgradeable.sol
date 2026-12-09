@@ -97,7 +97,7 @@ abstract contract ERC20CustodianUpgradeable is Initializable, ERC20Upgradeable {
      *
      * - The user must have sufficient unfrozen balance.
      */
-    function freeze(address user, uint256 amount) external virtual onlyCustodian {
+    function freeze(address user, uint256 amount) public virtual onlyCustodian {
         ERC20CustodianStorage storage $ = _getERC20CustodianStorage();
         if (availableBalance(user) < amount) revert ERC20InsufficientUnfrozenBalance(user);
         $._frozen[user] = amount;

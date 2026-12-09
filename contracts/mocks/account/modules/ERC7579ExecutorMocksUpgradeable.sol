@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 
-pragma solidity ^0.8.27;
+pragma solidity ^0.8.31;
 
 import {ERC7579ExecutorUpgradeable} from "../../../account/modules/ERC7579ExecutorUpgradeable.sol";
 import {ERC7579DelayedExecutorUpgradeable} from "../../../account/modules/ERC7579DelayedExecutorUpgradeable.sol";

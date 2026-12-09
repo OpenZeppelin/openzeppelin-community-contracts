@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: MIT
-pragma solidity ^0.8.26;
+pragma solidity ^0.8.31;
 
-import {IERC7943Fungible} from "@openzeppelin/community-contracts/interfaces/IERC7943.sol";
 import {ERC20Upgradeable} from "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol";
 import {ERC165Upgradeable} from "@openzeppelin/contracts-upgradeable/utils/introspection/ERC165Upgradeable.sol";
 import {IERC165} from "@openzeppelin/contracts/utils/introspection/IERC165.sol";
 import {TransientSlot} from "@openzeppelin/contracts/utils/TransientSlot.sol";
+import {IERC7943Fungible} from "@openzeppelin/community-contracts/interfaces/IERC7943.sol";
 import {ERC20FreezableUpgradeable} from "./ERC20FreezableUpgradeable.sol";
 import {ERC20RestrictedUpgradeable} from "./ERC20RestrictedUpgradeable.sol";
 import {Initializable} from "@openzeppelin/contracts/proxy/utils/Initializable.sol";
@@ -69,7 +69,7 @@ abstract contract ERC20uRWAUpgradeable is Initializable, ERC20Upgradeable, ERC16
      * checks to the internal {_update} function, which enforces {canSend}, {canReceive} and the
      * unfrozen balance directly. Consider overriding {_update} accordingly to keep both in sync.
      */
-    function canTransfer(address from, address to, uint256 amount) external view virtual returns (bool) {
+    function canTransfer(address from, address to, uint256 amount) public view virtual returns (bool) {
         return canSend(from) && canReceive(to) && (amount > balanceOf(from) || amount <= available(from));
     }
 

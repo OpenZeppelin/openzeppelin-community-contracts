@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 
-pragma solidity ^0.8.27;
+pragma solidity ^0.8.31;
 
 import {EIP712Upgradeable} from "@openzeppelin/contracts-upgradeable/utils/cryptography/EIP712Upgradeable.sol";
 import {ERC7579ExecutorUpgradeable} from "../../../account/modules/ERC7579ExecutorUpgradeable.sol";
@@ -9,13 +9,12 @@ import {ERC7579MultisigUpgradeable} from "../../../account/modules/ERC7579Multis
 import {ERC7579MultisigWeightedUpgradeable} from "../../../account/modules/ERC7579MultisigWeightedUpgradeable.sol";
 import {ERC7579MultisigConfirmationUpgradeable} from "../../../account/modules/ERC7579MultisigConfirmationUpgradeable.sol";
 import {ERC7579MultisigStorageUpgradeable} from "../../../account/modules/ERC7579MultisigStorageUpgradeable.sol";
-import {MODULE_TYPE_EXECUTOR, IERC7579Hook} from "@openzeppelin/contracts/interfaces/draft-IERC7579.sol";
-import {Mode} from "@openzeppelin/contracts/account/utils/draft-ERC7579Utils.sol";
 import {Initializable} from "@openzeppelin/contracts/proxy/utils/Initializable.sol";
 
 abstract contract ERC7579MultisigExecutorMockUpgradeable is Initializable, EIP712Upgradeable, ERC7579ExecutorUpgradeable, ERC7579MultisigUpgradeable {
-    bytes32 private constant EXECUTE_OPERATION =
-        keccak256("ExecuteOperation(address account,bytes32 mode,bytes executionCalldata,bytes32 salt)");
+    bytes32 private constant EXECUTE_OPERATION = keccak256(
+        "ExecuteOperation(address account,bytes32 mode,bytes executionCalldata,bytes32 salt)"
+    );
 
     function __ERC7579MultisigExecutorMock_init() internal onlyInitializing {
     }
@@ -51,8 +50,9 @@ abstract contract ERC7579MultisigExecutorMockUpgradeable is Initializable, EIP71
 }
 
 abstract contract ERC7579MultisigWeightedExecutorMockUpgradeable is Initializable, EIP712Upgradeable, ERC7579ExecutorUpgradeable, ERC7579MultisigWeightedUpgradeable {
-    bytes32 private constant EXECUTE_OPERATION =
-        keccak256("ExecuteOperation(address account,bytes32 mode,bytes executionCalldata,bytes32 salt)");
+    bytes32 private constant EXECUTE_OPERATION = keccak256(
+        "ExecuteOperation(address account,bytes32 mode,bytes executionCalldata,bytes32 salt)"
+    );
 
     function __ERC7579MultisigWeightedExecutorMock_init() internal onlyInitializing {
     }
@@ -88,8 +88,9 @@ abstract contract ERC7579MultisigWeightedExecutorMockUpgradeable is Initializabl
 }
 
 abstract contract ERC7579MultisigConfirmationExecutorMockUpgradeable is Initializable, ERC7579ExecutorUpgradeable, ERC7579MultisigConfirmationUpgradeable {
-    bytes32 private constant EXECUTE_OPERATION =
-        keccak256("ExecuteOperation(address account,bytes32 mode,bytes executionCalldata,bytes32 salt)");
+    bytes32 private constant EXECUTE_OPERATION = keccak256(
+        "ExecuteOperation(address account,bytes32 mode,bytes executionCalldata,bytes32 salt)"
+    );
 
     function __ERC7579MultisigConfirmationExecutorMock_init() internal onlyInitializing {
     }
@@ -125,8 +126,9 @@ abstract contract ERC7579MultisigConfirmationExecutorMockUpgradeable is Initiali
 }
 
 abstract contract ERC7579MultisigStorageExecutorMockUpgradeable is Initializable, EIP712Upgradeable, ERC7579ExecutorUpgradeable, ERC7579MultisigStorageUpgradeable {
-    bytes32 private constant EXECUTE_OPERATION =
-        keccak256("ExecuteOperation(address account,bytes32 mode,bytes executionCalldata,bytes32 salt)");
+    bytes32 private constant EXECUTE_OPERATION = keccak256(
+        "ExecuteOperation(address account,bytes32 mode,bytes executionCalldata,bytes32 salt)"
+    );
 
     function __ERC7579MultisigStorageExecutorMock_init() internal onlyInitializing {
     }

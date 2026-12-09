@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
-pragma solidity ^0.8.27;
+pragma solidity ^0.8.31;
 
-import {SignatureChecker} from "@openzeppelin/contracts/utils/cryptography/SignatureChecker.sol";
 import {EIP712Upgradeable} from "@openzeppelin/contracts-upgradeable/utils/cryptography/EIP712Upgradeable.sol";
+import {SignatureChecker} from "@openzeppelin/contracts/utils/cryptography/SignatureChecker.sol";
 import {ERC7579MultisigUpgradeable} from "./ERC7579MultisigUpgradeable.sol";
 import {Initializable} from "@openzeppelin/contracts/proxy/utils/Initializable.sol";
 
@@ -18,8 +18,9 @@ import {Initializable} from "@openzeppelin/contracts/proxy/utils/Initializable.s
  * explicitly agreed to their roles.
  */
 abstract contract ERC7579MultisigConfirmationUpgradeable is Initializable, ERC7579MultisigUpgradeable, EIP712Upgradeable {
-    bytes32 private constant MULTISIG_CONFIRMATION =
-        keccak256("MultisigConfirmation(address account,address module,uint256 deadline)");
+    bytes32 private constant MULTISIG_CONFIRMATION = keccak256(
+        "MultisigConfirmation(address account,address module,uint256 deadline)"
+    );
 
     /// @dev Error thrown when a `signer`'s confirmation signature is invalid
     error ERC7579MultisigInvalidConfirmationSignature(bytes signer);

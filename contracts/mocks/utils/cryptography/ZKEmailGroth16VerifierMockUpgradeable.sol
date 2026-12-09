@@ -12,10 +12,10 @@ contract ZKEmailGroth16VerifierMockUpgradeable is Initializable, IGroth16Verifie
     function __ZKEmailGroth16VerifierMock_init_unchained() internal onlyInitializing {
     }
     function verifyProof(
-        uint[2] calldata _pA,
-        uint[2][2] calldata _pB,
-        uint[2] calldata _pC,
-        uint[34] calldata /* _pubSignals */
+        uint256[2] calldata _pA,
+        uint256[2][2] calldata _pB,
+        uint256[2] calldata _pC,
+        uint256[34] calldata /* _pubSignals */
     ) public pure returns (bool) {
         return
             _pA[0] == 1 &&

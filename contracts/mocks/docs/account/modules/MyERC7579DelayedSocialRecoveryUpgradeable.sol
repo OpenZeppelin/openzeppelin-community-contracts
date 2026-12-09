@@ -1,6 +1,6 @@
 // contracts/MyERC7579DelayedSocialRecovery.sol
 // SPDX-License-Identifier: MIT
-pragma solidity ^0.8.27;
+pragma solidity ^0.8.31;
 
 import {EIP712Upgradeable} from "@openzeppelin/contracts-upgradeable/utils/cryptography/EIP712Upgradeable.sol";
 import {ERC7579ExecutorUpgradeable} from "../../../../account/modules/ERC7579ExecutorUpgradeable.sol";
@@ -11,8 +11,9 @@ import {ERC7579MultisigUpgradeable} from "../../../../account/modules/ERC7579Mul
 import {Initializable} from "@openzeppelin/contracts/proxy/utils/Initializable.sol";
 
 abstract contract MyERC7579DelayedSocialRecoveryUpgradeable is Initializable, EIP712Upgradeable, ERC7579DelayedExecutorUpgradeable, ERC7579MultisigUpgradeable {
-    bytes32 private constant RECOVER_TYPEHASH =
-        keccak256("Recover(address account,bytes32 salt,bytes32 mode,bytes executionCalldata)");
+    bytes32 private constant RECOVER_TYPEHASH = keccak256(
+        "Recover(address account,bytes32 salt,bytes32 mode,bytes executionCalldata)"
+    );
 
     function __MyERC7579DelayedSocialRecovery_init() internal onlyInitializing {
     }
