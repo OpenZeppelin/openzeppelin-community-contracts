@@ -1,5 +1,6 @@
 :github-icon: pass:[<svg class="icon"><use href="#github-icon"/></svg>]
 :IERC7786Attributes: pass:normal[xref:interfaces.adoc#IERC7786Attributes[`IERC7786Attributes`]]
+:xref-IERC7786Attributes-requestRelay-uint256-uint256-address-: xref:interfaces.adoc#IERC7786Attributes-requestRelay-uint256-uint256-address-
 = Interfaces
 
 [.readme-notice]
@@ -18,6 +19,8 @@ These interfaces are available as `.sol` files. These are useful to interact wit
 
 :requestRelay: pass:normal[xref:#IERC7786Attributes-requestRelay-uint256-uint256-address-[`++requestRelay++`]]
 
+:requestRelay-uint256-uint256-address: pass:normal[xref:#IERC7786Attributes-requestRelay-uint256-uint256-address-[`++requestRelay++`]]
+
 [.contract]
 [[IERC7786Attributes]]
 === `++IERC7786Attributes++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/interfaces/IERC7786Attributes.sol[{github-icon},role=heading-link]
@@ -32,7 +35,7 @@ Standard attributes for ERC-7786. These attributes may be standardized in differ
 [.contract-index]
 .Functions
 --
-* `++requestRelay(value, gasLimit, refundRecipient)++`
+* {xref-IERC7786Attributes-requestRelay-uint256-uint256-address-}[`++requestRelay(value, gasLimit, refundRecipient)++`]
 
 --
 

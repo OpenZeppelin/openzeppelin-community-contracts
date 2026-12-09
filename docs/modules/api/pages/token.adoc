@@ -8,12 +8,93 @@
 :ERC20Restricted: pass:normal[xref:token.adoc#ERC20Restricted[`ERC20Restricted`]]
 :ERC20uRWA: pass:normal[xref:token.adoc#ERC20uRWA[`ERC20uRWA`]]
 :ERC4626Fees: pass:normal[xref:token.adoc#ERC4626Fees[`ERC4626Fees`]]
+:xref-OnTokenTransferAdapter-onTokenTransfer-address-uint256-bytes-: xref:token.adoc#OnTokenTransferAdapter-onTokenTransfer-address-uint256-bytes-
 :ERC20Restricted: pass:normal[xref:token.adoc#ERC20Restricted[`ERC20Restricted`]]
+:xref-ERC20Allowlist-allowed-address-: xref:token.adoc#ERC20Allowlist-allowed-address-
+:xref-ERC20Allowlist-_allowUser-address-: xref:token.adoc#ERC20Allowlist-_allowUser-address-
+:xref-ERC20Allowlist-_disallowUser-address-: xref:token.adoc#ERC20Allowlist-_disallowUser-address-
+:xref-ERC20Allowlist-_update-address-address-uint256-: xref:token.adoc#ERC20Allowlist-_update-address-address-uint256-
+:xref-ERC20Allowlist-_approve-address-address-uint256-bool-: xref:token.adoc#ERC20Allowlist-_approve-address-address-uint256-bool-
+:xref-ERC20Allowlist-UserAllowed-address-: xref:token.adoc#ERC20Allowlist-UserAllowed-address-
+:xref-ERC20Allowlist-UserDisallowed-address-: xref:token.adoc#ERC20Allowlist-UserDisallowed-address-
+:xref-ERC20Allowlist-ERC20Disallowed-address-: xref:token.adoc#ERC20Allowlist-ERC20Disallowed-address-
 :ERC20Restricted: pass:normal[xref:token.adoc#ERC20Restricted[`ERC20Restricted`]]
+:xref-ERC20Blocklist-blocked-address-: xref:token.adoc#ERC20Blocklist-blocked-address-
+:xref-ERC20Blocklist-_blockUser-address-: xref:token.adoc#ERC20Blocklist-_blockUser-address-
+:xref-ERC20Blocklist-_unblockUser-address-: xref:token.adoc#ERC20Blocklist-_unblockUser-address-
+:xref-ERC20Blocklist-_update-address-address-uint256-: xref:token.adoc#ERC20Blocklist-_update-address-address-uint256-
+:xref-ERC20Blocklist-_approve-address-address-uint256-bool-: xref:token.adoc#ERC20Blocklist-_approve-address-address-uint256-bool-
+:xref-ERC20Blocklist-UserBlocked-address-: xref:token.adoc#ERC20Blocklist-UserBlocked-address-
+:xref-ERC20Blocklist-UserUnblocked-address-: xref:token.adoc#ERC20Blocklist-UserUnblocked-address-
+:xref-ERC20Blocklist-ERC20Blocked-address-: xref:token.adoc#ERC20Blocklist-ERC20Blocked-address-
+:xref-ERC20Collateral-constructor-uint48-: xref:token.adoc#ERC20Collateral-constructor-uint48-
+:xref-ERC20Collateral-liveness--: xref:token.adoc#ERC20Collateral-liveness--
+:xref-ERC20Collateral-clock--: xref:token.adoc#ERC20Collateral-clock--
+:xref-ERC20Collateral-CLOCK_MODE--: xref:token.adoc#ERC20Collateral-CLOCK_MODE--
+:xref-ERC20Collateral-collateral--: xref:token.adoc#ERC20Collateral-collateral--
+:xref-ERC20Collateral-_update-address-address-uint256-: xref:token.adoc#ERC20Collateral-_update-address-address-uint256-
+:xref-ERC20Collateral-ERC20ExceededSupply-uint256-uint256-: xref:token.adoc#ERC20Collateral-ERC20ExceededSupply-uint256-uint256-
+:xref-ERC20Collateral-ERC20ExpiredCollateral-uint48-uint48-: xref:token.adoc#ERC20Collateral-ERC20ExpiredCollateral-uint48-uint48-
 :ERC20Freezable: pass:normal[xref:token.adoc#ERC20Freezable[`ERC20Freezable`]]
+:xref-ERC20Custodian-onlyCustodian--: xref:token.adoc#ERC20Custodian-onlyCustodian--
+:xref-ERC20Custodian-frozen-address-: xref:token.adoc#ERC20Custodian-frozen-address-
+:xref-ERC20Custodian-freeze-address-uint256-: xref:token.adoc#ERC20Custodian-freeze-address-uint256-
+:xref-ERC20Custodian-availableBalance-address-: xref:token.adoc#ERC20Custodian-availableBalance-address-
+:xref-ERC20Custodian-_isCustodian-address-: xref:token.adoc#ERC20Custodian-_isCustodian-address-
+:xref-ERC20Custodian-_update-address-address-uint256-: xref:token.adoc#ERC20Custodian-_update-address-address-uint256-
+:xref-ERC20Custodian-TokensFrozen-address-uint256-: xref:token.adoc#ERC20Custodian-TokensFrozen-address-uint256-
+:xref-ERC20Custodian-TokensUnfrozen-address-uint256-: xref:token.adoc#ERC20Custodian-TokensUnfrozen-address-uint256-
+:xref-ERC20Custodian-ERC20InsufficientUnfrozenBalance-address-: xref:token.adoc#ERC20Custodian-ERC20InsufficientUnfrozenBalance-address-
+:xref-ERC20Custodian-ERC20InsufficientFrozenBalance-address-: xref:token.adoc#ERC20Custodian-ERC20InsufficientFrozenBalance-address-
+:xref-ERC20Custodian-ERC20NotCustodian--: xref:token.adoc#ERC20Custodian-ERC20NotCustodian--
+:xref-ERC20Freezable-frozen-address-: xref:token.adoc#ERC20Freezable-frozen-address-
+:xref-ERC20Freezable-available-address-: xref:token.adoc#ERC20Freezable-available-address-
+:xref-ERC20Freezable-_setFrozen-address-uint256-: xref:token.adoc#ERC20Freezable-_setFrozen-address-uint256-
+:xref-ERC20Freezable-_update-address-address-uint256-: xref:token.adoc#ERC20Freezable-_update-address-address-uint256-
+:xref-ERC20Freezable-ERC20InsufficientUnfrozenBalance-address-uint256-uint256-: xref:token.adoc#ERC20Freezable-ERC20InsufficientUnfrozenBalance-address-uint256-uint256-
+:xref-ERC20Restricted-getRestriction-address-: xref:token.adoc#ERC20Restricted-getRestriction-address-
+:xref-ERC20Restricted-canTransact-address-: xref:token.adoc#ERC20Restricted-canTransact-address-
+:xref-ERC20Restricted-_update-address-address-uint256-: xref:token.adoc#ERC20Restricted-_update-address-address-uint256-
+:xref-ERC20Restricted-_setRestriction-address-enum-ERC20Restricted-Restriction-: xref:token.adoc#ERC20Restricted-_setRestriction-address-enum-ERC20Restricted-Restriction-
+:xref-ERC20Restricted-_blockUser-address-: xref:token.adoc#ERC20Restricted-_blockUser-address-
+:xref-ERC20Restricted-_allowUser-address-: xref:token.adoc#ERC20Restricted-_allowUser-address-
+:xref-ERC20Restricted-_resetUser-address-: xref:token.adoc#ERC20Restricted-_resetUser-address-
+:xref-ERC20Restricted-_checkRestriction-address-: xref:token.adoc#ERC20Restricted-_checkRestriction-address-
+:xref-ERC20Restricted-UserRestrictionsUpdated-address-enum-ERC20Restricted-Restriction-: xref:token.adoc#ERC20Restricted-UserRestrictionsUpdated-address-enum-ERC20Restricted-Restriction-
+:xref-ERC20Restricted-ERC20UserRestricted-address-: xref:token.adoc#ERC20Restricted-ERC20UserRestricted-address-
 :ERC20Restricted: pass:normal[xref:token.adoc#ERC20Restricted[`ERC20Restricted`]]
 :ERC20Restricted-canTransact: pass:normal[xref:token.adoc#ERC20Restricted-canTransact-address-[`ERC20Restricted.canTransact`]]
 :ERC20Restricted-_update: pass:normal[xref:token.adoc#ERC20Restricted-_update-address-address-uint256-[`ERC20Restricted._update`]]
+:xref-ERC20uRWA-supportsInterface-bytes4-: xref:token.adoc#ERC20uRWA-supportsInterface-bytes4-
+:xref-ERC20uRWA-canSend-address-: xref:token.adoc#ERC20uRWA-canSend-address-
+:xref-ERC20uRWA-canReceive-address-: xref:token.adoc#ERC20uRWA-canReceive-address-
+:xref-ERC20uRWA-canTransfer-address-address-uint256-: xref:token.adoc#ERC20uRWA-canTransfer-address-address-uint256-
+:xref-ERC20uRWA-getFrozenTokens-address-: xref:token.adoc#ERC20uRWA-getFrozenTokens-address-
+:xref-ERC20uRWA-setFrozenTokens-address-uint256-: xref:token.adoc#ERC20uRWA-setFrozenTokens-address-uint256-
+:xref-ERC20uRWA-forcedTransfer-address-address-uint256-: xref:token.adoc#ERC20uRWA-forcedTransfer-address-address-uint256-
+:xref-ERC20uRWA-_update-address-address-uint256-: xref:token.adoc#ERC20uRWA-_update-address-address-uint256-
+:xref-ERC20uRWA-_checkRestriction-address-: xref:token.adoc#ERC20uRWA-_checkRestriction-address-
+:xref-ERC20uRWA-_isForcedTransfer--: xref:token.adoc#ERC20uRWA-_isForcedTransfer--
+:xref-ERC20uRWA-_checkEnforcer-address-address-uint256-: xref:token.adoc#ERC20uRWA-_checkEnforcer-address-address-uint256-
+:xref-ERC20uRWA-_checkFreezer-address-uint256-: xref:token.adoc#ERC20uRWA-_checkFreezer-address-uint256-
+:xref-ERC20Restricted-getRestriction-address-: xref:token.adoc#ERC20Restricted-getRestriction-address-
+:xref-ERC20Restricted-canTransact-address-: xref:token.adoc#ERC20Restricted-canTransact-address-
+:xref-ERC20Restricted-_setRestriction-address-enum-ERC20Restricted-Restriction-: xref:token.adoc#ERC20Restricted-_setRestriction-address-enum-ERC20Restricted-Restriction-
+:xref-ERC20Restricted-_blockUser-address-: xref:token.adoc#ERC20Restricted-_blockUser-address-
+:xref-ERC20Restricted-_allowUser-address-: xref:token.adoc#ERC20Restricted-_allowUser-address-
+:xref-ERC20Restricted-_resetUser-address-: xref:token.adoc#ERC20Restricted-_resetUser-address-
+:xref-ERC20Freezable-frozen-address-: xref:token.adoc#ERC20Freezable-frozen-address-
+:xref-ERC20Freezable-available-address-: xref:token.adoc#ERC20Freezable-available-address-
+:xref-ERC20Freezable-_setFrozen-address-uint256-: xref:token.adoc#ERC20Freezable-_setFrozen-address-uint256-
+:xref-IERC7943Fungible-ForcedTransfer-address-address-uint256-: xref:interfaces.adoc#IERC7943Fungible-ForcedTransfer-address-address-uint256-
+:xref-IERC7943Fungible-Frozen-address-uint256-: xref:interfaces.adoc#IERC7943Fungible-Frozen-address-uint256-
+:xref-ERC20Restricted-UserRestrictionsUpdated-address-enum-ERC20Restricted-Restriction-: xref:token.adoc#ERC20Restricted-UserRestrictionsUpdated-address-enum-ERC20Restricted-Restriction-
+:xref-IERC7943Fungible-ERC7943CannotSend-address-: xref:interfaces.adoc#IERC7943Fungible-ERC7943CannotSend-address-
+:xref-IERC7943Fungible-ERC7943CannotReceive-address-: xref:interfaces.adoc#IERC7943Fungible-ERC7943CannotReceive-address-
+:xref-IERC7943Fungible-ERC7943CannotTransfer-address-address-uint256-: xref:interfaces.adoc#IERC7943Fungible-ERC7943CannotTransfer-address-address-uint256-
+:xref-IERC7943Fungible-ERC7943InsufficientUnfrozenBalance-address-uint256-uint256-: xref:interfaces.adoc#IERC7943Fungible-ERC7943InsufficientUnfrozenBalance-address-uint256-uint256-
+:xref-ERC20Restricted-ERC20UserRestricted-address-: xref:token.adoc#ERC20Restricted-ERC20UserRestricted-address-
+:xref-ERC20Freezable-ERC20InsufficientUnfrozenBalance-address-uint256-uint256-: xref:token.adoc#ERC20Freezable-ERC20InsufficientUnfrozenBalance-address-uint256-uint256-
 :IERC7943Fungible-canSend: pass:normal[xref:interfaces.adoc#IERC7943Fungible-canSend-address-[`IERC7943Fungible.canSend`]]
 :ERC20Restricted-canTransact: pass:normal[xref:token.adoc#ERC20Restricted-canTransact-address-[`ERC20Restricted.canTransact`]]
 :IERC7943Fungible-canReceive: pass:normal[xref:interfaces.adoc#IERC7943Fungible-canReceive-address-[`IERC7943Fungible.canReceive`]]
@@ -25,6 +106,16 @@
 :ERC20Freezable: pass:normal[xref:token.adoc#ERC20Freezable[`ERC20Freezable`]]
 :ERC20Restricted: pass:normal[xref:token.adoc#ERC20Restricted[`ERC20Restricted`]]
 :ERC20Restricted-_checkRestriction: pass:normal[xref:token.adoc#ERC20Restricted-_checkRestriction-address-[`ERC20Restricted._checkRestriction`]]
+:xref-ERC4626Fees-previewDeposit-uint256-: xref:token.adoc#ERC4626Fees-previewDeposit-uint256-
+:xref-ERC4626Fees-previewMint-uint256-: xref:token.adoc#ERC4626Fees-previewMint-uint256-
+:xref-ERC4626Fees-previewWithdraw-uint256-: xref:token.adoc#ERC4626Fees-previewWithdraw-uint256-
+:xref-ERC4626Fees-previewRedeem-uint256-: xref:token.adoc#ERC4626Fees-previewRedeem-uint256-
+:xref-ERC4626Fees-_deposit-address-address-uint256-uint256-: xref:token.adoc#ERC4626Fees-_deposit-address-address-uint256-uint256-
+:xref-ERC4626Fees-_withdraw-address-address-address-uint256-uint256-: xref:token.adoc#ERC4626Fees-_withdraw-address-address-address-uint256-uint256-
+:xref-ERC4626Fees-_entryFeeBasisPoints--: xref:token.adoc#ERC4626Fees-_entryFeeBasisPoints--
+:xref-ERC4626Fees-_exitFeeBasisPoints--: xref:token.adoc#ERC4626Fees-_exitFeeBasisPoints--
+:xref-ERC4626Fees-_entryFeeRecipient--: xref:token.adoc#ERC4626Fees-_entryFeeRecipient--
+:xref-ERC4626Fees-_exitFeeRecipient--: xref:token.adoc#ERC4626Fees-_exitFeeRecipient--
 = Tokens
 
 [.readme-notice]
@@ -46,6 +137,8 @@ Set of extensions and utilities for tokens (e.g ERC-20, ERC-721, ERC-1155) and d
 
 :onTokenTransfer: pass:normal[xref:#OnTokenTransferAdapter-onTokenTransfer-address-uint256-bytes-[`++onTokenTransfer++`]]
 
+:onTokenTransfer-address-uint256-bytes: pass:normal[xref:#OnTokenTransferAdapter-onTokenTransfer-address-uint256-bytes-[`++onTokenTransfer++`]]
+
 [.contract]
 [[OnTokenTransferAdapter]]
 === `++OnTokenTransferAdapter++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/token/OnTokenTransferAdapter.sol[{github-icon},role=heading-link]
@@ -63,7 +156,7 @@ Chainlink's Link, that implement the 667 interface for transferAndCall.
 [.contract-index]
 .Functions
 --
-* `++onTokenTransfer(from, amount, data)++`
+* {xref-OnTokenTransferAdapter-onTokenTransfer-address-uint256-bytes-}[`++onTokenTransfer(from, amount, data)++`]
 
 [.contract-subindex-inherited]
 .IERC1363Receiver
@@ -85,6 +178,12 @@ Chainlink's Link, that implement the 667 interface for transferAndCall.
 :_disallowUser: pass:normal[xref:#ERC20Allowlist-_disallowUser-address-[`++_disallowUser++`]]
 :_update: pass:normal[xref:#ERC20Allowlist-_update-address-address-uint256-[`++_update++`]]
 :_approve: pass:normal[xref:#ERC20Allowlist-_approve-address-address-uint256-bool-[`++_approve++`]]
+
+:allowed-address: pass:normal[xref:#ERC20Allowlist-allowed-address-[`++allowed++`]]
+:_allowUser-address: pass:normal[xref:#ERC20Allowlist-_allowUser-address-[`++_allowUser++`]]
+:_disallowUser-address: pass:normal[xref:#ERC20Allowlist-_disallowUser-address-[`++_disallowUser++`]]
+:_update-address-address-uint256: pass:normal[xref:#ERC20Allowlist-_update-address-address-uint256-[`++_update++`]]
+:_approve-address-address-uint256-bool: pass:normal[xref:#ERC20Allowlist-_approve-address-address-uint256-bool-[`++_approve++`]]
 
 [.contract]
 [[ERC20Allowlist]]
@@ -111,11 +210,11 @@ IMPORTANT: Deprecated. Use {ERC20Restricted} instead.
 [.contract-index]
 .Functions
 --
-* `++allowed(account)++`
-* `++_allowUser(user)++`
-* `++_disallowUser(user)++`
-* `++_update(from, to, value)++`
-* `++_approve(owner, spender, value, emitEvent)++`
+* {xref-ERC20Allowlist-allowed-address-}[`++allowed(account)++`]
+* {xref-ERC20Allowlist-_allowUser-address-}[`++_allowUser(user)++`]
+* {xref-ERC20Allowlist-_disallowUser-address-}[`++_disallowUser(user)++`]
+* {xref-ERC20Allowlist-_update-address-address-uint256-}[`++_update(from, to, value)++`]
+* {xref-ERC20Allowlist-_approve-address-address-uint256-bool-}[`++_approve(owner, spender, value, emitEvent)++`]
 
 [.contract-subindex-inherited]
 .ERC20
@@ -128,6 +227,8 @@ IMPORTANT: Deprecated. Use {ERC20Restricted} instead.
 * `++allowance(owner, spender)++`
 * `++approve(spender, value)++`
 * `++transferFrom(from, to, value)++`
+* `++_setName(name_)++`
+* `++_setSymbol(symbol_)++`
 * `++_transfer(from, to, value)++`
 * `++_mint(account, value)++`
 * `++_burn(account, value)++`
@@ -148,8 +249,8 @@ IMPORTANT: Deprecated. Use {ERC20Restricted} instead.
 [.contract-index]
 .Events
 --
-* `++UserAllowed(user)++`
-* `++UserDisallowed(user)++`
+* {xref-ERC20Allowlist-UserAllowed-address-}[`++UserAllowed(user)++`]
+* {xref-ERC20Allowlist-UserDisallowed-address-}[`++UserDisallowed(user)++`]
 
 [.contract-subindex-inherited]
 .ERC20
@@ -170,7 +271,7 @@ IMPORTANT: Deprecated. Use {ERC20Restricted} instead.
 [.contract-index]
 .Errors
 --
-* `++ERC20Disallowed(user)++`
+* {xref-ERC20Allowlist-ERC20Disallowed-address-}[`++ERC20Disallowed(user)++`]
 
 [.contract-subindex-inherited]
 .ERC20
@@ -249,6 +350,12 @@ The operation failed because the user is not allowed.
 :_update: pass:normal[xref:#ERC20Blocklist-_update-address-address-uint256-[`++_update++`]]
 :_approve: pass:normal[xref:#ERC20Blocklist-_approve-address-address-uint256-bool-[`++_approve++`]]
 
+:blocked-address: pass:normal[xref:#ERC20Blocklist-blocked-address-[`++blocked++`]]
+:_blockUser-address: pass:normal[xref:#ERC20Blocklist-_blockUser-address-[`++_blockUser++`]]
+:_unblockUser-address: pass:normal[xref:#ERC20Blocklist-_unblockUser-address-[`++_unblockUser++`]]
+:_update-address-address-uint256: pass:normal[xref:#ERC20Blocklist-_update-address-address-uint256-[`++_update++`]]
+:_approve-address-address-uint256-bool: pass:normal[xref:#ERC20Blocklist-_approve-address-address-uint256-bool-[`++_approve++`]]
+
 [.contract]
 [[ERC20Blocklist]]
 === `++ERC20Blocklist++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/token/ERC20/extensions/ERC20Blocklist.sol[{github-icon},role=heading-link]
@@ -274,11 +381,11 @@ IMPORTANT: Deprecated. Use {ERC20Restricted} instead.
 [.contract-index]
 .Functions
 --
-* `++blocked(account)++`
-* `++_blockUser(user)++`
-* `++_unblockUser(user)++`
-* `++_update(from, to, value)++`
-* `++_approve(owner, spender, value, emitEvent)++`
+* {xref-ERC20Blocklist-blocked-address-}[`++blocked(account)++`]
+* {xref-ERC20Blocklist-_blockUser-address-}[`++_blockUser(user)++`]
+* {xref-ERC20Blocklist-_unblockUser-address-}[`++_unblockUser(user)++`]
+* {xref-ERC20Blocklist-_update-address-address-uint256-}[`++_update(from, to, value)++`]
+* {xref-ERC20Blocklist-_approve-address-address-uint256-bool-}[`++_approve(owner, spender, value, emitEvent)++`]
 
 [.contract-subindex-inherited]
 .ERC20
@@ -291,6 +398,8 @@ IMPORTANT: Deprecated. Use {ERC20Restricted} instead.
 * `++allowance(owner, spender)++`
 * `++approve(spender, value)++`
 * `++transferFrom(from, to, value)++`
+* `++_setName(name_)++`
+* `++_setSymbol(symbol_)++`
 * `++_transfer(from, to, value)++`
 * `++_mint(account, value)++`
 * `++_burn(account, value)++`
@@ -311,8 +420,8 @@ IMPORTANT: Deprecated. Use {ERC20Restricted} instead.
 [.contract-index]
 .Events
 --
-* `++UserBlocked(user)++`
-* `++UserUnblocked(user)++`
+* {xref-ERC20Blocklist-UserBlocked-address-}[`++UserBlocked(user)++`]
+* {xref-ERC20Blocklist-UserUnblocked-address-}[`++UserUnblocked(user)++`]
 
 [.contract-subindex-inherited]
 .ERC20
@@ -333,7 +442,7 @@ IMPORTANT: Deprecated. Use {ERC20Restricted} instead.
 [.contract-index]
 .Errors
 --
-* `++ERC20Blocked(user)++`
+* {xref-ERC20Blocklist-ERC20Blocked-address-}[`++ERC20Blocked(user)++`]
 
 [.contract-subindex-inherited]
 .ERC20
@@ -412,6 +521,13 @@ The operation failed because the user is blocked.
 :collateral: pass:normal[xref:#ERC20Collateral-collateral--[`++collateral++`]]
 :_update: pass:normal[xref:#ERC20Collateral-_update-address-address-uint256-[`++_update++`]]
 
+:constructor-uint48: pass:normal[xref:#ERC20Collateral-constructor-uint48-[`++constructor++`]]
+:liveness-: pass:normal[xref:#ERC20Collateral-liveness--[`++liveness++`]]
+:clock-: pass:normal[xref:#ERC20Collateral-clock--[`++clock++`]]
+:CLOCK_MODE-: pass:normal[xref:#ERC20Collateral-CLOCK_MODE--[`++CLOCK_MODE++`]]
+:collateral-: pass:normal[xref:#ERC20Collateral-collateral--[`++collateral++`]]
+:_update-address-address-uint256: pass:normal[xref:#ERC20Collateral-_update-address-address-uint256-[`++_update++`]]
+
 [.contract]
 [[ERC20Collateral]]
 === `++ERC20Collateral++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/token/ERC20/extensions/ERC20Collateral.sol[{github-icon},role=heading-link]
@@ -430,12 +546,12 @@ data. This function can call external oracles or use any local storage.
 [.contract-index]
 .Functions
 --
-* `++constructor(liveness_)++`
-* `++liveness()++`
-* `++clock()++`
-* `++CLOCK_MODE()++`
-* `++collateral()++`
-* `++_update(from, to, value)++`
+* {xref-ERC20Collateral-constructor-uint48-}[`++constructor(liveness_)++`]
+* {xref-ERC20Collateral-liveness--}[`++liveness()++`]
+* {xref-ERC20Collateral-clock--}[`++clock()++`]
+* {xref-ERC20Collateral-CLOCK_MODE--}[`++CLOCK_MODE()++`]
+* {xref-ERC20Collateral-collateral--}[`++collateral()++`]
+* {xref-ERC20Collateral-_update-address-address-uint256-}[`++_update(from, to, value)++`]
 
 [.contract-subindex-inherited]
 .IERC6372
@@ -451,6 +567,8 @@ data. This function can call external oracles or use any local storage.
 * `++allowance(owner, spender)++`
 * `++approve(spender, value)++`
 * `++transferFrom(from, to, value)++`
+* `++_setName(name_)++`
+* `++_setSymbol(symbol_)++`
 * `++_transfer(from, to, value)++`
 * `++_mint(account, value)++`
 * `++_burn(account, value)++`
@@ -495,8 +613,8 @@ data. This function can call external oracles or use any local storage.
 [.contract-index]
 .Errors
 --
-* `++ERC20ExceededSupply(increasedSupply, cap)++`
-* `++ERC20ExpiredCollateral(timestamp, expiration)++`
+* {xref-ERC20Collateral-ERC20ExceededSupply-uint256-uint256-}[`++ERC20ExceededSupply(increasedSupply, cap)++`]
+* {xref-ERC20Collateral-ERC20ExpiredCollateral-uint48-uint48-}[`++ERC20ExpiredCollateral(timestamp, expiration)++`]
 
 [.contract-subindex-inherited]
 .IERC6372
@@ -538,7 +656,8 @@ Returns the minimum liveness duration of collateral.
 [[ERC20Collateral-clock--]]
 ==== `[.contract-item-name]#++clock++#++() → uint48++` [.item-kind]#public#
 
-Clock used for flagging checkpoints. Can be overridden to implement timestamp based checkpoints (and voting).
+Returns the current timepoint according to the mode the contract is operating on.
+This is a non-decreasing function of the chain, such as `block.timestamp` or `block.number`.
 
 NOTE: Clock must not return 0.
 
@@ -546,7 +665,10 @@ NOTE: Clock must not return 0.
 [[ERC20Collateral-CLOCK_MODE--]]
 ==== `[.contract-item-name]#++CLOCK_MODE++#++() → string++` [.item-kind]#public#
 
-Description of the clock
+Returns a machine-readable description of the clock, formatted as a URL query string.
+Timestamps are described as `mode=timestamp` and block numbers as `mode=blocknumber&from=default`,
+where `default` becomes a CAIP-2 chain ID (e.g. `eip155:1`) if the block number is not that of the
+`NUMBER` opcode (0x43). Any other mode uses a unique identifier for the `mode` field.
 
 [.contract-item]
 [[ERC20Collateral-collateral--]]
@@ -584,6 +706,12 @@ Collateral amount has expired.
 :_isCustodian: pass:normal[xref:#ERC20Custodian-_isCustodian-address-[`++_isCustodian++`]]
 :_update: pass:normal[xref:#ERC20Custodian-_update-address-address-uint256-[`++_update++`]]
 
+:frozen-address: pass:normal[xref:#ERC20Custodian-frozen-address-[`++frozen++`]]
+:freeze-address-uint256: pass:normal[xref:#ERC20Custodian-freeze-address-uint256-[`++freeze++`]]
+:availableBalance-address: pass:normal[xref:#ERC20Custodian-availableBalance-address-[`++availableBalance++`]]
+:_isCustodian-address: pass:normal[xref:#ERC20Custodian-_isCustodian-address-[`++_isCustodian++`]]
+:_update-address-address-uint256: pass:normal[xref:#ERC20Custodian-_update-address-address-uint256-[`++_update++`]]
+
 [.contract]
 [[ERC20Custodian]]
 === `++ERC20Custodian++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/token/ERC20/extensions/ERC20Custodian.sol[{github-icon},role=heading-link]
@@ -610,17 +738,17 @@ IMPORTANT: Deprecated. Use {ERC20Freezable} instead.
 [.contract-index]
 .Modifiers
 --
-* `++onlyCustodian()++`
+* {xref-ERC20Custodian-onlyCustodian--}[`++onlyCustodian()++`]
 --
 
 [.contract-index]
 .Functions
 --
-* `++frozen(user)++`
-* `++freeze(user, amount)++`
-* `++availableBalance(account)++`
-* `++_isCustodian(user)++`
-* `++_update(from, to, value)++`
+* {xref-ERC20Custodian-frozen-address-}[`++frozen(user)++`]
+* {xref-ERC20Custodian-freeze-address-uint256-}[`++freeze(user, amount)++`]
+* {xref-ERC20Custodian-availableBalance-address-}[`++availableBalance(account)++`]
+* {xref-ERC20Custodian-_isCustodian-address-}[`++_isCustodian(user)++`]
+* {xref-ERC20Custodian-_update-address-address-uint256-}[`++_update(from, to, value)++`]
 
 [.contract-subindex-inherited]
 .ERC20
@@ -633,6 +761,8 @@ IMPORTANT: Deprecated. Use {ERC20Freezable} instead.
 * `++allowance(owner, spender)++`
 * `++approve(spender, value)++`
 * `++transferFrom(from, to, value)++`
+* `++_setName(name_)++`
+* `++_setSymbol(symbol_)++`
 * `++_transfer(from, to, value)++`
 * `++_mint(account, value)++`
 * `++_burn(account, value)++`
@@ -654,8 +784,8 @@ IMPORTANT: Deprecated. Use {ERC20Freezable} instead.
 [.contract-index]
 .Events
 --
-* `++TokensFrozen(user, amount)++`
-* `++TokensUnfrozen(user, amount)++`
+* {xref-ERC20Custodian-TokensFrozen-address-uint256-}[`++TokensFrozen(user, amount)++`]
+* {xref-ERC20Custodian-TokensUnfrozen-address-uint256-}[`++TokensUnfrozen(user, amount)++`]
 
 [.contract-subindex-inherited]
 .ERC20
@@ -676,9 +806,9 @@ IMPORTANT: Deprecated. Use {ERC20Freezable} instead.
 [.contract-index]
 .Errors
 --
-* `++ERC20InsufficientUnfrozenBalance(user)++`
-* `++ERC20InsufficientFrozenBalance(user)++`
-* `++ERC20NotCustodian()++`
+* {xref-ERC20Custodian-ERC20InsufficientUnfrozenBalance-address-}[`++ERC20InsufficientUnfrozenBalance(user)++`]
+* {xref-ERC20Custodian-ERC20InsufficientFrozenBalance-address-}[`++ERC20InsufficientFrozenBalance(user)++`]
+* {xref-ERC20Custodian-ERC20NotCustodian--}[`++ERC20NotCustodian()++`]
 
 [.contract-subindex-inherited]
 .ERC20
@@ -714,7 +844,7 @@ Returns the amount of tokens frozen for a user.
 
 [.contract-item]
 [[ERC20Custodian-freeze-address-uint256-]]
-==== `[.contract-item-name]#++freeze++#++(address user, uint256 amount)++` [.item-kind]#external#
+==== `[.contract-item-name]#++freeze++#++(address user, uint256 amount)++` [.item-kind]#public#
 
 Adjusts the amount of tokens frozen for a user.
 
@@ -776,6 +906,11 @@ Error thrown when a non-custodian account attempts to perform a custodian-only o
 :_setFrozen: pass:normal[xref:#ERC20Freezable-_setFrozen-address-uint256-[`++_setFrozen++`]]
 :_update: pass:normal[xref:#ERC20Freezable-_update-address-address-uint256-[`++_update++`]]
 
+:frozen-address: pass:normal[xref:#ERC20Freezable-frozen-address-[`++frozen++`]]
+:available-address: pass:normal[xref:#ERC20Freezable-available-address-[`++available++`]]
+:_setFrozen-address-uint256: pass:normal[xref:#ERC20Freezable-_setFrozen-address-uint256-[`++_setFrozen++`]]
+:_update-address-address-uint256: pass:normal[xref:#ERC20Freezable-_update-address-address-uint256-[`++_update++`]]
+
 [.contract]
 [[ERC20Freezable]]
 === `++ERC20Freezable++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/token/ERC20/extensions/ERC20Freezable.sol[{github-icon},role=heading-link]
@@ -797,10 +932,10 @@ is reduced using {_setFrozen}.
 [.contract-index]
 .Functions
 --
-* `++frozen(account)++`
-* `++available(account)++`
-* `++_setFrozen(account, amount)++`
-* `++_update(from, to, value)++`
+* {xref-ERC20Freezable-frozen-address-}[`++frozen(account)++`]
+* {xref-ERC20Freezable-available-address-}[`++available(account)++`]
+* {xref-ERC20Freezable-_setFrozen-address-uint256-}[`++_setFrozen(account, amount)++`]
+* {xref-ERC20Freezable-_update-address-address-uint256-}[`++_update(from, to, value)++`]
 
 [.contract-subindex-inherited]
 .ERC20
@@ -813,6 +948,8 @@ is reduced using {_setFrozen}.
 * `++allowance(owner, spender)++`
 * `++approve(spender, value)++`
 * `++transferFrom(from, to, value)++`
+* `++_setName(name_)++`
+* `++_setSymbol(symbol_)++`
 * `++_transfer(from, to, value)++`
 * `++_mint(account, value)++`
 * `++_burn(account, value)++`
@@ -854,7 +991,7 @@ is reduced using {_setFrozen}.
 [.contract-index]
 .Errors
 --
-* `++ERC20InsufficientUnfrozenBalance(account, needed, available)++`
+* {xref-ERC20Freezable-ERC20InsufficientUnfrozenBalance-address-uint256-uint256-}[`++ERC20InsufficientUnfrozenBalance(account, needed, available)++`]
 
 [.contract-subindex-inherited]
 .ERC20
@@ -922,6 +1059,15 @@ The operation failed because the account has insufficient unfrozen balance.
 :_resetUser: pass:normal[xref:#ERC20Restricted-_resetUser-address-[`++_resetUser++`]]
 :_checkRestriction: pass:normal[xref:#ERC20Restricted-_checkRestriction-address-[`++_checkRestriction++`]]
 
+:getRestriction-address: pass:normal[xref:#ERC20Restricted-getRestriction-address-[`++getRestriction++`]]
+:canTransact-address: pass:normal[xref:#ERC20Restricted-canTransact-address-[`++canTransact++`]]
+:_update-address-address-uint256: pass:normal[xref:#ERC20Restricted-_update-address-address-uint256-[`++_update++`]]
+:_setRestriction-address-enum-ERC20Restricted-Restriction: pass:normal[xref:#ERC20Restricted-_setRestriction-address-enum-ERC20Restricted-Restriction-[`++_setRestriction++`]]
+:_blockUser-address: pass:normal[xref:#ERC20Restricted-_blockUser-address-[`++_blockUser++`]]
+:_allowUser-address: pass:normal[xref:#ERC20Restricted-_allowUser-address-[`++_allowUser++`]]
+:_resetUser-address: pass:normal[xref:#ERC20Restricted-_resetUser-address-[`++_resetUser++`]]
+:_checkRestriction-address: pass:normal[xref:#ERC20Restricted-_checkRestriction-address-[`++_checkRestriction++`]]
+
 [.contract]
 [[ERC20Restricted]]
 === `++ERC20Restricted++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/token/ERC20/extensions/ERC20Restricted.sol[{github-icon},role=heading-link]
@@ -941,14 +1087,14 @@ to implement an allowlist.
 [.contract-index]
 .Functions
 --
-* `++getRestriction(account)++`
-* `++canTransact(account)++`
-* `++_update(from, to, value)++`
-* `++_setRestriction(account, restriction)++`
-* `++_blockUser(account)++`
-* `++_allowUser(account)++`
-* `++_resetUser(account)++`
-* `++_checkRestriction(account)++`
+* {xref-ERC20Restricted-getRestriction-address-}[`++getRestriction(account)++`]
+* {xref-ERC20Restricted-canTransact-address-}[`++canTransact(account)++`]
+* {xref-ERC20Restricted-_update-address-address-uint256-}[`++_update(from, to, value)++`]
+* {xref-ERC20Restricted-_setRestriction-address-enum-ERC20Restricted-Restriction-}[`++_setRestriction(account, restriction)++`]
+* {xref-ERC20Restricted-_blockUser-address-}[`++_blockUser(account)++`]
+* {xref-ERC20Restricted-_allowUser-address-}[`++_allowUser(account)++`]
+* {xref-ERC20Restricted-_resetUser-address-}[`++_resetUser(account)++`]
+* {xref-ERC20Restricted-_checkRestriction-address-}[`++_checkRestriction(account)++`]
 
 [.contract-subindex-inherited]
 .ERC20
@@ -961,6 +1107,8 @@ to implement an allowlist.
 * `++allowance(owner, spender)++`
 * `++approve(spender, value)++`
 * `++transferFrom(from, to, value)++`
+* `++_setName(name_)++`
+* `++_setSymbol(symbol_)++`
 * `++_transfer(from, to, value)++`
 * `++_mint(account, value)++`
 * `++_burn(account, value)++`
@@ -982,7 +1130,7 @@ to implement an allowlist.
 [.contract-index]
 .Events
 --
-* `++UserRestrictionsUpdated(account, restriction)++`
+* {xref-ERC20Restricted-UserRestrictionsUpdated-address-enum-ERC20Restricted-Restriction-}[`++UserRestrictionsUpdated(account, restriction)++`]
 
 [.contract-subindex-inherited]
 .ERC20
@@ -1003,7 +1151,7 @@ to implement an allowlist.
 [.contract-index]
 .Errors
 --
-* `++ERC20UserRestricted(account)++`
+* {xref-ERC20Restricted-ERC20UserRestricted-address-}[`++ERC20UserRestricted(account)++`]
 
 [.contract-subindex-inherited]
 .ERC20
@@ -1113,6 +1261,19 @@ The operation failed because the user account is restricted.
 :_checkEnforcer: pass:normal[xref:#ERC20uRWA-_checkEnforcer-address-address-uint256-[`++_checkEnforcer++`]]
 :_checkFreezer: pass:normal[xref:#ERC20uRWA-_checkFreezer-address-uint256-[`++_checkFreezer++`]]
 
+:supportsInterface-bytes4: pass:normal[xref:#ERC20uRWA-supportsInterface-bytes4-[`++supportsInterface++`]]
+:canSend-address: pass:normal[xref:#ERC20uRWA-canSend-address-[`++canSend++`]]
+:canReceive-address: pass:normal[xref:#ERC20uRWA-canReceive-address-[`++canReceive++`]]
+:canTransfer-address-address-uint256: pass:normal[xref:#ERC20uRWA-canTransfer-address-address-uint256-[`++canTransfer++`]]
+:getFrozenTokens-address: pass:normal[xref:#ERC20uRWA-getFrozenTokens-address-[`++getFrozenTokens++`]]
+:setFrozenTokens-address-uint256: pass:normal[xref:#ERC20uRWA-setFrozenTokens-address-uint256-[`++setFrozenTokens++`]]
+:forcedTransfer-address-address-uint256: pass:normal[xref:#ERC20uRWA-forcedTransfer-address-address-uint256-[`++forcedTransfer++`]]
+:_update-address-address-uint256: pass:normal[xref:#ERC20uRWA-_update-address-address-uint256-[`++_update++`]]
+:_checkRestriction-address: pass:normal[xref:#ERC20uRWA-_checkRestriction-address-[`++_checkRestriction++`]]
+:_isForcedTransfer-: pass:normal[xref:#ERC20uRWA-_isForcedTransfer--[`++_isForcedTransfer++`]]
+:_checkEnforcer-address-address-uint256: pass:normal[xref:#ERC20uRWA-_checkEnforcer-address-address-uint256-[`++_checkEnforcer++`]]
+:_checkFreezer-address-uint256: pass:normal[xref:#ERC20uRWA-_checkFreezer-address-uint256-[`++_checkFreezer++`]]
+
 [.contract]
 [[ERC20uRWA]]
 === `++ERC20uRWA++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/token/ERC20/extensions/ERC20uRWA.sol[{github-icon},role=heading-link]
@@ -1136,36 +1297,36 @@ setup) accordingly, otherwise {ERC20Restricted-_update} will still block the tra
 [.contract-index]
 .Functions
 --
-* `++supportsInterface(interfaceId)++`
-* `++canSend(account)++`
-* `++canReceive(account)++`
-* `++canTransfer(from, to, amount)++`
-* `++getFrozenTokens(account)++`
-* `++setFrozenTokens(account, amount)++`
-* `++forcedTransfer(from, to, amount)++`
-* `++_update(from, to, amount)++`
-* `++_checkRestriction(account)++`
-* `++_isForcedTransfer()++`
-* `++_checkEnforcer(from, to, amount)++`
-* `++_checkFreezer(account, amount)++`
+* {xref-ERC20uRWA-supportsInterface-bytes4-}[`++supportsInterface(interfaceId)++`]
+* {xref-ERC20uRWA-canSend-address-}[`++canSend(account)++`]
+* {xref-ERC20uRWA-canReceive-address-}[`++canReceive(account)++`]
+* {xref-ERC20uRWA-canTransfer-address-address-uint256-}[`++canTransfer(from, to, amount)++`]
+* {xref-ERC20uRWA-getFrozenTokens-address-}[`++getFrozenTokens(account)++`]
+* {xref-ERC20uRWA-setFrozenTokens-address-uint256-}[`++setFrozenTokens(account, amount)++`]
+* {xref-ERC20uRWA-forcedTransfer-address-address-uint256-}[`++forcedTransfer(from, to, amount)++`]
+* {xref-ERC20uRWA-_update-address-address-uint256-}[`++_update(from, to, amount)++`]
+* {xref-ERC20uRWA-_checkRestriction-address-}[`++_checkRestriction(account)++`]
+* {xref-ERC20uRWA-_isForcedTransfer--}[`++_isForcedTransfer()++`]
+* {xref-ERC20uRWA-_checkEnforcer-address-address-uint256-}[`++_checkEnforcer(from, to, amount)++`]
+* {xref-ERC20uRWA-_checkFreezer-address-uint256-}[`++_checkFreezer(account, amount)++`]
 
 [.contract-subindex-inherited]
 .IERC7943Fungible
 
 [.contract-subindex-inherited]
 .ERC20Restricted
-* `++getRestriction(account)++`
-* `++canTransact(account)++`
-* `++_setRestriction(account, restriction)++`
-* `++_blockUser(account)++`
-* `++_allowUser(account)++`
-* `++_resetUser(account)++`
+* {xref-ERC20Restricted-getRestriction-address-}[`++getRestriction(account)++`]
+* {xref-ERC20Restricted-canTransact-address-}[`++canTransact(account)++`]
+* {xref-ERC20Restricted-_setRestriction-address-enum-ERC20Restricted-Restriction-}[`++_setRestriction(account, restriction)++`]
+* {xref-ERC20Restricted-_blockUser-address-}[`++_blockUser(account)++`]
+* {xref-ERC20Restricted-_allowUser-address-}[`++_allowUser(account)++`]
+* {xref-ERC20Restricted-_resetUser-address-}[`++_resetUser(account)++`]
 
 [.contract-subindex-inherited]
 .ERC20Freezable
-* `++frozen(account)++`
-* `++available(account)++`
-* `++_setFrozen(account, amount)++`
+* {xref-ERC20Freezable-frozen-address-}[`++frozen(account)++`]
+* {xref-ERC20Freezable-available-address-}[`++available(account)++`]
+* {xref-ERC20Freezable-_setFrozen-address-uint256-}[`++_setFrozen(account, amount)++`]
 
 [.contract-subindex-inherited]
 .ERC165
@@ -1184,6 +1345,8 @@ setup) accordingly, otherwise {ERC20Restricted-_update} will still block the tra
 * `++allowance(owner, spender)++`
 * `++approve(spender, value)++`
 * `++transferFrom(from, to, value)++`
+* `++_setName(name_)++`
+* `++_setSymbol(symbol_)++`
 * `++_transfer(from, to, value)++`
 * `++_mint(account, value)++`
 * `++_burn(account, value)++`
@@ -1208,12 +1371,12 @@ setup) accordingly, otherwise {ERC20Restricted-_update} will still block the tra
 
 [.contract-subindex-inherited]
 .IERC7943Fungible
-* `++ForcedTransfer(from, to, amount)++`
-* `++Frozen(account, amount)++`
+* {xref-IERC7943Fungible-ForcedTransfer-address-address-uint256-}[`++ForcedTransfer(from, to, amount)++`]
+* {xref-IERC7943Fungible-Frozen-address-uint256-}[`++Frozen(account, amount)++`]
 
 [.contract-subindex-inherited]
 .ERC20Restricted
-* `++UserRestrictionsUpdated(account, restriction)++`
+* {xref-ERC20Restricted-UserRestrictionsUpdated-address-enum-ERC20Restricted-Restriction-}[`++UserRestrictionsUpdated(account, restriction)++`]
 
 [.contract-subindex-inherited]
 .ERC20Freezable
@@ -1246,18 +1409,18 @@ setup) accordingly, otherwise {ERC20Restricted-_update} will still block the tra
 
 [.contract-subindex-inherited]
 .IERC7943Fungible
-* `++ERC7943CannotSend(account)++`
-* `++ERC7943CannotReceive(account)++`
-* `++ERC7943CannotTransfer(from, to, amount)++`
-* `++ERC7943InsufficientUnfrozenBalance(account, amount, unfrozen)++`
+* {xref-IERC7943Fungible-ERC7943CannotSend-address-}[`++ERC7943CannotSend(account)++`]
+* {xref-IERC7943Fungible-ERC7943CannotReceive-address-}[`++ERC7943CannotReceive(account)++`]
+* {xref-IERC7943Fungible-ERC7943CannotTransfer-address-address-uint256-}[`++ERC7943CannotTransfer(from, to, amount)++`]
+* {xref-IERC7943Fungible-ERC7943InsufficientUnfrozenBalance-address-uint256-uint256-}[`++ERC7943InsufficientUnfrozenBalance(account, amount, unfrozen)++`]
 
 [.contract-subindex-inherited]
 .ERC20Restricted
-* `++ERC20UserRestricted(account)++`
+* {xref-ERC20Restricted-ERC20UserRestricted-address-}[`++ERC20UserRestricted(account)++`]
 
 [.contract-subindex-inherited]
 .ERC20Freezable
-* `++ERC20InsufficientUnfrozenBalance(account, needed, available)++`
+* {xref-ERC20Freezable-ERC20InsufficientUnfrozenBalance-address-uint256-uint256-}[`++ERC20InsufficientUnfrozenBalance(account, needed, available)++`]
 
 [.contract-subindex-inherited]
 .ERC165
@@ -1314,7 +1477,7 @@ Override to implement recipient-specific restrictions distinct from {canSend}.
 
 [.contract-item]
 [[ERC20uRWA-canTransfer-address-address-uint256-]]
-==== `[.contract-item-name]#++canTransfer++#++(address from, address to, uint256 amount) → bool++` [.item-kind]#external#
+==== `[.contract-item-name]#++canTransfer++#++(address from, address to, uint256 amount) → bool++` [.item-kind]#public#
 
 See {IERC7943Fungible-canTransfer}.
 
@@ -1425,6 +1588,17 @@ function _checkFreezer(address account, uint256 amount) internal view override o
 :_entryFeeRecipient: pass:normal[xref:#ERC4626Fees-_entryFeeRecipient--[`++_entryFeeRecipient++`]]
 :_exitFeeRecipient: pass:normal[xref:#ERC4626Fees-_exitFeeRecipient--[`++_exitFeeRecipient++`]]
 
+:previewDeposit-uint256: pass:normal[xref:#ERC4626Fees-previewDeposit-uint256-[`++previewDeposit++`]]
+:previewMint-uint256: pass:normal[xref:#ERC4626Fees-previewMint-uint256-[`++previewMint++`]]
+:previewWithdraw-uint256: pass:normal[xref:#ERC4626Fees-previewWithdraw-uint256-[`++previewWithdraw++`]]
+:previewRedeem-uint256: pass:normal[xref:#ERC4626Fees-previewRedeem-uint256-[`++previewRedeem++`]]
+:_deposit-address-address-uint256-uint256: pass:normal[xref:#ERC4626Fees-_deposit-address-address-uint256-uint256-[`++_deposit++`]]
+:_withdraw-address-address-address-uint256-uint256: pass:normal[xref:#ERC4626Fees-_withdraw-address-address-address-uint256-uint256-[`++_withdraw++`]]
+:_entryFeeBasisPoints-: pass:normal[xref:#ERC4626Fees-_entryFeeBasisPoints--[`++_entryFeeBasisPoints++`]]
+:_exitFeeBasisPoints-: pass:normal[xref:#ERC4626Fees-_exitFeeBasisPoints--[`++_exitFeeBasisPoints++`]]
+:_entryFeeRecipient-: pass:normal[xref:#ERC4626Fees-_entryFeeRecipient--[`++_entryFeeRecipient++`]]
+:_exitFeeRecipient-: pass:normal[xref:#ERC4626Fees-_exitFeeRecipient--[`++_exitFeeRecipient++`]]
+
 [.contract]
 [[ERC4626Fees]]
 === `++ERC4626Fees++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/token/ERC20/extensions/ERC4626Fees.sol[{github-icon},role=heading-link]
@@ -1439,16 +1613,16 @@ ERC-4626 vault with entry/exit fees expressed in https://en.wikipedia.org/wiki/B
 [.contract-index]
 .Functions
 --
-* `++previewDeposit(assets)++`
-* `++previewMint(shares)++`
-* `++previewWithdraw(assets)++`
-* `++previewRedeem(shares)++`
-* `++_deposit(caller, receiver, assets, shares)++`
-* `++_withdraw(caller, receiver, owner, assets, shares)++`
-* `++_entryFeeBasisPoints()++`
-* `++_exitFeeBasisPoints()++`
-* `++_entryFeeRecipient()++`
-* `++_exitFeeRecipient()++`
+* {xref-ERC4626Fees-previewDeposit-uint256-}[`++previewDeposit(assets)++`]
+* {xref-ERC4626Fees-previewMint-uint256-}[`++previewMint(shares)++`]
+* {xref-ERC4626Fees-previewWithdraw-uint256-}[`++previewWithdraw(assets)++`]
+* {xref-ERC4626Fees-previewRedeem-uint256-}[`++previewRedeem(shares)++`]
+* {xref-ERC4626Fees-_deposit-address-address-uint256-uint256-}[`++_deposit(caller, receiver, assets, shares)++`]
+* {xref-ERC4626Fees-_withdraw-address-address-address-uint256-uint256-}[`++_withdraw(caller, receiver, owner, assets, shares)++`]
+* {xref-ERC4626Fees-_entryFeeBasisPoints--}[`++_entryFeeBasisPoints()++`]
+* {xref-ERC4626Fees-_exitFeeBasisPoints--}[`++_exitFeeBasisPoints()++`]
+* {xref-ERC4626Fees-_entryFeeRecipient--}[`++_entryFeeRecipient()++`]
+* {xref-ERC4626Fees-_exitFeeRecipient--}[`++_exitFeeRecipient()++`]
 
 [.contract-subindex-inherited]
 .ERC4626
@@ -1469,6 +1643,7 @@ ERC-4626 vault with entry/exit fees expressed in https://en.wikipedia.org/wiki/B
 * `++_convertToAssets(shares, rounding)++`
 * `++_transferIn(from, assets)++`
 * `++_transferOut(to, assets)++`
+* `++_enablePayableDeposit()++`
 * `++_decimalsOffset()++`
 
 [.contract-subindex-inherited]
@@ -1484,6 +1659,8 @@ ERC-4626 vault with entry/exit fees expressed in https://en.wikipedia.org/wiki/B
 * `++allowance(owner, spender)++`
 * `++approve(spender, value)++`
 * `++transferFrom(from, to, value)++`
+* `++_setName(name_)++`
+* `++_setSymbol(symbol_)++`
 * `++_transfer(from, to, value)++`
 * `++_update(from, to, value)++`
 * `++_mint(account, value)++`
@@ -1541,6 +1718,7 @@ ERC-4626 vault with entry/exit fees expressed in https://en.wikipedia.org/wiki/B
 * `++ERC4626ExceededMaxMint(receiver, shares, max)++`
 * `++ERC4626ExceededMaxWithdraw(owner, assets, max)++`
 * `++ERC4626ExceededMaxRedeem(owner, shares, max)++`
+* `++ERC4626UnexpectedNativeValue(value)++`
 
 [.contract-subindex-inherited]
 .IERC4626

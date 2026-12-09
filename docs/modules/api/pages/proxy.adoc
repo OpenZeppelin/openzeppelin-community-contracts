@@ -1,5 +1,7 @@
 :github-icon: pass:[<svg class="icon"><use href="#github-icon"/></svg>]
 :HybridProxy: pass:normal[xref:proxy.adoc#HybridProxy[`HybridProxy`]]
+:xref-HybridProxy-constructor-address-bytes-: xref:proxy.adoc#HybridProxy-constructor-address-bytes-
+:xref-HybridProxy-_implementation--: xref:proxy.adoc#HybridProxy-_implementation--
 = Proxy
 
 [.readme-notice]
@@ -13,6 +15,9 @@ Variants of proxy patterns, which are contracts that allow to forward a call to 
 
 :constructor: pass:normal[xref:#HybridProxy-constructor-address-bytes-[`++constructor++`]]
 :_implementation: pass:normal[xref:#HybridProxy-_implementation--[`++_implementation++`]]
+
+:constructor-address-bytes: pass:normal[xref:#HybridProxy-constructor-address-bytes-[`++constructor++`]]
+:_implementation-: pass:normal[xref:#HybridProxy-_implementation--[`++_implementation++`]]
 
 [.contract]
 [[HybridProxy]]
@@ -37,8 +42,8 @@ the returned address will be used as this proxy's implementation.
 [.contract-index]
 .Functions
 --
-* `++constructor(implementation, data)++`
-* `++_implementation()++`
+* {xref-HybridProxy-constructor-address-bytes-}[`++constructor(implementation, data)++`]
+* {xref-HybridProxy-_implementation--}[`++_implementation()++`]
 
 [.contract-subindex-inherited]
 .Proxy

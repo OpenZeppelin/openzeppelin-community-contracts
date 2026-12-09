@@ -4,9 +4,40 @@
 :SignerZKEmail: pass:normal[xref:utils/cryptography.adoc#SignerZKEmail[`SignerZKEmail`]]
 :SignerAccessManaged: pass:normal[xref:utils/cryptography.adoc#SignerAccessManaged[`SignerAccessManaged`]]
 :ERC7913ZKEmailVerifier: pass:normal[xref:utils/cryptography.adoc#ERC7913ZKEmailVerifier[`ERC7913ZKEmailVerifier`]]
+:xref-ZKEmailUtils-isValidZKEmail-struct-EmailProof-contract-IDKIMRegistry-contract-IGroth16Verifier-bytes32-: xref:utils/cryptography.adoc#ZKEmailUtils-isValidZKEmail-struct-EmailProof-contract-IDKIMRegistry-contract-IGroth16Verifier-bytes32-
+:xref-ZKEmailUtils-isValidZKEmail-struct-EmailProof-contract-IDKIMRegistry-contract-IGroth16Verifier-string---bytes---: xref:utils/cryptography.adoc#ZKEmailUtils-isValidZKEmail-struct-EmailProof-contract-IDKIMRegistry-contract-IGroth16Verifier-string---bytes---
+:xref-ZKEmailUtils-isValidZKEmail-struct-EmailProof-contract-IDKIMRegistry-contract-IGroth16Verifier-string---bytes---enum-ZKEmailUtils-Case-: xref:utils/cryptography.adoc#ZKEmailUtils-isValidZKEmail-struct-EmailProof-contract-IDKIMRegistry-contract-IGroth16Verifier-string---bytes---enum-ZKEmailUtils-Case-
+:xref-ZKEmailUtils-tryDecodeEmailProof-bytes-: xref:utils/cryptography.adoc#ZKEmailUtils-tryDecodeEmailProof-bytes-
+:xref-ZKEmailUtils-toPubSignals-struct-EmailProof-: xref:utils/cryptography.adoc#ZKEmailUtils-toPubSignals-struct-EmailProof-
+:xref-ZKEmailUtils-DOMAIN_FIELDS-uint256: xref:utils/cryptography.adoc#ZKEmailUtils-DOMAIN_FIELDS-uint256
+:xref-ZKEmailUtils-DOMAIN_BYTES-uint256: xref:utils/cryptography.adoc#ZKEmailUtils-DOMAIN_BYTES-uint256
+:xref-ZKEmailUtils-COMMAND_FIELDS-uint256: xref:utils/cryptography.adoc#ZKEmailUtils-COMMAND_FIELDS-uint256
+:xref-ZKEmailUtils-COMMAND_BYTES-uint256: xref:utils/cryptography.adoc#ZKEmailUtils-COMMAND_BYTES-uint256
+:xref-ZKEmailUtils-Q-uint256: xref:utils/cryptography.adoc#ZKEmailUtils-Q-uint256
+:xref-DKIMRegistry-isKeyHashValid-bytes32-bytes32-: xref:utils/cryptography.adoc#DKIMRegistry-isKeyHashValid-bytes32-bytes32-
+:xref-DKIMRegistry-_setKeyHash-bytes32-bytes32-: xref:utils/cryptography.adoc#DKIMRegistry-_setKeyHash-bytes32-bytes32-
+:xref-DKIMRegistry-_setKeyHashes-bytes32-bytes32---: xref:utils/cryptography.adoc#DKIMRegistry-_setKeyHashes-bytes32-bytes32---
+:xref-DKIMRegistry-_revokeKeyHash-bytes32-bytes32-: xref:utils/cryptography.adoc#DKIMRegistry-_revokeKeyHash-bytes32-bytes32-
+:xref-IDKIMRegistry-KeyHashRegistered-bytes32-bytes32-: xref:interfaces.adoc#IDKIMRegistry-KeyHashRegistered-bytes32-bytes32-
+:xref-IDKIMRegistry-KeyHashRevoked-bytes32-: xref:interfaces.adoc#IDKIMRegistry-KeyHashRevoked-bytes32-
 :DKIMRegistry: pass:normal[xref:utils/cryptography.adoc#DKIMRegistry[`DKIMRegistry`]]
 :DKIMRegistry: pass:normal[xref:utils/cryptography.adoc#DKIMRegistry[`DKIMRegistry`]]
+:xref-SignerZKEmail-accountSalt--: xref:utils/cryptography.adoc#SignerZKEmail-accountSalt--
+:xref-SignerZKEmail-DKIMRegistry--: xref:utils/cryptography.adoc#SignerZKEmail-DKIMRegistry--
+:xref-SignerZKEmail-verifier--: xref:utils/cryptography.adoc#SignerZKEmail-verifier--
+:xref-SignerZKEmail-_setAccountSalt-bytes32-: xref:utils/cryptography.adoc#SignerZKEmail-_setAccountSalt-bytes32-
+:xref-SignerZKEmail-_setDKIMRegistry-contract-IDKIMRegistry-: xref:utils/cryptography.adoc#SignerZKEmail-_setDKIMRegistry-contract-IDKIMRegistry-
+:xref-SignerZKEmail-_setVerifier-contract-IGroth16Verifier-: xref:utils/cryptography.adoc#SignerZKEmail-_setVerifier-contract-IGroth16Verifier-
+:xref-SignerZKEmail-_rawSignatureValidation-bytes32-bytes-: xref:utils/cryptography.adoc#SignerZKEmail-_rawSignatureValidation-bytes32-bytes-
+:xref-SignerZKEmail-InvalidEmailProof-enum-ZKEmailUtils-EmailProofError-: xref:utils/cryptography.adoc#SignerZKEmail-InvalidEmailProof-enum-ZKEmailUtils-EmailProofError-
 :DKIMRegistry: pass:normal[xref:utils/cryptography.adoc#DKIMRegistry[`DKIMRegistry`]]
+:xref-SignerAccessManaged-constructor-address-uint64-: xref:utils/cryptography.adoc#SignerAccessManaged-constructor-address-uint64-
+:xref-SignerAccessManaged-accessManager--: xref:utils/cryptography.adoc#SignerAccessManaged-accessManager--
+:xref-SignerAccessManaged-roleId--: xref:utils/cryptography.adoc#SignerAccessManaged-roleId--
+:xref-SignerAccessManaged-_isAuthorizedMember-address-: xref:utils/cryptography.adoc#SignerAccessManaged-_isAuthorizedMember-address-
+:xref-SignerAccessManaged-_rawSignatureValidation-bytes32-bytes-: xref:utils/cryptography.adoc#SignerAccessManaged-_rawSignatureValidation-bytes32-bytes-
+:xref-ERC7913ZKEmailVerifier-verify-bytes-bytes32-bytes-: xref:utils/cryptography.adoc#ERC7913ZKEmailVerifier-verify-bytes-bytes32-bytes-
+:xref-ERC7913ZKEmailVerifier-_decodeKey-bytes-: xref:utils/cryptography.adoc#ERC7913ZKEmailVerifier-_decodeKey-bytes-
 :DKIMRegistry: pass:normal[xref:utils/cryptography.adoc#DKIMRegistry[`DKIMRegistry`]]
 = Cryptography
 
@@ -36,6 +67,12 @@ A collection of contracts and libraries that implement various signature validat
 :tryDecodeEmailProof: pass:normal[xref:#ZKEmailUtils-tryDecodeEmailProof-bytes-[`++tryDecodeEmailProof++`]]
 :toPubSignals: pass:normal[xref:#ZKEmailUtils-toPubSignals-struct-EmailProof-[`++toPubSignals++`]]
 
+:isValidZKEmail-struct-EmailProof-contract-IDKIMRegistry-contract-IGroth16Verifier-bytes32: pass:normal[xref:#ZKEmailUtils-isValidZKEmail-struct-EmailProof-contract-IDKIMRegistry-contract-IGroth16Verifier-bytes32-[`++isValidZKEmail++`]]
+:isValidZKEmail-struct-EmailProof-contract-IDKIMRegistry-contract-IGroth16Verifier-string---bytes--: pass:normal[xref:#ZKEmailUtils-isValidZKEmail-struct-EmailProof-contract-IDKIMRegistry-contract-IGroth16Verifier-string---bytes---[`++isValidZKEmail++`]]
+:isValidZKEmail-struct-EmailProof-contract-IDKIMRegistry-contract-IGroth16Verifier-string---bytes---enum-ZKEmailUtils-Case: pass:normal[xref:#ZKEmailUtils-isValidZKEmail-struct-EmailProof-contract-IDKIMRegistry-contract-IGroth16Verifier-string---bytes---enum-ZKEmailUtils-Case-[`++isValidZKEmail++`]]
+:tryDecodeEmailProof-bytes: pass:normal[xref:#ZKEmailUtils-tryDecodeEmailProof-bytes-[`++tryDecodeEmailProof++`]]
+:toPubSignals-struct-EmailProof: pass:normal[xref:#ZKEmailUtils-toPubSignals-struct-EmailProof-[`++toPubSignals++`]]
+
 [.contract]
 [[ZKEmailUtils]]
 === `++ZKEmailUtils++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/utils/cryptography/ZKEmailUtils.sol[{github-icon},role=heading-link]
@@ -63,22 +100,22 @@ mechanism to ensure the email was actually sent and received without revealing i
 [.contract-index]
 .Functions
 --
-* `++isValidZKEmail(emailProof, dkimregistry, groth16Verifier, hash)++`
-* `++isValidZKEmail(emailProof, dkimregistry, groth16Verifier, template, templateParams)++`
-* `++isValidZKEmail(emailProof, dkimregistry, groth16Verifier, template, templateParams, stringCase)++`
-* `++tryDecodeEmailProof(input)++`
-* `++toPubSignals(proof)++`
+* {xref-ZKEmailUtils-isValidZKEmail-struct-EmailProof-contract-IDKIMRegistry-contract-IGroth16Verifier-bytes32-}[`++isValidZKEmail(emailProof, dkimregistry, groth16Verifier, hash)++`]
+* {xref-ZKEmailUtils-isValidZKEmail-struct-EmailProof-contract-IDKIMRegistry-contract-IGroth16Verifier-string---bytes---}[`++isValidZKEmail(emailProof, dkimregistry, groth16Verifier, template, templateParams)++`]
+* {xref-ZKEmailUtils-isValidZKEmail-struct-EmailProof-contract-IDKIMRegistry-contract-IGroth16Verifier-string---bytes---enum-ZKEmailUtils-Case-}[`++isValidZKEmail(emailProof, dkimregistry, groth16Verifier, template, templateParams, stringCase)++`]
+* {xref-ZKEmailUtils-tryDecodeEmailProof-bytes-}[`++tryDecodeEmailProof(input)++`]
+* {xref-ZKEmailUtils-toPubSignals-struct-EmailProof-}[`++toPubSignals(proof)++`]
 
 --
 
 [.contract-index]
 .Internal Variables
 --
-* `++uint256 constant DOMAIN_FIELDS++`
-* `++uint256 constant DOMAIN_BYTES++`
-* `++uint256 constant COMMAND_FIELDS++`
-* `++uint256 constant COMMAND_BYTES++`
-* `++uint256 constant Q++`
+* {xref-ZKEmailUtils-DOMAIN_FIELDS-uint256}[`++uint256 constant DOMAIN_FIELDS++`]
+* {xref-ZKEmailUtils-DOMAIN_BYTES-uint256}[`++uint256 constant DOMAIN_BYTES++`]
+* {xref-ZKEmailUtils-COMMAND_FIELDS-uint256}[`++uint256 constant COMMAND_FIELDS++`]
+* {xref-ZKEmailUtils-COMMAND_BYTES-uint256}[`++uint256 constant COMMAND_BYTES++`]
+* {xref-ZKEmailUtils-Q-uint256}[`++uint256 constant Q++`]
 
 --
 
@@ -155,6 +192,11 @@ The base field size for BN254 elliptic curve used in Groth16 proofs.
 :_setKeyHashes: pass:normal[xref:#DKIMRegistry-_setKeyHashes-bytes32-bytes32---[`++_setKeyHashes++`]]
 :_revokeKeyHash: pass:normal[xref:#DKIMRegistry-_revokeKeyHash-bytes32-bytes32-[`++_revokeKeyHash++`]]
 
+:isKeyHashValid-bytes32-bytes32: pass:normal[xref:#DKIMRegistry-isKeyHashValid-bytes32-bytes32-[`++isKeyHashValid++`]]
+:_setKeyHash-bytes32-bytes32: pass:normal[xref:#DKIMRegistry-_setKeyHash-bytes32-bytes32-[`++_setKeyHash++`]]
+:_setKeyHashes-bytes32-bytes32--: pass:normal[xref:#DKIMRegistry-_setKeyHashes-bytes32-bytes32---[`++_setKeyHashes++`]]
+:_revokeKeyHash-bytes32-bytes32: pass:normal[xref:#DKIMRegistry-_revokeKeyHash-bytes32-bytes32-[`++_revokeKeyHash++`]]
+
 [.contract]
 [[DKIMRegistry]]
 === `++DKIMRegistry++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/utils/cryptography/DKIMRegistry.sol[{github-icon},role=heading-link]
@@ -197,10 +239,10 @@ contract MyDKIMRegistry is DKIMRegistry, Ownable {
 [.contract-index]
 .Functions
 --
-* `++isKeyHashValid(domainHash, keyHash)++`
-* `++_setKeyHash(domainHash, keyHash)++`
-* `++_setKeyHashes(domainHash, keyHashes)++`
-* `++_revokeKeyHash(domainHash, keyHash)++`
+* {xref-DKIMRegistry-isKeyHashValid-bytes32-bytes32-}[`++isKeyHashValid(domainHash, keyHash)++`]
+* {xref-DKIMRegistry-_setKeyHash-bytes32-bytes32-}[`++_setKeyHash(domainHash, keyHash)++`]
+* {xref-DKIMRegistry-_setKeyHashes-bytes32-bytes32---}[`++_setKeyHashes(domainHash, keyHashes)++`]
+* {xref-DKIMRegistry-_revokeKeyHash-bytes32-bytes32-}[`++_revokeKeyHash(domainHash, keyHash)++`]
 
 [.contract-subindex-inherited]
 .IDKIMRegistry
@@ -213,8 +255,8 @@ contract MyDKIMRegistry is DKIMRegistry, Ownable {
 
 [.contract-subindex-inherited]
 .IDKIMRegistry
-* `++KeyHashRegistered(domainHash, keyHash)++`
-* `++KeyHashRevoked(domainHash)++`
+* {xref-IDKIMRegistry-KeyHashRegistered-bytes32-bytes32-}[`++KeyHashRegistered(domainHash, keyHash)++`]
+* {xref-IDKIMRegistry-KeyHashRevoked-bytes32-}[`++KeyHashRevoked(domainHash)++`]
 
 --
 
@@ -267,6 +309,14 @@ Emits a {KeyHashRevoked} event.
 :_setVerifier: pass:normal[xref:#SignerZKEmail-_setVerifier-contract-IGroth16Verifier-[`++_setVerifier++`]]
 :_rawSignatureValidation: pass:normal[xref:#SignerZKEmail-_rawSignatureValidation-bytes32-bytes-[`++_rawSignatureValidation++`]]
 
+:accountSalt-: pass:normal[xref:#SignerZKEmail-accountSalt--[`++accountSalt++`]]
+:DKIMRegistry-: pass:normal[xref:#SignerZKEmail-DKIMRegistry--[`++DKIMRegistry++`]]
+:verifier-: pass:normal[xref:#SignerZKEmail-verifier--[`++verifier++`]]
+:_setAccountSalt-bytes32: pass:normal[xref:#SignerZKEmail-_setAccountSalt-bytes32-[`++_setAccountSalt++`]]
+:_setDKIMRegistry-contract-IDKIMRegistry: pass:normal[xref:#SignerZKEmail-_setDKIMRegistry-contract-IDKIMRegistry-[`++_setDKIMRegistry++`]]
+:_setVerifier-contract-IGroth16Verifier: pass:normal[xref:#SignerZKEmail-_setVerifier-contract-IGroth16Verifier-[`++_setVerifier++`]]
+:_rawSignatureValidation-bytes32-bytes: pass:normal[xref:#SignerZKEmail-_rawSignatureValidation-bytes32-bytes-[`++_rawSignatureValidation++`]]
+
 [.contract]
 [[SignerZKEmail]]
 === `++SignerZKEmail++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/utils/cryptography/signers/SignerZKEmail.sol[{github-icon},role=heading-link]
@@ -315,13 +365,13 @@ leave the signer either front-runnable or unusable.
 [.contract-index]
 .Functions
 --
-* `++accountSalt()++`
-* `++DKIMRegistry()++`
-* `++verifier()++`
-* `++_setAccountSalt(accountSalt_)++`
-* `++_setDKIMRegistry(registry_)++`
-* `++_setVerifier(verifier_)++`
-* `++_rawSignatureValidation(hash, signature)++`
+* {xref-SignerZKEmail-accountSalt--}[`++accountSalt()++`]
+* {xref-SignerZKEmail-DKIMRegistry--}[`++DKIMRegistry()++`]
+* {xref-SignerZKEmail-verifier--}[`++verifier()++`]
+* {xref-SignerZKEmail-_setAccountSalt-bytes32-}[`++_setAccountSalt(accountSalt_)++`]
+* {xref-SignerZKEmail-_setDKIMRegistry-contract-IDKIMRegistry-}[`++_setDKIMRegistry(registry_)++`]
+* {xref-SignerZKEmail-_setVerifier-contract-IGroth16Verifier-}[`++_setVerifier(verifier_)++`]
+* {xref-SignerZKEmail-_rawSignatureValidation-bytes32-bytes-}[`++_rawSignatureValidation(hash, signature)++`]
 
 [.contract-subindex-inherited]
 .AbstractSigner
@@ -331,7 +381,7 @@ leave the signer either front-runnable or unusable.
 [.contract-index]
 .Errors
 --
-* `++InvalidEmailProof(err)++`
+* {xref-SignerZKEmail-InvalidEmailProof-enum-ZKEmailUtils-EmailProofError-}[`++InvalidEmailProof(err)++`]
 
 [.contract-subindex-inherited]
 .AbstractSigner
@@ -411,6 +461,12 @@ Proof verification error.
 :_isAuthorizedMember: pass:normal[xref:#SignerAccessManaged-_isAuthorizedMember-address-[`++_isAuthorizedMember++`]]
 :_rawSignatureValidation: pass:normal[xref:#SignerAccessManaged-_rawSignatureValidation-bytes32-bytes-[`++_rawSignatureValidation++`]]
 
+:constructor-address-uint64: pass:normal[xref:#SignerAccessManaged-constructor-address-uint64-[`++constructor++`]]
+:accessManager-: pass:normal[xref:#SignerAccessManaged-accessManager--[`++accessManager++`]]
+:roleId-: pass:normal[xref:#SignerAccessManaged-roleId--[`++roleId++`]]
+:_isAuthorizedMember-address: pass:normal[xref:#SignerAccessManaged-_isAuthorizedMember-address-[`++_isAuthorizedMember++`]]
+:_rawSignatureValidation-bytes32-bytes: pass:normal[xref:#SignerAccessManaged-_rawSignatureValidation-bytes32-bytes-[`++_rawSignatureValidation++`]]
+
 [.contract]
 [[SignerAccessManaged]]
 === `++SignerAccessManaged++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/utils/cryptography/signers/SignerAccessManaged.sol[{github-icon},role=heading-link]
@@ -435,11 +491,11 @@ controllable by anyone.
 [.contract-index]
 .Functions
 --
-* `++constructor(accessManager_, roleId_)++`
-* `++accessManager()++`
-* `++roleId()++`
-* `++_isAuthorizedMember(account)++`
-* `++_rawSignatureValidation(hash, signature)++`
+* {xref-SignerAccessManaged-constructor-address-uint64-}[`++constructor(accessManager_, roleId_)++`]
+* {xref-SignerAccessManaged-accessManager--}[`++accessManager()++`]
+* {xref-SignerAccessManaged-roleId--}[`++roleId()++`]
+* {xref-SignerAccessManaged-_isAuthorizedMember-address-}[`++_isAuthorizedMember(account)++`]
+* {xref-SignerAccessManaged-_rawSignatureValidation-bytes32-bytes-}[`++_rawSignatureValidation(hash, signature)++`]
 
 [.contract-subindex-inherited]
 .AbstractSigner
@@ -492,6 +548,9 @@ A `signature` shorter than the 20-byte address prefix is rejected without revert
 :verify: pass:normal[xref:#ERC7913ZKEmailVerifier-verify-bytes-bytes32-bytes-[`++verify++`]]
 :_decodeKey: pass:normal[xref:#ERC7913ZKEmailVerifier-_decodeKey-bytes-[`++_decodeKey++`]]
 
+:verify-bytes-bytes32-bytes: pass:normal[xref:#ERC7913ZKEmailVerifier-verify-bytes-bytes32-bytes-[`++verify++`]]
+:_decodeKey-bytes: pass:normal[xref:#ERC7913ZKEmailVerifier-_decodeKey-bytes-[`++_decodeKey++`]]
+
 [.contract]
 [[ERC7913ZKEmailVerifier]]
 === `++ERC7913ZKEmailVerifier++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/utils/cryptography/verifiers/ERC7913ZKEmailVerifier.sol[{github-icon},role=heading-link]
@@ -529,8 +588,8 @@ Example of overriding _decodeKey to enforce a specific verifier, registry:
 [.contract-index]
 .Functions
 --
-* `++verify(key, hash, signature)++`
-* `++_decodeKey(key)++`
+* {xref-ERC7913ZKEmailVerifier-verify-bytes-bytes32-bytes-}[`++verify(key, hash, signature)++`]
+* {xref-ERC7913ZKEmailVerifier-_decodeKey-bytes-}[`++_decodeKey(key)++`]
 
 [.contract-subindex-inherited]
 .IERC7913SignatureVerifier

@@ -1,5 +1,23 @@
 :github-icon: pass:[<svg class="icon"><use href="#github-icon"/></svg>]
 :TimelockControllerEnumerable: pass:normal[xref:governance.adoc#TimelockControllerEnumerable[`TimelockControllerEnumerable`]]
+:xref-TimelockControllerEnumerable-schedule-address-uint256-bytes-bytes32-bytes32-uint256-: xref:governance.adoc#TimelockControllerEnumerable-schedule-address-uint256-bytes-bytes32-bytes32-uint256-
+:xref-TimelockControllerEnumerable-scheduleBatch-address---uint256---bytes---bytes32-bytes32-uint256-: xref:governance.adoc#TimelockControllerEnumerable-scheduleBatch-address---uint256---bytes---bytes32-bytes32-uint256-
+:xref-TimelockControllerEnumerable-cancel-bytes32-: xref:governance.adoc#TimelockControllerEnumerable-cancel-bytes32-
+:xref-TimelockControllerEnumerable-operations--: xref:governance.adoc#TimelockControllerEnumerable-operations--
+:xref-TimelockControllerEnumerable-operations-uint256-uint256-: xref:governance.adoc#TimelockControllerEnumerable-operations-uint256-uint256-
+:xref-TimelockControllerEnumerable-operationsCount--: xref:governance.adoc#TimelockControllerEnumerable-operationsCount--
+:xref-TimelockControllerEnumerable-operation-uint256-: xref:governance.adoc#TimelockControllerEnumerable-operation-uint256-
+:xref-TimelockControllerEnumerable-operation-bytes32-: xref:governance.adoc#TimelockControllerEnumerable-operation-bytes32-
+:xref-TimelockControllerEnumerable-operationsBatch--: xref:governance.adoc#TimelockControllerEnumerable-operationsBatch--
+:xref-TimelockControllerEnumerable-operationsBatch-uint256-uint256-: xref:governance.adoc#TimelockControllerEnumerable-operationsBatch-uint256-uint256-
+:xref-TimelockControllerEnumerable-operationsBatchCount--: xref:governance.adoc#TimelockControllerEnumerable-operationsBatchCount--
+:xref-TimelockControllerEnumerable-operationBatch-uint256-: xref:governance.adoc#TimelockControllerEnumerable-operationBatch-uint256-
+:xref-TimelockControllerEnumerable-operationBatch-bytes32-: xref:governance.adoc#TimelockControllerEnumerable-operationBatch-bytes32-
+:xref-TimelockControllerEnumerable-OperationIndexNotFound-uint256-: xref:governance.adoc#TimelockControllerEnumerable-OperationIndexNotFound-uint256-
+:xref-TimelockControllerEnumerable-OperationIdNotFound-bytes32-: xref:governance.adoc#TimelockControllerEnumerable-OperationIdNotFound-bytes32-
+:xref-TimelockControllerEnumerable-OperationBatchIndexNotFound-uint256-: xref:governance.adoc#TimelockControllerEnumerable-OperationBatchIndexNotFound-uint256-
+:xref-TimelockControllerEnumerable-OperationBatchIdNotFound-bytes32-: xref:governance.adoc#TimelockControllerEnumerable-OperationBatchIdNotFound-bytes32-
+:xref-TimelockControllerEnumerable-InvalidIndexRange-uint256-uint256-: xref:governance.adoc#TimelockControllerEnumerable-InvalidIndexRange-uint256-uint256-
 = Governance
 
 [.readme-notice]
@@ -32,6 +50,20 @@ This directory includes extensions and utilities for on-chain governance.
 :operationBatch: pass:normal[xref:#TimelockControllerEnumerable-operationBatch-uint256-[`++operationBatch++`]]
 :operationBatch: pass:normal[xref:#TimelockControllerEnumerable-operationBatch-bytes32-[`++operationBatch++`]]
 
+:schedule-address-uint256-bytes-bytes32-bytes32-uint256: pass:normal[xref:#TimelockControllerEnumerable-schedule-address-uint256-bytes-bytes32-bytes32-uint256-[`++schedule++`]]
+:scheduleBatch-address---uint256---bytes---bytes32-bytes32-uint256: pass:normal[xref:#TimelockControllerEnumerable-scheduleBatch-address---uint256---bytes---bytes32-bytes32-uint256-[`++scheduleBatch++`]]
+:cancel-bytes32: pass:normal[xref:#TimelockControllerEnumerable-cancel-bytes32-[`++cancel++`]]
+:operations-: pass:normal[xref:#TimelockControllerEnumerable-operations--[`++operations++`]]
+:operations-uint256-uint256: pass:normal[xref:#TimelockControllerEnumerable-operations-uint256-uint256-[`++operations++`]]
+:operationsCount-: pass:normal[xref:#TimelockControllerEnumerable-operationsCount--[`++operationsCount++`]]
+:operation-uint256: pass:normal[xref:#TimelockControllerEnumerable-operation-uint256-[`++operation++`]]
+:operation-bytes32: pass:normal[xref:#TimelockControllerEnumerable-operation-bytes32-[`++operation++`]]
+:operationsBatch-: pass:normal[xref:#TimelockControllerEnumerable-operationsBatch--[`++operationsBatch++`]]
+:operationsBatch-uint256-uint256: pass:normal[xref:#TimelockControllerEnumerable-operationsBatch-uint256-uint256-[`++operationsBatch++`]]
+:operationsBatchCount-: pass:normal[xref:#TimelockControllerEnumerable-operationsBatchCount--[`++operationsBatchCount++`]]
+:operationBatch-uint256: pass:normal[xref:#TimelockControllerEnumerable-operationBatch-uint256-[`++operationBatch++`]]
+:operationBatch-bytes32: pass:normal[xref:#TimelockControllerEnumerable-operationBatch-bytes32-[`++operationBatch++`]]
+
 [.contract]
 [[TimelockControllerEnumerable]]
 === `++TimelockControllerEnumerable++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/governance/TimelockControllerEnumerable.sol[{github-icon},role=heading-link]
@@ -46,19 +78,19 @@ Extends the TimelockController to allow for enumerable operations
 [.contract-index]
 .Functions
 --
-* `++schedule(target, value, data, predecessor, salt, delay)++`
-* `++scheduleBatch(targets, values, payloads, predecessor, salt, delay)++`
-* `++cancel(id)++`
-* `++operations()++`
-* `++operations(start, end)++`
-* `++operationsCount()++`
-* `++operation(index)++`
-* `++operation(id)++`
-* `++operationsBatch()++`
-* `++operationsBatch(start, end)++`
-* `++operationsBatchCount()++`
-* `++operationBatch(index)++`
-* `++operationBatch(id)++`
+* {xref-TimelockControllerEnumerable-schedule-address-uint256-bytes-bytes32-bytes32-uint256-}[`++schedule(target, value, data, predecessor, salt, delay)++`]
+* {xref-TimelockControllerEnumerable-scheduleBatch-address---uint256---bytes---bytes32-bytes32-uint256-}[`++scheduleBatch(targets, values, payloads, predecessor, salt, delay)++`]
+* {xref-TimelockControllerEnumerable-cancel-bytes32-}[`++cancel(id)++`]
+* {xref-TimelockControllerEnumerable-operations--}[`++operations()++`]
+* {xref-TimelockControllerEnumerable-operations-uint256-uint256-}[`++operations(start, end)++`]
+* {xref-TimelockControllerEnumerable-operationsCount--}[`++operationsCount()++`]
+* {xref-TimelockControllerEnumerable-operation-uint256-}[`++operation(index)++`]
+* {xref-TimelockControllerEnumerable-operation-bytes32-}[`++operation(id)++`]
+* {xref-TimelockControllerEnumerable-operationsBatch--}[`++operationsBatch()++`]
+* {xref-TimelockControllerEnumerable-operationsBatch-uint256-uint256-}[`++operationsBatch(start, end)++`]
+* {xref-TimelockControllerEnumerable-operationsBatchCount--}[`++operationsBatchCount()++`]
+* {xref-TimelockControllerEnumerable-operationBatch-uint256-}[`++operationBatch(index)++`]
+* {xref-TimelockControllerEnumerable-operationBatch-bytes32-}[`++operationBatch(id)++`]
 
 [.contract-subindex-inherited]
 .TimelockController
@@ -166,11 +198,11 @@ Extends the TimelockController to allow for enumerable operations
 [.contract-index]
 .Errors
 --
-* `++OperationIndexNotFound(index)++`
-* `++OperationIdNotFound(id)++`
-* `++OperationBatchIndexNotFound(index)++`
-* `++OperationBatchIdNotFound(id)++`
-* `++InvalidIndexRange(start, end)++`
+* {xref-TimelockControllerEnumerable-OperationIndexNotFound-uint256-}[`++OperationIndexNotFound(index)++`]
+* {xref-TimelockControllerEnumerable-OperationIdNotFound-bytes32-}[`++OperationIdNotFound(id)++`]
+* {xref-TimelockControllerEnumerable-OperationBatchIndexNotFound-uint256-}[`++OperationBatchIndexNotFound(index)++`]
+* {xref-TimelockControllerEnumerable-OperationBatchIdNotFound-bytes32-}[`++OperationBatchIdNotFound(id)++`]
+* {xref-TimelockControllerEnumerable-InvalidIndexRange-uint256-uint256-}[`++InvalidIndexRange(start, end)++`]
 
 [.contract-subindex-inherited]
 .TimelockController

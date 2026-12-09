@@ -21,31 +21,237 @@
 :SignerAccessManaged: pass:normal[xref:utils/cryptography.adoc#SignerAccessManaged[`SignerAccessManaged`]]
 :SignerAccessManaged: pass:normal[xref:utils/cryptography.adoc#SignerAccessManaged[`SignerAccessManaged`]]
 :RoleAccountFactory: pass:normal[xref:account.adoc#RoleAccountFactory[`RoleAccountFactory`]]
+:xref-RoleAccount-constructor--: xref:account.adoc#RoleAccount-constructor--
+:xref-RoleAccount-accessManager--: xref:account.adoc#RoleAccount-accessManager--
+:xref-RoleAccount-roleId--: xref:account.adoc#RoleAccount-roleId--
+:xref-RoleAccount-_erc7821AuthorizedExecutor-address-bytes32-bytes-: xref:account.adoc#RoleAccount-_erc7821AuthorizedExecutor-address-bytes32-bytes-
+:xref-RoleAccount-receive--: xref:account.adoc#RoleAccount-receive--
+:xref-SignerAccessManaged-_isAuthorizedMember-address-: xref:utils/cryptography.adoc#SignerAccessManaged-_isAuthorizedMember-address-
+:xref-SignerAccessManaged-_rawSignatureValidation-bytes32-bytes-: xref:utils/cryptography.adoc#SignerAccessManaged-_rawSignatureValidation-bytes32-bytes-
+:xref-RoleAccount-RoleAccountDirectCallNotAllowed--: xref:account.adoc#RoleAccount-RoleAccountDirectCallNotAllowed--
+:xref-RoleAccount-RoleAccountInvalidImmutableArgs--: xref:account.adoc#RoleAccount-RoleAccountInvalidImmutableArgs--
 :RoleAccount: pass:normal[xref:account.adoc#RoleAccount[`RoleAccount`]]
 :RoleAccount: pass:normal[xref:account.adoc#RoleAccount[`RoleAccount`]]
+:xref-RoleAccountFactory-constructor--: xref:account.adoc#RoleAccountFactory-constructor--
+:xref-RoleAccountFactory-getRoleAccount-address-uint64-: xref:account.adoc#RoleAccountFactory-getRoleAccount-address-uint64-
+:xref-RoleAccountFactory-getImplementation--: xref:account.adoc#RoleAccountFactory-getImplementation--
+:xref-RoleAccountFactory-deployRoleAccount-address-uint64-: xref:account.adoc#RoleAccountFactory-deployRoleAccount-address-uint64-
+:xref-RoleAccountFactory-_deployImplementation--: xref:account.adoc#RoleAccountFactory-_deployImplementation--
+:xref-RoleAccountFactory-RoleAccountDeployed-address-uint64-address-: xref:account.adoc#RoleAccountFactory-RoleAccountDeployed-address-uint64-address-
 :RoleAccount: pass:normal[xref:account.adoc#RoleAccount[`RoleAccount`]]
 :RoleAccount: pass:normal[xref:account.adoc#RoleAccount[`RoleAccount`]]
 :RoleAccount: pass:normal[xref:account.adoc#RoleAccount[`RoleAccount`]]
 :ERC7579DelayedExecutor: pass:normal[xref:account.adoc#ERC7579DelayedExecutor[`ERC7579DelayedExecutor`]]
+:xref-ERC7579Executor-isModuleType-uint256-: xref:account.adoc#ERC7579Executor-isModuleType-uint256-
+:xref-ERC7579Executor-execute-address-bytes32-bytes32-bytes-: xref:account.adoc#ERC7579Executor-execute-address-bytes32-bytes32-bytes-
+:xref-ERC7579Executor-_validateExecution-address-bytes32-bytes32-bytes-: xref:account.adoc#ERC7579Executor-_validateExecution-address-bytes32-bytes32-bytes-
+:xref-ERC7579Executor-_execute-address-bytes32-bytes32-bytes-: xref:account.adoc#ERC7579Executor-_execute-address-bytes32-bytes32-bytes-
+:xref-ERC7579Executor-ERC7579ExecutorOperationExecuted-address-bytes32-bytes32-bytes-: xref:account.adoc#ERC7579Executor-ERC7579ExecutorOperationExecuted-address-bytes32-bytes32-bytes-
 :ERC7579Executor: pass:normal[xref:account.adoc#ERC7579Executor[`ERC7579Executor`]]
+:xref-ERC7579DelayedExecutor-state-address-bytes32-bytes32-bytes-: xref:account.adoc#ERC7579DelayedExecutor-state-address-bytes32-bytes32-bytes-
+:xref-ERC7579DelayedExecutor-state-bytes32-: xref:account.adoc#ERC7579DelayedExecutor-state-bytes32-
+:xref-ERC7579DelayedExecutor-minSetback--: xref:account.adoc#ERC7579DelayedExecutor-minSetback--
+:xref-ERC7579DelayedExecutor-getDelay-address-: xref:account.adoc#ERC7579DelayedExecutor-getDelay-address-
+:xref-ERC7579DelayedExecutor-getExpiration-address-: xref:account.adoc#ERC7579DelayedExecutor-getExpiration-address-
+:xref-ERC7579DelayedExecutor-getSchedule-address-bytes32-bytes32-bytes-: xref:account.adoc#ERC7579DelayedExecutor-getSchedule-address-bytes32-bytes32-bytes-
+:xref-ERC7579DelayedExecutor-getSchedule-bytes32-: xref:account.adoc#ERC7579DelayedExecutor-getSchedule-bytes32-
+:xref-ERC7579DelayedExecutor-hashOperation-address-bytes32-bytes32-bytes-: xref:account.adoc#ERC7579DelayedExecutor-hashOperation-address-bytes32-bytes32-bytes-
+:xref-ERC7579DelayedExecutor-defaultExpiration--: xref:account.adoc#ERC7579DelayedExecutor-defaultExpiration--
+:xref-ERC7579DelayedExecutor-onInstall-bytes-: xref:account.adoc#ERC7579DelayedExecutor-onInstall-bytes-
+:xref-ERC7579DelayedExecutor-setDelay-uint32-: xref:account.adoc#ERC7579DelayedExecutor-setDelay-uint32-
+:xref-ERC7579DelayedExecutor-setExpiration-uint32-: xref:account.adoc#ERC7579DelayedExecutor-setExpiration-uint32-
+:xref-ERC7579DelayedExecutor-schedule-address-bytes32-bytes32-bytes-: xref:account.adoc#ERC7579DelayedExecutor-schedule-address-bytes32-bytes32-bytes-
+:xref-ERC7579DelayedExecutor-cancel-address-bytes32-bytes32-bytes-: xref:account.adoc#ERC7579DelayedExecutor-cancel-address-bytes32-bytes32-bytes-
+:xref-ERC7579DelayedExecutor-onUninstall-bytes-: xref:account.adoc#ERC7579DelayedExecutor-onUninstall-bytes-
+:xref-ERC7579DelayedExecutor-_validateExecution-address-bytes32-bytes32-bytes-: xref:account.adoc#ERC7579DelayedExecutor-_validateExecution-address-bytes32-bytes32-bytes-
+:xref-ERC7579DelayedExecutor-_validateCancel-address-bytes32-bytes32-bytes-: xref:account.adoc#ERC7579DelayedExecutor-_validateCancel-address-bytes32-bytes32-bytes-
+:xref-ERC7579DelayedExecutor-_validateSchedule-address-bytes32-bytes32-bytes-: xref:account.adoc#ERC7579DelayedExecutor-_validateSchedule-address-bytes32-bytes32-bytes-
+:xref-ERC7579DelayedExecutor-_setDelay-address-uint32-uint32-: xref:account.adoc#ERC7579DelayedExecutor-_setDelay-address-uint32-uint32-
+:xref-ERC7579DelayedExecutor-_setExpiration-address-uint32-: xref:account.adoc#ERC7579DelayedExecutor-_setExpiration-address-uint32-
+:xref-ERC7579DelayedExecutor-_scheduleAt-address-bytes32-bytes32-bytes-uint48-uint32-: xref:account.adoc#ERC7579DelayedExecutor-_scheduleAt-address-bytes32-bytes32-bytes-uint48-uint32-
+:xref-ERC7579DelayedExecutor-_execute-address-bytes32-bytes32-bytes-: xref:account.adoc#ERC7579DelayedExecutor-_execute-address-bytes32-bytes32-bytes-
+:xref-ERC7579DelayedExecutor-_cancel-address-bytes32-bytes-bytes32-: xref:account.adoc#ERC7579DelayedExecutor-_cancel-address-bytes32-bytes-bytes32-
+:xref-ERC7579DelayedExecutor-_validateStateBitmap-bytes32-bytes32-: xref:account.adoc#ERC7579DelayedExecutor-_validateStateBitmap-bytes32-bytes32-
+:xref-ERC7579DelayedExecutor-_encodeStateBitmap-enum-ERC7579DelayedExecutor-OperationState-: xref:account.adoc#ERC7579DelayedExecutor-_encodeStateBitmap-enum-ERC7579DelayedExecutor-OperationState-
+:xref-ERC7579Executor-isModuleType-uint256-: xref:account.adoc#ERC7579Executor-isModuleType-uint256-
+:xref-ERC7579Executor-execute-address-bytes32-bytes32-bytes-: xref:account.adoc#ERC7579Executor-execute-address-bytes32-bytes32-bytes-
+:xref-ERC7579DelayedExecutor-ERC7579ExecutorOperationScheduled-address-bytes32-bytes32-bytes32-bytes-uint48-: xref:account.adoc#ERC7579DelayedExecutor-ERC7579ExecutorOperationScheduled-address-bytes32-bytes32-bytes32-bytes-uint48-
+:xref-ERC7579DelayedExecutor-ERC7579ExecutorOperationCanceled-address-bytes32-: xref:account.adoc#ERC7579DelayedExecutor-ERC7579ExecutorOperationCanceled-address-bytes32-
+:xref-ERC7579DelayedExecutor-ERC7579ExecutorDelayUpdated-address-uint32-uint48-: xref:account.adoc#ERC7579DelayedExecutor-ERC7579ExecutorDelayUpdated-address-uint32-uint48-
+:xref-ERC7579DelayedExecutor-ERC7579ExecutorExpirationUpdated-address-uint32-: xref:account.adoc#ERC7579DelayedExecutor-ERC7579ExecutorExpirationUpdated-address-uint32-
+:xref-ERC7579Executor-ERC7579ExecutorOperationExecuted-address-bytes32-bytes32-bytes-: xref:account.adoc#ERC7579Executor-ERC7579ExecutorOperationExecuted-address-bytes32-bytes32-bytes-
+:xref-ERC7579DelayedExecutor-ERC7579ExecutorUnexpectedOperationState-bytes32-enum-ERC7579DelayedExecutor-OperationState-bytes32-: xref:account.adoc#ERC7579DelayedExecutor-ERC7579ExecutorUnexpectedOperationState-bytes32-enum-ERC7579DelayedExecutor-OperationState-bytes32-
+:xref-ERC7579DelayedExecutor-ERC7579ExecutorModuleNotInstalled--: xref:account.adoc#ERC7579DelayedExecutor-ERC7579ExecutorModuleNotInstalled--
 :ERC7579Executor-_execute: pass:normal[xref:account.adoc#ERC7579Executor-_execute-address-bytes32-bytes32-bytes-[`ERC7579Executor._execute`]]
 :ERC7579Executor-_execute: pass:normal[xref:account.adoc#ERC7579Executor-_execute-address-bytes32-bytes32-bytes-[`ERC7579Executor._execute`]]
 :ERC7579Executor: pass:normal[xref:account.adoc#ERC7579Executor[`ERC7579Executor`]]
+:xref-ERC7579SelectorExecutor-isAuthorized-address-bytes4-: xref:account.adoc#ERC7579SelectorExecutor-isAuthorized-address-bytes4-
+:xref-ERC7579SelectorExecutor-selectors-address-: xref:account.adoc#ERC7579SelectorExecutor-selectors-address-
+:xref-ERC7579SelectorExecutor-onInstall-bytes-: xref:account.adoc#ERC7579SelectorExecutor-onInstall-bytes-
+:xref-ERC7579SelectorExecutor-onUninstall-bytes-: xref:account.adoc#ERC7579SelectorExecutor-onUninstall-bytes-
+:xref-ERC7579SelectorExecutor-addSelectors-bytes4---: xref:account.adoc#ERC7579SelectorExecutor-addSelectors-bytes4---
+:xref-ERC7579SelectorExecutor-removeSelectors-bytes4---: xref:account.adoc#ERC7579SelectorExecutor-removeSelectors-bytes4---
+:xref-ERC7579SelectorExecutor-_addSelectors-address-bytes4---: xref:account.adoc#ERC7579SelectorExecutor-_addSelectors-address-bytes4---
+:xref-ERC7579SelectorExecutor-_removeSelectors-address-bytes4---: xref:account.adoc#ERC7579SelectorExecutor-_removeSelectors-address-bytes4---
+:xref-ERC7579SelectorExecutor-_validateExecution-address-bytes32-bytes32-bytes-: xref:account.adoc#ERC7579SelectorExecutor-_validateExecution-address-bytes32-bytes32-bytes-
+:xref-ERC7579Executor-isModuleType-uint256-: xref:account.adoc#ERC7579Executor-isModuleType-uint256-
+:xref-ERC7579Executor-execute-address-bytes32-bytes32-bytes-: xref:account.adoc#ERC7579Executor-execute-address-bytes32-bytes32-bytes-
+:xref-ERC7579Executor-_execute-address-bytes32-bytes32-bytes-: xref:account.adoc#ERC7579Executor-_execute-address-bytes32-bytes32-bytes-
+:xref-ERC7579SelectorExecutor-ERC7579ExecutorSelectorAuthorized-address-bytes4-: xref:account.adoc#ERC7579SelectorExecutor-ERC7579ExecutorSelectorAuthorized-address-bytes4-
+:xref-ERC7579SelectorExecutor-ERC7579ExecutorSelectorRemoved-address-bytes4-: xref:account.adoc#ERC7579SelectorExecutor-ERC7579ExecutorSelectorRemoved-address-bytes4-
+:xref-ERC7579Executor-ERC7579ExecutorOperationExecuted-address-bytes32-bytes32-bytes-: xref:account.adoc#ERC7579Executor-ERC7579ExecutorOperationExecuted-address-bytes32-bytes32-bytes-
+:xref-ERC7579SelectorExecutor-ERC7579ExecutorSelectorNotAuthorized-bytes4-: xref:account.adoc#ERC7579SelectorExecutor-ERC7579ExecutorSelectorNotAuthorized-bytes4-
 :EnumerableSetExtended-clear: pass:normal[xref:utils.adoc#EnumerableSetExtended-clear-struct-EnumerableSetExtended-Bytes32x2Set-[`EnumerableSetExtended.clear`]]
 :ERC7579Executor-_validateExecution: pass:normal[xref:account.adoc#ERC7579Executor-_validateExecution-address-bytes32-bytes32-bytes-[`ERC7579Executor._validateExecution`]]
+:xref-ERC7579Validator-isModuleType-uint256-: xref:account.adoc#ERC7579Validator-isModuleType-uint256-
+:xref-ERC7579Validator-validateUserOp-struct-PackedUserOperation-bytes32-: xref:account.adoc#ERC7579Validator-validateUserOp-struct-PackedUserOperation-bytes32-
+:xref-ERC7579Validator-isValidSignatureWithSender-address-bytes32-bytes-: xref:account.adoc#ERC7579Validator-isValidSignatureWithSender-address-bytes32-bytes-
+:xref-ERC7579Validator-_rawERC7579Validation-address-bytes32-bytes-: xref:account.adoc#ERC7579Validator-_rawERC7579Validation-address-bytes32-bytes-
 :ERC7579Validator: pass:normal[xref:account.adoc#ERC7579Validator[`ERC7579Validator`]]
+:xref-ERC7579Signature-signer-address-: xref:account.adoc#ERC7579Signature-signer-address-
+:xref-ERC7579Signature-onInstall-bytes-: xref:account.adoc#ERC7579Signature-onInstall-bytes-
+:xref-ERC7579Signature-onUninstall-bytes-: xref:account.adoc#ERC7579Signature-onUninstall-bytes-
+:xref-ERC7579Signature-setSigner-bytes-: xref:account.adoc#ERC7579Signature-setSigner-bytes-
+:xref-ERC7579Signature-_setSigner-address-bytes-: xref:account.adoc#ERC7579Signature-_setSigner-address-bytes-
+:xref-ERC7579Signature-_rawERC7579Validation-address-bytes32-bytes-: xref:account.adoc#ERC7579Signature-_rawERC7579Validation-address-bytes32-bytes-
+:xref-ERC7579Validator-isModuleType-uint256-: xref:account.adoc#ERC7579Validator-isModuleType-uint256-
+:xref-ERC7579Validator-validateUserOp-struct-PackedUserOperation-bytes32-: xref:account.adoc#ERC7579Validator-validateUserOp-struct-PackedUserOperation-bytes32-
+:xref-ERC7579Validator-isValidSignatureWithSender-address-bytes32-bytes-: xref:account.adoc#ERC7579Validator-isValidSignatureWithSender-address-bytes32-bytes-
+:xref-ERC7579Signature-ERC7579SignatureSignerSet-address-bytes-: xref:account.adoc#ERC7579Signature-ERC7579SignatureSignerSet-address-bytes-
+:xref-ERC7579Signature-ERC7579SignatureInvalidSignerLength--: xref:account.adoc#ERC7579Signature-ERC7579SignatureInvalidSignerLength--
 :ERC7579Validator-_rawERC7579Validation: pass:normal[xref:account.adoc#ERC7579Validator-_rawERC7579Validation-address-bytes32-bytes-[`ERC7579Validator._rawERC7579Validation`]]
 :ERC7579Validator: pass:normal[xref:account.adoc#ERC7579Validator[`ERC7579Validator`]]
+:xref-ERC7579Multisig-onInstall-bytes-: xref:account.adoc#ERC7579Multisig-onInstall-bytes-
+:xref-ERC7579Multisig-onUninstall-bytes-: xref:account.adoc#ERC7579Multisig-onUninstall-bytes-
+:xref-ERC7579Multisig-getSigners-address-uint64-uint64-: xref:account.adoc#ERC7579Multisig-getSigners-address-uint64-uint64-
+:xref-ERC7579Multisig-getSignerCount-address-: xref:account.adoc#ERC7579Multisig-getSignerCount-address-
+:xref-ERC7579Multisig-isSigner-address-bytes-: xref:account.adoc#ERC7579Multisig-isSigner-address-bytes-
+:xref-ERC7579Multisig-threshold-address-: xref:account.adoc#ERC7579Multisig-threshold-address-
+:xref-ERC7579Multisig-addSigners-bytes---: xref:account.adoc#ERC7579Multisig-addSigners-bytes---
+:xref-ERC7579Multisig-removeSigners-bytes---: xref:account.adoc#ERC7579Multisig-removeSigners-bytes---
+:xref-ERC7579Multisig-setThreshold-uint64-: xref:account.adoc#ERC7579Multisig-setThreshold-uint64-
+:xref-ERC7579Multisig-_rawERC7579Validation-address-bytes32-bytes-: xref:account.adoc#ERC7579Multisig-_rawERC7579Validation-address-bytes32-bytes-
+:xref-ERC7579Multisig-_addSigners-address-bytes---: xref:account.adoc#ERC7579Multisig-_addSigners-address-bytes---
+:xref-ERC7579Multisig-_removeSigners-address-bytes---: xref:account.adoc#ERC7579Multisig-_removeSigners-address-bytes---
+:xref-ERC7579Multisig-_setThreshold-address-uint64-: xref:account.adoc#ERC7579Multisig-_setThreshold-address-uint64-
+:xref-ERC7579Multisig-_validateReachableThreshold-address-: xref:account.adoc#ERC7579Multisig-_validateReachableThreshold-address-
+:xref-ERC7579Multisig-_validateSignatures-address-bytes32-bytes---bytes---: xref:account.adoc#ERC7579Multisig-_validateSignatures-address-bytes32-bytes---bytes---
+:xref-ERC7579Multisig-_validateThreshold-address-bytes---: xref:account.adoc#ERC7579Multisig-_validateThreshold-address-bytes---
+:xref-ERC7579Validator-isModuleType-uint256-: xref:account.adoc#ERC7579Validator-isModuleType-uint256-
+:xref-ERC7579Validator-validateUserOp-struct-PackedUserOperation-bytes32-: xref:account.adoc#ERC7579Validator-validateUserOp-struct-PackedUserOperation-bytes32-
+:xref-ERC7579Validator-isValidSignatureWithSender-address-bytes32-bytes-: xref:account.adoc#ERC7579Validator-isValidSignatureWithSender-address-bytes32-bytes-
+:xref-ERC7579Multisig-ERC7913SignerAdded-address-bytes-: xref:account.adoc#ERC7579Multisig-ERC7913SignerAdded-address-bytes-
+:xref-ERC7579Multisig-ERC7913SignerRemoved-address-bytes-: xref:account.adoc#ERC7579Multisig-ERC7913SignerRemoved-address-bytes-
+:xref-ERC7579Multisig-ERC7913ThresholdSet-address-uint64-: xref:account.adoc#ERC7579Multisig-ERC7913ThresholdSet-address-uint64-
+:xref-ERC7579Multisig-ERC7579MultisigAlreadyExists-bytes-: xref:account.adoc#ERC7579Multisig-ERC7579MultisigAlreadyExists-bytes-
+:xref-ERC7579Multisig-ERC7579MultisigNonexistentSigner-bytes-: xref:account.adoc#ERC7579Multisig-ERC7579MultisigNonexistentSigner-bytes-
+:xref-ERC7579Multisig-ERC7579MultisigInvalidSigner-bytes-: xref:account.adoc#ERC7579Multisig-ERC7579MultisigInvalidSigner-bytes-
+:xref-ERC7579Multisig-ERC7579MultisigZeroThreshold--: xref:account.adoc#ERC7579Multisig-ERC7579MultisigZeroThreshold--
+:xref-ERC7579Multisig-ERC7579MultisigUnreachableThreshold-uint64-uint64-: xref:account.adoc#ERC7579Multisig-ERC7579MultisigUnreachableThreshold-uint64-uint64-
 :ERC7579DelayedExecutor-onInstall: pass:normal[xref:account.adoc#ERC7579DelayedExecutor-onInstall-bytes-[`ERC7579DelayedExecutor.onInstall`]]
 :ERC7579DelayedExecutor-onUninstall: pass:normal[xref:account.adoc#ERC7579DelayedExecutor-onUninstall-bytes-[`ERC7579DelayedExecutor.onUninstall`]]
 :ERC7579Multisig: pass:normal[xref:account.adoc#ERC7579Multisig[`ERC7579Multisig`]]
+:xref-ERC7579MultisigWeighted-onInstall-bytes-: xref:account.adoc#ERC7579MultisigWeighted-onInstall-bytes-
+:xref-ERC7579MultisigWeighted-onUninstall-bytes-: xref:account.adoc#ERC7579MultisigWeighted-onUninstall-bytes-
+:xref-ERC7579MultisigWeighted-signerWeight-address-bytes-: xref:account.adoc#ERC7579MultisigWeighted-signerWeight-address-bytes-
+:xref-ERC7579MultisigWeighted-totalWeight-address-: xref:account.adoc#ERC7579MultisigWeighted-totalWeight-address-
+:xref-ERC7579MultisigWeighted-setSignerWeights-bytes---uint64---: xref:account.adoc#ERC7579MultisigWeighted-setSignerWeights-bytes---uint64---
+:xref-ERC7579MultisigWeighted-_setSignerWeights-address-bytes---uint64---: xref:account.adoc#ERC7579MultisigWeighted-_setSignerWeights-address-bytes---uint64---
+:xref-ERC7579MultisigWeighted-_addSigners-address-bytes---: xref:account.adoc#ERC7579MultisigWeighted-_addSigners-address-bytes---
+:xref-ERC7579MultisigWeighted-_removeSigners-address-bytes---: xref:account.adoc#ERC7579MultisigWeighted-_removeSigners-address-bytes---
+:xref-ERC7579MultisigWeighted-_validateReachableThreshold-address-: xref:account.adoc#ERC7579MultisigWeighted-_validateReachableThreshold-address-
+:xref-ERC7579MultisigWeighted-_validateThreshold-address-bytes---: xref:account.adoc#ERC7579MultisigWeighted-_validateThreshold-address-bytes---
+:xref-ERC7579Multisig-getSigners-address-uint64-uint64-: xref:account.adoc#ERC7579Multisig-getSigners-address-uint64-uint64-
+:xref-ERC7579Multisig-getSignerCount-address-: xref:account.adoc#ERC7579Multisig-getSignerCount-address-
+:xref-ERC7579Multisig-isSigner-address-bytes-: xref:account.adoc#ERC7579Multisig-isSigner-address-bytes-
+:xref-ERC7579Multisig-threshold-address-: xref:account.adoc#ERC7579Multisig-threshold-address-
+:xref-ERC7579Multisig-addSigners-bytes---: xref:account.adoc#ERC7579Multisig-addSigners-bytes---
+:xref-ERC7579Multisig-removeSigners-bytes---: xref:account.adoc#ERC7579Multisig-removeSigners-bytes---
+:xref-ERC7579Multisig-setThreshold-uint64-: xref:account.adoc#ERC7579Multisig-setThreshold-uint64-
+:xref-ERC7579Multisig-_rawERC7579Validation-address-bytes32-bytes-: xref:account.adoc#ERC7579Multisig-_rawERC7579Validation-address-bytes32-bytes-
+:xref-ERC7579Multisig-_setThreshold-address-uint64-: xref:account.adoc#ERC7579Multisig-_setThreshold-address-uint64-
+:xref-ERC7579Multisig-_validateSignatures-address-bytes32-bytes---bytes---: xref:account.adoc#ERC7579Multisig-_validateSignatures-address-bytes32-bytes---bytes---
+:xref-ERC7579Validator-isModuleType-uint256-: xref:account.adoc#ERC7579Validator-isModuleType-uint256-
+:xref-ERC7579Validator-validateUserOp-struct-PackedUserOperation-bytes32-: xref:account.adoc#ERC7579Validator-validateUserOp-struct-PackedUserOperation-bytes32-
+:xref-ERC7579Validator-isValidSignatureWithSender-address-bytes32-bytes-: xref:account.adoc#ERC7579Validator-isValidSignatureWithSender-address-bytes32-bytes-
+:xref-ERC7579MultisigWeighted-ERC7579MultisigWeightChanged-address-bytes-uint64-: xref:account.adoc#ERC7579MultisigWeighted-ERC7579MultisigWeightChanged-address-bytes-uint64-
+:xref-ERC7579Multisig-ERC7913SignerAdded-address-bytes-: xref:account.adoc#ERC7579Multisig-ERC7913SignerAdded-address-bytes-
+:xref-ERC7579Multisig-ERC7913SignerRemoved-address-bytes-: xref:account.adoc#ERC7579Multisig-ERC7913SignerRemoved-address-bytes-
+:xref-ERC7579Multisig-ERC7913ThresholdSet-address-uint64-: xref:account.adoc#ERC7579Multisig-ERC7913ThresholdSet-address-uint64-
+:xref-ERC7579MultisigWeighted-ERC7579MultisigInvalidWeight-bytes-uint64-: xref:account.adoc#ERC7579MultisigWeighted-ERC7579MultisigInvalidWeight-bytes-uint64-
+:xref-ERC7579MultisigWeighted-ERC7579MultisigMismatchedLength--: xref:account.adoc#ERC7579MultisigWeighted-ERC7579MultisigMismatchedLength--
+:xref-ERC7579Multisig-ERC7579MultisigAlreadyExists-bytes-: xref:account.adoc#ERC7579Multisig-ERC7579MultisigAlreadyExists-bytes-
+:xref-ERC7579Multisig-ERC7579MultisigNonexistentSigner-bytes-: xref:account.adoc#ERC7579Multisig-ERC7579MultisigNonexistentSigner-bytes-
+:xref-ERC7579Multisig-ERC7579MultisigInvalidSigner-bytes-: xref:account.adoc#ERC7579Multisig-ERC7579MultisigInvalidSigner-bytes-
+:xref-ERC7579Multisig-ERC7579MultisigZeroThreshold--: xref:account.adoc#ERC7579Multisig-ERC7579MultisigZeroThreshold--
+:xref-ERC7579Multisig-ERC7579MultisigUnreachableThreshold-uint64-uint64-: xref:account.adoc#ERC7579Multisig-ERC7579MultisigUnreachableThreshold-uint64-uint64-
 :ERC7579Multisig-onUninstall: pass:normal[xref:account.adoc#ERC7579Multisig-onUninstall-bytes-[`ERC7579Multisig.onUninstall`]]
 :ERC7579Multisig-_addSigners: pass:normal[xref:account.adoc#ERC7579Multisig-_addSigners-address-bytes---[`ERC7579Multisig._addSigners`]]
 :ERC7579Multisig-_removeSigners: pass:normal[xref:account.adoc#ERC7579Multisig-_removeSigners-address-bytes---[`ERC7579Multisig._removeSigners`]]
 :ERC7579Multisig-_removeSigners: pass:normal[xref:account.adoc#ERC7579Multisig-_removeSigners-address-bytes---[`ERC7579Multisig._removeSigners`]]
 :ERC7579Multisig: pass:normal[xref:account.adoc#ERC7579Multisig[`ERC7579Multisig`]]
+:xref-ERC7579MultisigConfirmation-_signableConfirmationHash-address-uint256-: xref:account.adoc#ERC7579MultisigConfirmation-_signableConfirmationHash-address-uint256-
+:xref-ERC7579MultisigConfirmation-_addSigners-address-bytes---: xref:account.adoc#ERC7579MultisigConfirmation-_addSigners-address-bytes---
+:xref-ERC7579Multisig-onInstall-bytes-: xref:account.adoc#ERC7579Multisig-onInstall-bytes-
+:xref-ERC7579Multisig-onUninstall-bytes-: xref:account.adoc#ERC7579Multisig-onUninstall-bytes-
+:xref-ERC7579Multisig-getSigners-address-uint64-uint64-: xref:account.adoc#ERC7579Multisig-getSigners-address-uint64-uint64-
+:xref-ERC7579Multisig-getSignerCount-address-: xref:account.adoc#ERC7579Multisig-getSignerCount-address-
+:xref-ERC7579Multisig-isSigner-address-bytes-: xref:account.adoc#ERC7579Multisig-isSigner-address-bytes-
+:xref-ERC7579Multisig-threshold-address-: xref:account.adoc#ERC7579Multisig-threshold-address-
+:xref-ERC7579Multisig-addSigners-bytes---: xref:account.adoc#ERC7579Multisig-addSigners-bytes---
+:xref-ERC7579Multisig-removeSigners-bytes---: xref:account.adoc#ERC7579Multisig-removeSigners-bytes---
+:xref-ERC7579Multisig-setThreshold-uint64-: xref:account.adoc#ERC7579Multisig-setThreshold-uint64-
+:xref-ERC7579Multisig-_rawERC7579Validation-address-bytes32-bytes-: xref:account.adoc#ERC7579Multisig-_rawERC7579Validation-address-bytes32-bytes-
+:xref-ERC7579Multisig-_removeSigners-address-bytes---: xref:account.adoc#ERC7579Multisig-_removeSigners-address-bytes---
+:xref-ERC7579Multisig-_setThreshold-address-uint64-: xref:account.adoc#ERC7579Multisig-_setThreshold-address-uint64-
+:xref-ERC7579Multisig-_validateReachableThreshold-address-: xref:account.adoc#ERC7579Multisig-_validateReachableThreshold-address-
+:xref-ERC7579Multisig-_validateSignatures-address-bytes32-bytes---bytes---: xref:account.adoc#ERC7579Multisig-_validateSignatures-address-bytes32-bytes---bytes---
+:xref-ERC7579Multisig-_validateThreshold-address-bytes---: xref:account.adoc#ERC7579Multisig-_validateThreshold-address-bytes---
+:xref-ERC7579Validator-isModuleType-uint256-: xref:account.adoc#ERC7579Validator-isModuleType-uint256-
+:xref-ERC7579Validator-validateUserOp-struct-PackedUserOperation-bytes32-: xref:account.adoc#ERC7579Validator-validateUserOp-struct-PackedUserOperation-bytes32-
+:xref-ERC7579Validator-isValidSignatureWithSender-address-bytes32-bytes-: xref:account.adoc#ERC7579Validator-isValidSignatureWithSender-address-bytes32-bytes-
+:xref-ERC7579Multisig-ERC7913SignerAdded-address-bytes-: xref:account.adoc#ERC7579Multisig-ERC7913SignerAdded-address-bytes-
+:xref-ERC7579Multisig-ERC7913SignerRemoved-address-bytes-: xref:account.adoc#ERC7579Multisig-ERC7913SignerRemoved-address-bytes-
+:xref-ERC7579Multisig-ERC7913ThresholdSet-address-uint64-: xref:account.adoc#ERC7579Multisig-ERC7913ThresholdSet-address-uint64-
+:xref-ERC7579MultisigConfirmation-ERC7579MultisigInvalidConfirmationSignature-bytes-: xref:account.adoc#ERC7579MultisigConfirmation-ERC7579MultisigInvalidConfirmationSignature-bytes-
+:xref-ERC7579MultisigConfirmation-ERC7579MultisigExpiredConfirmation-uint256-: xref:account.adoc#ERC7579MultisigConfirmation-ERC7579MultisigExpiredConfirmation-uint256-
+:xref-ERC7579Multisig-ERC7579MultisigAlreadyExists-bytes-: xref:account.adoc#ERC7579Multisig-ERC7579MultisigAlreadyExists-bytes-
+:xref-ERC7579Multisig-ERC7579MultisigNonexistentSigner-bytes-: xref:account.adoc#ERC7579Multisig-ERC7579MultisigNonexistentSigner-bytes-
+:xref-ERC7579Multisig-ERC7579MultisigInvalidSigner-bytes-: xref:account.adoc#ERC7579Multisig-ERC7579MultisigInvalidSigner-bytes-
+:xref-ERC7579Multisig-ERC7579MultisigZeroThreshold--: xref:account.adoc#ERC7579Multisig-ERC7579MultisigZeroThreshold--
+:xref-ERC7579Multisig-ERC7579MultisigUnreachableThreshold-uint64-uint64-: xref:account.adoc#ERC7579Multisig-ERC7579MultisigUnreachableThreshold-uint64-uint64-
 :ERC7579Multisig-_addSigners: pass:normal[xref:account.adoc#ERC7579Multisig-_addSigners-address-bytes---[`ERC7579Multisig._addSigners`]]
 :ERC7579Multisig: pass:normal[xref:account.adoc#ERC7579Multisig[`ERC7579Multisig`]]
+:xref-ERC7579MultisigStorage-presigned-address-bytes-bytes32-: xref:account.adoc#ERC7579MultisigStorage-presigned-address-bytes-bytes32-
+:xref-ERC7579MultisigStorage-presign-address-bytes-bytes32-bytes-: xref:account.adoc#ERC7579MultisigStorage-presign-address-bytes-bytes32-bytes-
+:xref-ERC7579MultisigStorage-_validateSignatures-address-bytes32-bytes---bytes---: xref:account.adoc#ERC7579MultisigStorage-_validateSignatures-address-bytes32-bytes---bytes---
+:xref-ERC7579Multisig-onInstall-bytes-: xref:account.adoc#ERC7579Multisig-onInstall-bytes-
+:xref-ERC7579Multisig-onUninstall-bytes-: xref:account.adoc#ERC7579Multisig-onUninstall-bytes-
+:xref-ERC7579Multisig-getSigners-address-uint64-uint64-: xref:account.adoc#ERC7579Multisig-getSigners-address-uint64-uint64-
+:xref-ERC7579Multisig-getSignerCount-address-: xref:account.adoc#ERC7579Multisig-getSignerCount-address-
+:xref-ERC7579Multisig-isSigner-address-bytes-: xref:account.adoc#ERC7579Multisig-isSigner-address-bytes-
+:xref-ERC7579Multisig-threshold-address-: xref:account.adoc#ERC7579Multisig-threshold-address-
+:xref-ERC7579Multisig-addSigners-bytes---: xref:account.adoc#ERC7579Multisig-addSigners-bytes---
+:xref-ERC7579Multisig-removeSigners-bytes---: xref:account.adoc#ERC7579Multisig-removeSigners-bytes---
+:xref-ERC7579Multisig-setThreshold-uint64-: xref:account.adoc#ERC7579Multisig-setThreshold-uint64-
+:xref-ERC7579Multisig-_rawERC7579Validation-address-bytes32-bytes-: xref:account.adoc#ERC7579Multisig-_rawERC7579Validation-address-bytes32-bytes-
+:xref-ERC7579Multisig-_addSigners-address-bytes---: xref:account.adoc#ERC7579Multisig-_addSigners-address-bytes---
+:xref-ERC7579Multisig-_removeSigners-address-bytes---: xref:account.adoc#ERC7579Multisig-_removeSigners-address-bytes---
+:xref-ERC7579Multisig-_setThreshold-address-uint64-: xref:account.adoc#ERC7579Multisig-_setThreshold-address-uint64-
+:xref-ERC7579Multisig-_validateReachableThreshold-address-: xref:account.adoc#ERC7579Multisig-_validateReachableThreshold-address-
+:xref-ERC7579Multisig-_validateThreshold-address-bytes---: xref:account.adoc#ERC7579Multisig-_validateThreshold-address-bytes---
+:xref-ERC7579Validator-isModuleType-uint256-: xref:account.adoc#ERC7579Validator-isModuleType-uint256-
+:xref-ERC7579Validator-validateUserOp-struct-PackedUserOperation-bytes32-: xref:account.adoc#ERC7579Validator-validateUserOp-struct-PackedUserOperation-bytes32-
+:xref-ERC7579Validator-isValidSignatureWithSender-address-bytes32-bytes-: xref:account.adoc#ERC7579Validator-isValidSignatureWithSender-address-bytes32-bytes-
+:xref-ERC7579MultisigStorage-ERC7579MultisigStoragePresigned-address-bytes32-bytes-: xref:account.adoc#ERC7579MultisigStorage-ERC7579MultisigStoragePresigned-address-bytes32-bytes-
+:xref-ERC7579Multisig-ERC7913SignerAdded-address-bytes-: xref:account.adoc#ERC7579Multisig-ERC7913SignerAdded-address-bytes-
+:xref-ERC7579Multisig-ERC7913SignerRemoved-address-bytes-: xref:account.adoc#ERC7579Multisig-ERC7913SignerRemoved-address-bytes-
+:xref-ERC7579Multisig-ERC7913ThresholdSet-address-uint64-: xref:account.adoc#ERC7579Multisig-ERC7913ThresholdSet-address-uint64-
+:xref-ERC7579Multisig-ERC7579MultisigAlreadyExists-bytes-: xref:account.adoc#ERC7579Multisig-ERC7579MultisigAlreadyExists-bytes-
+:xref-ERC7579Multisig-ERC7579MultisigNonexistentSigner-bytes-: xref:account.adoc#ERC7579Multisig-ERC7579MultisigNonexistentSigner-bytes-
+:xref-ERC7579Multisig-ERC7579MultisigInvalidSigner-bytes-: xref:account.adoc#ERC7579Multisig-ERC7579MultisigInvalidSigner-bytes-
+:xref-ERC7579Multisig-ERC7579MultisigZeroThreshold--: xref:account.adoc#ERC7579Multisig-ERC7579MultisigZeroThreshold--
+:xref-ERC7579Multisig-ERC7579MultisigUnreachableThreshold-uint64-uint64-: xref:account.adoc#ERC7579Multisig-ERC7579MultisigUnreachableThreshold-uint64-uint64-
 :ERC7579Multisig-_validateSignatures: pass:normal[xref:account.adoc#ERC7579Multisig-_validateSignatures-address-bytes32-bytes---bytes---[`ERC7579Multisig._validateSignatures`]]
 = Account
 [.readme-notice]
@@ -74,6 +280,12 @@ This directory includes contracts to build smart accounts and account modules:
 :roleId: pass:normal[xref:#RoleAccount-roleId--[`++roleId++`]]
 :_erc7821AuthorizedExecutor: pass:normal[xref:#RoleAccount-_erc7821AuthorizedExecutor-address-bytes32-bytes-[`++_erc7821AuthorizedExecutor++`]]
 :receive: pass:normal[xref:#RoleAccount-receive--[`++receive++`]]
+
+:constructor-: pass:normal[xref:#RoleAccount-constructor--[`++constructor++`]]
+:accessManager-: pass:normal[xref:#RoleAccount-accessManager--[`++accessManager++`]]
+:roleId-: pass:normal[xref:#RoleAccount-roleId--[`++roleId++`]]
+:_erc7821AuthorizedExecutor-address-bytes32-bytes: pass:normal[xref:#RoleAccount-_erc7821AuthorizedExecutor-address-bytes32-bytes-[`++_erc7821AuthorizedExecutor++`]]
+:receive-: pass:normal[xref:#RoleAccount-receive--[`++receive++`]]
 
 [.contract]
 [[RoleAccount]]
@@ -105,16 +317,16 @@ arguments, so calling the getters on the implementation directly (outside a clon
 [.contract-index]
 .Functions
 --
-* `++constructor()++`
-* `++accessManager()++`
-* `++roleId()++`
-* `++_erc7821AuthorizedExecutor(caller, mode, executionData)++`
-* `++receive()++`
+* {xref-RoleAccount-constructor--}[`++constructor()++`]
+* {xref-RoleAccount-accessManager--}[`++accessManager()++`]
+* {xref-RoleAccount-roleId--}[`++roleId()++`]
+* {xref-RoleAccount-_erc7821AuthorizedExecutor-address-bytes32-bytes-}[`++_erc7821AuthorizedExecutor(caller, mode, executionData)++`]
+* {xref-RoleAccount-receive--}[`++receive()++`]
 
 [.contract-subindex-inherited]
 .SignerAccessManaged
-* `++_isAuthorizedMember(account)++`
-* `++_rawSignatureValidation(hash, signature)++`
+* {xref-SignerAccessManaged-_isAuthorizedMember-address-}[`++_isAuthorizedMember(account)++`]
+* {xref-SignerAccessManaged-_rawSignatureValidation-bytes32-bytes-}[`++_rawSignatureValidation(hash, signature)++`]
 
 [.contract-subindex-inherited]
 .ERC7739
@@ -181,8 +393,8 @@ arguments, so calling the getters on the implementation directly (outside a clon
 [.contract-index]
 .Errors
 --
-* `++RoleAccountDirectCallNotAllowed()++`
-* `++RoleAccountInvalidImmutableArgs()++`
+* {xref-RoleAccount-RoleAccountDirectCallNotAllowed--}[`++RoleAccountDirectCallNotAllowed()++`]
+* {xref-RoleAccount-RoleAccountInvalidImmutableArgs--}[`++RoleAccountInvalidImmutableArgs()++`]
 
 [.contract-subindex-inherited]
 .SignerAccessManaged
@@ -263,6 +475,12 @@ Allow the account to receive ETH.
 :deployRoleAccount: pass:normal[xref:#RoleAccountFactory-deployRoleAccount-address-uint64-[`++deployRoleAccount++`]]
 :_deployImplementation: pass:normal[xref:#RoleAccountFactory-_deployImplementation--[`++_deployImplementation++`]]
 
+:constructor-: pass:normal[xref:#RoleAccountFactory-constructor--[`++constructor++`]]
+:getRoleAccount-address-uint64: pass:normal[xref:#RoleAccountFactory-getRoleAccount-address-uint64-[`++getRoleAccount++`]]
+:getImplementation-: pass:normal[xref:#RoleAccountFactory-getImplementation--[`++getImplementation++`]]
+:deployRoleAccount-address-uint64: pass:normal[xref:#RoleAccountFactory-deployRoleAccount-address-uint64-[`++deployRoleAccount++`]]
+:_deployImplementation-: pass:normal[xref:#RoleAccountFactory-_deployImplementation--[`++_deployImplementation++`]]
+
 [.contract]
 [[RoleAccountFactory]]
 === `++RoleAccountFactory++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/account/RoleAccountFactory.sol[{github-icon},role=heading-link]
@@ -289,18 +507,18 @@ fixed, this is harmless (front-running it only produces the same account).
 [.contract-index]
 .Functions
 --
-* `++constructor()++`
-* `++getRoleAccount(accessManager, roleId)++`
-* `++getImplementation()++`
-* `++deployRoleAccount(accessManager, roleId)++`
-* `++_deployImplementation()++`
+* {xref-RoleAccountFactory-constructor--}[`++constructor()++`]
+* {xref-RoleAccountFactory-getRoleAccount-address-uint64-}[`++getRoleAccount(accessManager, roleId)++`]
+* {xref-RoleAccountFactory-getImplementation--}[`++getImplementation()++`]
+* {xref-RoleAccountFactory-deployRoleAccount-address-uint64-}[`++deployRoleAccount(accessManager, roleId)++`]
+* {xref-RoleAccountFactory-_deployImplementation--}[`++_deployImplementation()++`]
 
 --
 
 [.contract-index]
 .Events
 --
-* `++RoleAccountDeployed(accessManager, roleId, account)++`
+* {xref-RoleAccountFactory-RoleAccountDeployed-address-uint64-address-}[`++RoleAccountDeployed(accessManager, roleId, account)++`]
 
 --
 
@@ -351,6 +569,11 @@ Emitted when a {RoleAccount} is deployed for a role on an access manager.
 :_validateExecution: pass:normal[xref:#ERC7579Executor-_validateExecution-address-bytes32-bytes32-bytes-[`++_validateExecution++`]]
 :_execute: pass:normal[xref:#ERC7579Executor-_execute-address-bytes32-bytes32-bytes-[`++_execute++`]]
 
+:isModuleType-uint256: pass:normal[xref:#ERC7579Executor-isModuleType-uint256-[`++isModuleType++`]]
+:execute-address-bytes32-bytes32-bytes: pass:normal[xref:#ERC7579Executor-execute-address-bytes32-bytes32-bytes-[`++execute++`]]
+:_validateExecution-address-bytes32-bytes32-bytes: pass:normal[xref:#ERC7579Executor-_validateExecution-address-bytes32-bytes32-bytes-[`++_validateExecution++`]]
+:_execute-address-bytes32-bytes32-bytes: pass:normal[xref:#ERC7579Executor-_execute-address-bytes32-bytes32-bytes-[`++_execute++`]]
+
 [.contract]
 [[ERC7579Executor]]
 === `++ERC7579Executor++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/account/modules/ERC7579Executor.sol[{github-icon},role=heading-link]
@@ -375,10 +598,10 @@ security features, see {ERC7579DelayedExecutor}.
 [.contract-index]
 .Functions
 --
-* `++isModuleType(moduleTypeId)++`
-* `++execute(account, salt, mode, data)++`
-* `++_validateExecution(account, salt, mode, data)++`
-* `++_execute(account, mode, salt, executionCalldata)++`
+* {xref-ERC7579Executor-isModuleType-uint256-}[`++isModuleType(moduleTypeId)++`]
+* {xref-ERC7579Executor-execute-address-bytes32-bytes32-bytes-}[`++execute(account, salt, mode, data)++`]
+* {xref-ERC7579Executor-_validateExecution-address-bytes32-bytes32-bytes-}[`++_validateExecution(account, salt, mode, data)++`]
+* {xref-ERC7579Executor-_execute-address-bytes32-bytes32-bytes-}[`++_execute(account, mode, salt, executionCalldata)++`]
 
 [.contract-subindex-inherited]
 .IERC7579Module
@@ -390,7 +613,7 @@ security features, see {ERC7579DelayedExecutor}.
 [.contract-index]
 .Events
 --
-* `++ERC7579ExecutorOperationExecuted(account, salt, mode, executionCalldata)++`
+* {xref-ERC7579Executor-ERC7579ExecutorOperationExecuted-address-bytes32-bytes32-bytes-}[`++ERC7579ExecutorOperationExecuted(account, salt, mode, executionCalldata)++`]
 
 [.contract-subindex-inherited]
 .IERC7579Module
@@ -486,6 +709,32 @@ Emitted when an operation is executed.
 :_validateStateBitmap: pass:normal[xref:#ERC7579DelayedExecutor-_validateStateBitmap-bytes32-bytes32-[`++_validateStateBitmap++`]]
 :_encodeStateBitmap: pass:normal[xref:#ERC7579DelayedExecutor-_encodeStateBitmap-enum-ERC7579DelayedExecutor-OperationState-[`++_encodeStateBitmap++`]]
 
+:state-address-bytes32-bytes32-bytes: pass:normal[xref:#ERC7579DelayedExecutor-state-address-bytes32-bytes32-bytes-[`++state++`]]
+:state-bytes32: pass:normal[xref:#ERC7579DelayedExecutor-state-bytes32-[`++state++`]]
+:minSetback-: pass:normal[xref:#ERC7579DelayedExecutor-minSetback--[`++minSetback++`]]
+:getDelay-address: pass:normal[xref:#ERC7579DelayedExecutor-getDelay-address-[`++getDelay++`]]
+:getExpiration-address: pass:normal[xref:#ERC7579DelayedExecutor-getExpiration-address-[`++getExpiration++`]]
+:getSchedule-address-bytes32-bytes32-bytes: pass:normal[xref:#ERC7579DelayedExecutor-getSchedule-address-bytes32-bytes32-bytes-[`++getSchedule++`]]
+:getSchedule-bytes32: pass:normal[xref:#ERC7579DelayedExecutor-getSchedule-bytes32-[`++getSchedule++`]]
+:hashOperation-address-bytes32-bytes32-bytes: pass:normal[xref:#ERC7579DelayedExecutor-hashOperation-address-bytes32-bytes32-bytes-[`++hashOperation++`]]
+:defaultExpiration-: pass:normal[xref:#ERC7579DelayedExecutor-defaultExpiration--[`++defaultExpiration++`]]
+:onInstall-bytes: pass:normal[xref:#ERC7579DelayedExecutor-onInstall-bytes-[`++onInstall++`]]
+:setDelay-uint32: pass:normal[xref:#ERC7579DelayedExecutor-setDelay-uint32-[`++setDelay++`]]
+:setExpiration-uint32: pass:normal[xref:#ERC7579DelayedExecutor-setExpiration-uint32-[`++setExpiration++`]]
+:schedule-address-bytes32-bytes32-bytes: pass:normal[xref:#ERC7579DelayedExecutor-schedule-address-bytes32-bytes32-bytes-[`++schedule++`]]
+:cancel-address-bytes32-bytes32-bytes: pass:normal[xref:#ERC7579DelayedExecutor-cancel-address-bytes32-bytes32-bytes-[`++cancel++`]]
+:onUninstall-bytes: pass:normal[xref:#ERC7579DelayedExecutor-onUninstall-bytes-[`++onUninstall++`]]
+:_validateExecution-address-bytes32-bytes32-bytes: pass:normal[xref:#ERC7579DelayedExecutor-_validateExecution-address-bytes32-bytes32-bytes-[`++_validateExecution++`]]
+:_validateCancel-address-bytes32-bytes32-bytes: pass:normal[xref:#ERC7579DelayedExecutor-_validateCancel-address-bytes32-bytes32-bytes-[`++_validateCancel++`]]
+:_validateSchedule-address-bytes32-bytes32-bytes: pass:normal[xref:#ERC7579DelayedExecutor-_validateSchedule-address-bytes32-bytes32-bytes-[`++_validateSchedule++`]]
+:_setDelay-address-uint32-uint32: pass:normal[xref:#ERC7579DelayedExecutor-_setDelay-address-uint32-uint32-[`++_setDelay++`]]
+:_setExpiration-address-uint32: pass:normal[xref:#ERC7579DelayedExecutor-_setExpiration-address-uint32-[`++_setExpiration++`]]
+:_scheduleAt-address-bytes32-bytes32-bytes-uint48-uint32: pass:normal[xref:#ERC7579DelayedExecutor-_scheduleAt-address-bytes32-bytes32-bytes-uint48-uint32-[`++_scheduleAt++`]]
+:_execute-address-bytes32-bytes32-bytes: pass:normal[xref:#ERC7579DelayedExecutor-_execute-address-bytes32-bytes32-bytes-[`++_execute++`]]
+:_cancel-address-bytes32-bytes-bytes32: pass:normal[xref:#ERC7579DelayedExecutor-_cancel-address-bytes32-bytes-bytes32-[`++_cancel++`]]
+:_validateStateBitmap-bytes32-bytes32: pass:normal[xref:#ERC7579DelayedExecutor-_validateStateBitmap-bytes32-bytes32-[`++_validateStateBitmap++`]]
+:_encodeStateBitmap-enum-ERC7579DelayedExecutor-OperationState: pass:normal[xref:#ERC7579DelayedExecutor-_encodeStateBitmap-enum-ERC7579DelayedExecutor-OperationState-[`++_encodeStateBitmap++`]]
+
 [.contract]
 [[ERC7579DelayedExecutor]]
 === `++ERC7579DelayedExecutor++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/account/modules/ERC7579DelayedExecutor.sol[{github-icon},role=heading-link]
@@ -533,36 +782,36 @@ useful to pre-schedule operations for non-deployed accounts (e.g. subscriptions)
 [.contract-index]
 .Functions
 --
-* `++state(account, salt, mode, executionCalldata)++`
-* `++state(operationId)++`
-* `++minSetback()++`
-* `++getDelay(account)++`
-* `++getExpiration(account)++`
-* `++getSchedule(account, salt, mode, executionCalldata)++`
-* `++getSchedule(operationId)++`
-* `++hashOperation(account, salt, mode, executionCalldata)++`
-* `++defaultExpiration()++`
-* `++onInstall(initData)++`
-* `++setDelay(newDelay)++`
-* `++setExpiration(newExpiration)++`
-* `++schedule(account, salt, mode, data)++`
-* `++cancel(account, salt, mode, data)++`
-* `++onUninstall()++`
-* `++_validateExecution(, , , data)++`
-* `++_validateCancel(account, , , )++`
-* `++_validateSchedule(account, , , )++`
-* `++_setDelay(account, newDelay, minimumSetback)++`
-* `++_setExpiration(account, newExpiration)++`
-* `++_scheduleAt(account, salt, mode, executionCalldata, timepoint, delay)++`
-* `++_execute(account, salt, mode, executionCalldata)++`
-* `++_cancel(account, mode, executionCalldata, salt)++`
-* `++_validateStateBitmap(operationId, allowedStates)++`
-* `++_encodeStateBitmap(operationState)++`
+* {xref-ERC7579DelayedExecutor-state-address-bytes32-bytes32-bytes-}[`++state(account, salt, mode, executionCalldata)++`]
+* {xref-ERC7579DelayedExecutor-state-bytes32-}[`++state(operationId)++`]
+* {xref-ERC7579DelayedExecutor-minSetback--}[`++minSetback()++`]
+* {xref-ERC7579DelayedExecutor-getDelay-address-}[`++getDelay(account)++`]
+* {xref-ERC7579DelayedExecutor-getExpiration-address-}[`++getExpiration(account)++`]
+* {xref-ERC7579DelayedExecutor-getSchedule-address-bytes32-bytes32-bytes-}[`++getSchedule(account, salt, mode, executionCalldata)++`]
+* {xref-ERC7579DelayedExecutor-getSchedule-bytes32-}[`++getSchedule(operationId)++`]
+* {xref-ERC7579DelayedExecutor-hashOperation-address-bytes32-bytes32-bytes-}[`++hashOperation(account, salt, mode, executionCalldata)++`]
+* {xref-ERC7579DelayedExecutor-defaultExpiration--}[`++defaultExpiration()++`]
+* {xref-ERC7579DelayedExecutor-onInstall-bytes-}[`++onInstall(initData)++`]
+* {xref-ERC7579DelayedExecutor-setDelay-uint32-}[`++setDelay(newDelay)++`]
+* {xref-ERC7579DelayedExecutor-setExpiration-uint32-}[`++setExpiration(newExpiration)++`]
+* {xref-ERC7579DelayedExecutor-schedule-address-bytes32-bytes32-bytes-}[`++schedule(account, salt, mode, data)++`]
+* {xref-ERC7579DelayedExecutor-cancel-address-bytes32-bytes32-bytes-}[`++cancel(account, salt, mode, data)++`]
+* {xref-ERC7579DelayedExecutor-onUninstall-bytes-}[`++onUninstall()++`]
+* {xref-ERC7579DelayedExecutor-_validateExecution-address-bytes32-bytes32-bytes-}[`++_validateExecution(, , , data)++`]
+* {xref-ERC7579DelayedExecutor-_validateCancel-address-bytes32-bytes32-bytes-}[`++_validateCancel(account, , , )++`]
+* {xref-ERC7579DelayedExecutor-_validateSchedule-address-bytes32-bytes32-bytes-}[`++_validateSchedule(account, , , )++`]
+* {xref-ERC7579DelayedExecutor-_setDelay-address-uint32-uint32-}[`++_setDelay(account, newDelay, minimumSetback)++`]
+* {xref-ERC7579DelayedExecutor-_setExpiration-address-uint32-}[`++_setExpiration(account, newExpiration)++`]
+* {xref-ERC7579DelayedExecutor-_scheduleAt-address-bytes32-bytes32-bytes-uint48-uint32-}[`++_scheduleAt(account, salt, mode, executionCalldata, timepoint, delay)++`]
+* {xref-ERC7579DelayedExecutor-_execute-address-bytes32-bytes32-bytes-}[`++_execute(account, salt, mode, executionCalldata)++`]
+* {xref-ERC7579DelayedExecutor-_cancel-address-bytes32-bytes-bytes32-}[`++_cancel(account, mode, executionCalldata, salt)++`]
+* {xref-ERC7579DelayedExecutor-_validateStateBitmap-bytes32-bytes32-}[`++_validateStateBitmap(operationId, allowedStates)++`]
+* {xref-ERC7579DelayedExecutor-_encodeStateBitmap-enum-ERC7579DelayedExecutor-OperationState-}[`++_encodeStateBitmap(operationState)++`]
 
 [.contract-subindex-inherited]
 .ERC7579Executor
-* `++isModuleType(moduleTypeId)++`
-* `++execute(account, salt, mode, data)++`
+* {xref-ERC7579Executor-isModuleType-uint256-}[`++isModuleType(moduleTypeId)++`]
+* {xref-ERC7579Executor-execute-address-bytes32-bytes32-bytes-}[`++execute(account, salt, mode, data)++`]
 
 [.contract-subindex-inherited]
 .IERC7579Module
@@ -572,14 +821,14 @@ useful to pre-schedule operations for non-deployed accounts (e.g. subscriptions)
 [.contract-index]
 .Events
 --
-* `++ERC7579ExecutorOperationScheduled(account, operationId, salt, mode, executionCalldata, schedule)++`
-* `++ERC7579ExecutorOperationCanceled(account, operationId)++`
-* `++ERC7579ExecutorDelayUpdated(account, newDelay, effectTime)++`
-* `++ERC7579ExecutorExpirationUpdated(account, newExpiration)++`
+* {xref-ERC7579DelayedExecutor-ERC7579ExecutorOperationScheduled-address-bytes32-bytes32-bytes32-bytes-uint48-}[`++ERC7579ExecutorOperationScheduled(account, operationId, salt, mode, executionCalldata, schedule)++`]
+* {xref-ERC7579DelayedExecutor-ERC7579ExecutorOperationCanceled-address-bytes32-}[`++ERC7579ExecutorOperationCanceled(account, operationId)++`]
+* {xref-ERC7579DelayedExecutor-ERC7579ExecutorDelayUpdated-address-uint32-uint48-}[`++ERC7579ExecutorDelayUpdated(account, newDelay, effectTime)++`]
+* {xref-ERC7579DelayedExecutor-ERC7579ExecutorExpirationUpdated-address-uint32-}[`++ERC7579ExecutorExpirationUpdated(account, newExpiration)++`]
 
 [.contract-subindex-inherited]
 .ERC7579Executor
-* `++ERC7579ExecutorOperationExecuted(account, salt, mode, executionCalldata)++`
+* {xref-ERC7579Executor-ERC7579ExecutorOperationExecuted-address-bytes32-bytes32-bytes-}[`++ERC7579ExecutorOperationExecuted(account, salt, mode, executionCalldata)++`]
 
 [.contract-subindex-inherited]
 .IERC7579Module
@@ -589,8 +838,8 @@ useful to pre-schedule operations for non-deployed accounts (e.g. subscriptions)
 [.contract-index]
 .Errors
 --
-* `++ERC7579ExecutorUnexpectedOperationState(operationId, currentState, allowedStates)++`
-* `++ERC7579ExecutorModuleNotInstalled()++`
+* {xref-ERC7579DelayedExecutor-ERC7579ExecutorUnexpectedOperationState-bytes32-enum-ERC7579DelayedExecutor-OperationState-bytes32-}[`++ERC7579ExecutorUnexpectedOperationState(operationId, currentState, allowedStates)++`]
+* {xref-ERC7579DelayedExecutor-ERC7579ExecutorModuleNotInstalled--}[`++ERC7579ExecutorModuleNotInstalled()++`]
 
 [.contract-subindex-inherited]
 .ERC7579Executor
@@ -887,6 +1136,16 @@ The module is not installed on the account.
 :_removeSelectors: pass:normal[xref:#ERC7579SelectorExecutor-_removeSelectors-address-bytes4---[`++_removeSelectors++`]]
 :_validateExecution: pass:normal[xref:#ERC7579SelectorExecutor-_validateExecution-address-bytes32-bytes32-bytes-[`++_validateExecution++`]]
 
+:isAuthorized-address-bytes4: pass:normal[xref:#ERC7579SelectorExecutor-isAuthorized-address-bytes4-[`++isAuthorized++`]]
+:selectors-address: pass:normal[xref:#ERC7579SelectorExecutor-selectors-address-[`++selectors++`]]
+:onInstall-bytes: pass:normal[xref:#ERC7579SelectorExecutor-onInstall-bytes-[`++onInstall++`]]
+:onUninstall-bytes: pass:normal[xref:#ERC7579SelectorExecutor-onUninstall-bytes-[`++onUninstall++`]]
+:addSelectors-bytes4--: pass:normal[xref:#ERC7579SelectorExecutor-addSelectors-bytes4---[`++addSelectors++`]]
+:removeSelectors-bytes4--: pass:normal[xref:#ERC7579SelectorExecutor-removeSelectors-bytes4---[`++removeSelectors++`]]
+:_addSelectors-address-bytes4--: pass:normal[xref:#ERC7579SelectorExecutor-_addSelectors-address-bytes4---[`++_addSelectors++`]]
+:_removeSelectors-address-bytes4--: pass:normal[xref:#ERC7579SelectorExecutor-_removeSelectors-address-bytes4---[`++_removeSelectors++`]]
+:_validateExecution-address-bytes32-bytes32-bytes: pass:normal[xref:#ERC7579SelectorExecutor-_validateExecution-address-bytes32-bytes32-bytes-[`++_validateExecution++`]]
+
 [.contract]
 [[ERC7579SelectorExecutor]]
 === `++ERC7579SelectorExecutor++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/account/modules/ERC7579SelectorExecutor.sol[{github-icon},role=heading-link]
@@ -906,21 +1165,21 @@ in the set will be allowed to execute.
 [.contract-index]
 .Functions
 --
-* `++isAuthorized(account, selector)++`
-* `++selectors(account)++`
-* `++onInstall(initData)++`
-* `++onUninstall()++`
-* `++addSelectors(newSelectors)++`
-* `++removeSelectors(oldSelectors)++`
-* `++_addSelectors(account, newSelectors)++`
-* `++_removeSelectors(account, oldSelectors)++`
-* `++_validateExecution(account, , , data)++`
+* {xref-ERC7579SelectorExecutor-isAuthorized-address-bytes4-}[`++isAuthorized(account, selector)++`]
+* {xref-ERC7579SelectorExecutor-selectors-address-}[`++selectors(account)++`]
+* {xref-ERC7579SelectorExecutor-onInstall-bytes-}[`++onInstall(initData)++`]
+* {xref-ERC7579SelectorExecutor-onUninstall-bytes-}[`++onUninstall()++`]
+* {xref-ERC7579SelectorExecutor-addSelectors-bytes4---}[`++addSelectors(newSelectors)++`]
+* {xref-ERC7579SelectorExecutor-removeSelectors-bytes4---}[`++removeSelectors(oldSelectors)++`]
+* {xref-ERC7579SelectorExecutor-_addSelectors-address-bytes4---}[`++_addSelectors(account, newSelectors)++`]
+* {xref-ERC7579SelectorExecutor-_removeSelectors-address-bytes4---}[`++_removeSelectors(account, oldSelectors)++`]
+* {xref-ERC7579SelectorExecutor-_validateExecution-address-bytes32-bytes32-bytes-}[`++_validateExecution(account, , , data)++`]
 
 [.contract-subindex-inherited]
 .ERC7579Executor
-* `++isModuleType(moduleTypeId)++`
-* `++execute(account, salt, mode, data)++`
-* `++_execute(account, mode, salt, executionCalldata)++`
+* {xref-ERC7579Executor-isModuleType-uint256-}[`++isModuleType(moduleTypeId)++`]
+* {xref-ERC7579Executor-execute-address-bytes32-bytes32-bytes-}[`++execute(account, salt, mode, data)++`]
+* {xref-ERC7579Executor-_execute-address-bytes32-bytes32-bytes-}[`++_execute(account, mode, salt, executionCalldata)++`]
 
 [.contract-subindex-inherited]
 .IERC7579Module
@@ -930,12 +1189,12 @@ in the set will be allowed to execute.
 [.contract-index]
 .Events
 --
-* `++ERC7579ExecutorSelectorAuthorized(account, selector)++`
-* `++ERC7579ExecutorSelectorRemoved(account, selector)++`
+* {xref-ERC7579SelectorExecutor-ERC7579ExecutorSelectorAuthorized-address-bytes4-}[`++ERC7579ExecutorSelectorAuthorized(account, selector)++`]
+* {xref-ERC7579SelectorExecutor-ERC7579ExecutorSelectorRemoved-address-bytes4-}[`++ERC7579ExecutorSelectorRemoved(account, selector)++`]
 
 [.contract-subindex-inherited]
 .ERC7579Executor
-* `++ERC7579ExecutorOperationExecuted(account, salt, mode, executionCalldata)++`
+* {xref-ERC7579Executor-ERC7579ExecutorOperationExecuted-address-bytes32-bytes32-bytes-}[`++ERC7579ExecutorOperationExecuted(account, salt, mode, executionCalldata)++`]
 
 [.contract-subindex-inherited]
 .IERC7579Module
@@ -945,7 +1204,7 @@ in the set will be allowed to execute.
 [.contract-index]
 .Errors
 --
-* `++ERC7579ExecutorSelectorNotAuthorized(selector)++`
+* {xref-ERC7579SelectorExecutor-ERC7579ExecutorSelectorNotAuthorized-bytes4-}[`++ERC7579ExecutorSelectorNotAuthorized(selector)++`]
 
 [.contract-subindex-inherited]
 .ERC7579Executor
@@ -1041,6 +1300,11 @@ Error thrown when attempting to execute a non-authorized selector
 :isValidSignatureWithSender: pass:normal[xref:#ERC7579Validator-isValidSignatureWithSender-address-bytes32-bytes-[`++isValidSignatureWithSender++`]]
 :_rawERC7579Validation: pass:normal[xref:#ERC7579Validator-_rawERC7579Validation-address-bytes32-bytes-[`++_rawERC7579Validation++`]]
 
+:isModuleType-uint256: pass:normal[xref:#ERC7579Validator-isModuleType-uint256-[`++isModuleType++`]]
+:validateUserOp-struct-PackedUserOperation-bytes32: pass:normal[xref:#ERC7579Validator-validateUserOp-struct-PackedUserOperation-bytes32-[`++validateUserOp++`]]
+:isValidSignatureWithSender-address-bytes32-bytes: pass:normal[xref:#ERC7579Validator-isValidSignatureWithSender-address-bytes32-bytes-[`++isValidSignatureWithSender++`]]
+:_rawERC7579Validation-address-bytes32-bytes: pass:normal[xref:#ERC7579Validator-_rawERC7579Validation-address-bytes32-bytes-[`++_rawERC7579Validation++`]]
+
 [.contract]
 [[ERC7579Validator]]
 === `++ERC7579Validator++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/account/modules/ERC7579Validator.sol[{github-icon},role=heading-link]
@@ -1097,10 +1361,10 @@ function execute(
 [.contract-index]
 .Functions
 --
-* `++isModuleType(moduleTypeId)++`
-* `++validateUserOp(userOp, userOpHash)++`
-* `++isValidSignatureWithSender(, hash, signature)++`
-* `++_rawERC7579Validation(account, hash, signature)++`
+* {xref-ERC7579Validator-isModuleType-uint256-}[`++isModuleType(moduleTypeId)++`]
+* {xref-ERC7579Validator-validateUserOp-struct-PackedUserOperation-bytes32-}[`++validateUserOp(userOp, userOpHash)++`]
+* {xref-ERC7579Validator-isValidSignatureWithSender-address-bytes32-bytes-}[`++isValidSignatureWithSender(, hash, signature)++`]
+* {xref-ERC7579Validator-_rawERC7579Validation-address-bytes32-bytes-}[`++_rawERC7579Validation(account, hash, signature)++`]
 
 [.contract-subindex-inherited]
 .IERC7579Validator
@@ -1152,6 +1416,13 @@ handle cryptographic verification to prevent unauthorized access.
 :_setSigner: pass:normal[xref:#ERC7579Signature-_setSigner-address-bytes-[`++_setSigner++`]]
 :_rawERC7579Validation: pass:normal[xref:#ERC7579Signature-_rawERC7579Validation-address-bytes32-bytes-[`++_rawERC7579Validation++`]]
 
+:signer-address: pass:normal[xref:#ERC7579Signature-signer-address-[`++signer++`]]
+:onInstall-bytes: pass:normal[xref:#ERC7579Signature-onInstall-bytes-[`++onInstall++`]]
+:onUninstall-bytes: pass:normal[xref:#ERC7579Signature-onUninstall-bytes-[`++onUninstall++`]]
+:setSigner-bytes: pass:normal[xref:#ERC7579Signature-setSigner-bytes-[`++setSigner++`]]
+:_setSigner-address-bytes: pass:normal[xref:#ERC7579Signature-_setSigner-address-bytes-[`++_setSigner++`]]
+:_rawERC7579Validation-address-bytes32-bytes: pass:normal[xref:#ERC7579Signature-_rawERC7579Validation-address-bytes32-bytes-[`++_rawERC7579Validation++`]]
+
 [.contract]
 [[ERC7579Signature]]
 === `++ERC7579Signature++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/account/modules/ERC7579Signature.sol[{github-icon},role=heading-link]
@@ -1175,18 +1446,18 @@ backup.
 [.contract-index]
 .Functions
 --
-* `++signer(account)++`
-* `++onInstall(data)++`
-* `++onUninstall()++`
-* `++setSigner(signer_)++`
-* `++_setSigner(account, signer_)++`
-* `++_rawERC7579Validation(account, hash, signature)++`
+* {xref-ERC7579Signature-signer-address-}[`++signer(account)++`]
+* {xref-ERC7579Signature-onInstall-bytes-}[`++onInstall(data)++`]
+* {xref-ERC7579Signature-onUninstall-bytes-}[`++onUninstall()++`]
+* {xref-ERC7579Signature-setSigner-bytes-}[`++setSigner(signer_)++`]
+* {xref-ERC7579Signature-_setSigner-address-bytes-}[`++_setSigner(account, signer_)++`]
+* {xref-ERC7579Signature-_rawERC7579Validation-address-bytes32-bytes-}[`++_rawERC7579Validation(account, hash, signature)++`]
 
 [.contract-subindex-inherited]
 .ERC7579Validator
-* `++isModuleType(moduleTypeId)++`
-* `++validateUserOp(userOp, userOpHash)++`
-* `++isValidSignatureWithSender(, hash, signature)++`
+* {xref-ERC7579Validator-isModuleType-uint256-}[`++isModuleType(moduleTypeId)++`]
+* {xref-ERC7579Validator-validateUserOp-struct-PackedUserOperation-bytes32-}[`++validateUserOp(userOp, userOpHash)++`]
+* {xref-ERC7579Validator-isValidSignatureWithSender-address-bytes32-bytes-}[`++isValidSignatureWithSender(, hash, signature)++`]
 
 [.contract-subindex-inherited]
 .IERC7579Validator
@@ -1199,7 +1470,7 @@ backup.
 [.contract-index]
 .Events
 --
-* `++ERC7579SignatureSignerSet(account, signer)++`
+* {xref-ERC7579Signature-ERC7579SignatureSignerSet-address-bytes-}[`++ERC7579SignatureSignerSet(account, signer)++`]
 
 [.contract-subindex-inherited]
 .ERC7579Validator
@@ -1215,7 +1486,7 @@ backup.
 [.contract-index]
 .Errors
 --
-* `++ERC7579SignatureInvalidSignerLength()++`
+* {xref-ERC7579Signature-ERC7579SignatureInvalidSignerLength--}[`++ERC7579SignatureInvalidSignerLength()++`]
 
 [.contract-subindex-inherited]
 .ERC7579Validator
@@ -1314,6 +1585,23 @@ Thrown when the signer length is less than 20 bytes.
 :_validateSignatures: pass:normal[xref:#ERC7579Multisig-_validateSignatures-address-bytes32-bytes---bytes---[`++_validateSignatures++`]]
 :_validateThreshold: pass:normal[xref:#ERC7579Multisig-_validateThreshold-address-bytes---[`++_validateThreshold++`]]
 
+:onInstall-bytes: pass:normal[xref:#ERC7579Multisig-onInstall-bytes-[`++onInstall++`]]
+:onUninstall-bytes: pass:normal[xref:#ERC7579Multisig-onUninstall-bytes-[`++onUninstall++`]]
+:getSigners-address-uint64-uint64: pass:normal[xref:#ERC7579Multisig-getSigners-address-uint64-uint64-[`++getSigners++`]]
+:getSignerCount-address: pass:normal[xref:#ERC7579Multisig-getSignerCount-address-[`++getSignerCount++`]]
+:isSigner-address-bytes: pass:normal[xref:#ERC7579Multisig-isSigner-address-bytes-[`++isSigner++`]]
+:threshold-address: pass:normal[xref:#ERC7579Multisig-threshold-address-[`++threshold++`]]
+:addSigners-bytes--: pass:normal[xref:#ERC7579Multisig-addSigners-bytes---[`++addSigners++`]]
+:removeSigners-bytes--: pass:normal[xref:#ERC7579Multisig-removeSigners-bytes---[`++removeSigners++`]]
+:setThreshold-uint64: pass:normal[xref:#ERC7579Multisig-setThreshold-uint64-[`++setThreshold++`]]
+:_rawERC7579Validation-address-bytes32-bytes: pass:normal[xref:#ERC7579Multisig-_rawERC7579Validation-address-bytes32-bytes-[`++_rawERC7579Validation++`]]
+:_addSigners-address-bytes--: pass:normal[xref:#ERC7579Multisig-_addSigners-address-bytes---[`++_addSigners++`]]
+:_removeSigners-address-bytes--: pass:normal[xref:#ERC7579Multisig-_removeSigners-address-bytes---[`++_removeSigners++`]]
+:_setThreshold-address-uint64: pass:normal[xref:#ERC7579Multisig-_setThreshold-address-uint64-[`++_setThreshold++`]]
+:_validateReachableThreshold-address: pass:normal[xref:#ERC7579Multisig-_validateReachableThreshold-address-[`++_validateReachableThreshold++`]]
+:_validateSignatures-address-bytes32-bytes---bytes--: pass:normal[xref:#ERC7579Multisig-_validateSignatures-address-bytes32-bytes---bytes---[`++_validateSignatures++`]]
+:_validateThreshold-address-bytes--: pass:normal[xref:#ERC7579Multisig-_validateThreshold-address-bytes---[`++_validateThreshold++`]]
+
 [.contract]
 [[ERC7579Multisig]]
 === `++ERC7579Multisig++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/account/modules/ERC7579Multisig.sol[{github-icon},role=heading-link]
@@ -1338,28 +1626,28 @@ a social recovery operation.
 [.contract-index]
 .Functions
 --
-* `++onInstall(initData)++`
-* `++onUninstall()++`
-* `++getSigners(account, start, end)++`
-* `++getSignerCount(account)++`
-* `++isSigner(account, signer)++`
-* `++threshold(account)++`
-* `++addSigners(newSigners)++`
-* `++removeSigners(oldSigners)++`
-* `++setThreshold(newThreshold)++`
-* `++_rawERC7579Validation(account, hash, signature)++`
-* `++_addSigners(account, newSigners)++`
-* `++_removeSigners(account, oldSigners)++`
-* `++_setThreshold(account, newThreshold)++`
-* `++_validateReachableThreshold(account)++`
-* `++_validateSignatures(account, hash, signingSigners, signatures)++`
-* `++_validateThreshold(account, validatingSigners)++`
+* {xref-ERC7579Multisig-onInstall-bytes-}[`++onInstall(initData)++`]
+* {xref-ERC7579Multisig-onUninstall-bytes-}[`++onUninstall()++`]
+* {xref-ERC7579Multisig-getSigners-address-uint64-uint64-}[`++getSigners(account, start, end)++`]
+* {xref-ERC7579Multisig-getSignerCount-address-}[`++getSignerCount(account)++`]
+* {xref-ERC7579Multisig-isSigner-address-bytes-}[`++isSigner(account, signer)++`]
+* {xref-ERC7579Multisig-threshold-address-}[`++threshold(account)++`]
+* {xref-ERC7579Multisig-addSigners-bytes---}[`++addSigners(newSigners)++`]
+* {xref-ERC7579Multisig-removeSigners-bytes---}[`++removeSigners(oldSigners)++`]
+* {xref-ERC7579Multisig-setThreshold-uint64-}[`++setThreshold(newThreshold)++`]
+* {xref-ERC7579Multisig-_rawERC7579Validation-address-bytes32-bytes-}[`++_rawERC7579Validation(account, hash, signature)++`]
+* {xref-ERC7579Multisig-_addSigners-address-bytes---}[`++_addSigners(account, newSigners)++`]
+* {xref-ERC7579Multisig-_removeSigners-address-bytes---}[`++_removeSigners(account, oldSigners)++`]
+* {xref-ERC7579Multisig-_setThreshold-address-uint64-}[`++_setThreshold(account, newThreshold)++`]
+* {xref-ERC7579Multisig-_validateReachableThreshold-address-}[`++_validateReachableThreshold(account)++`]
+* {xref-ERC7579Multisig-_validateSignatures-address-bytes32-bytes---bytes---}[`++_validateSignatures(account, hash, signingSigners, signatures)++`]
+* {xref-ERC7579Multisig-_validateThreshold-address-bytes---}[`++_validateThreshold(account, validatingSigners)++`]
 
 [.contract-subindex-inherited]
 .ERC7579Validator
-* `++isModuleType(moduleTypeId)++`
-* `++validateUserOp(userOp, userOpHash)++`
-* `++isValidSignatureWithSender(, hash, signature)++`
+* {xref-ERC7579Validator-isModuleType-uint256-}[`++isModuleType(moduleTypeId)++`]
+* {xref-ERC7579Validator-validateUserOp-struct-PackedUserOperation-bytes32-}[`++validateUserOp(userOp, userOpHash)++`]
+* {xref-ERC7579Validator-isValidSignatureWithSender-address-bytes32-bytes-}[`++isValidSignatureWithSender(, hash, signature)++`]
 
 [.contract-subindex-inherited]
 .IERC7579Validator
@@ -1372,9 +1660,9 @@ a social recovery operation.
 [.contract-index]
 .Events
 --
-* `++ERC7913SignerAdded(account, signer)++`
-* `++ERC7913SignerRemoved(account, signer)++`
-* `++ERC7913ThresholdSet(account, threshold)++`
+* {xref-ERC7579Multisig-ERC7913SignerAdded-address-bytes-}[`++ERC7913SignerAdded(account, signer)++`]
+* {xref-ERC7579Multisig-ERC7913SignerRemoved-address-bytes-}[`++ERC7913SignerRemoved(account, signer)++`]
+* {xref-ERC7579Multisig-ERC7913ThresholdSet-address-uint64-}[`++ERC7913ThresholdSet(account, threshold)++`]
 
 [.contract-subindex-inherited]
 .ERC7579Validator
@@ -1390,11 +1678,11 @@ a social recovery operation.
 [.contract-index]
 .Errors
 --
-* `++ERC7579MultisigAlreadyExists(signer)++`
-* `++ERC7579MultisigNonexistentSigner(signer)++`
-* `++ERC7579MultisigInvalidSigner(signer)++`
-* `++ERC7579MultisigZeroThreshold()++`
-* `++ERC7579MultisigUnreachableThreshold(signers, threshold)++`
+* {xref-ERC7579Multisig-ERC7579MultisigAlreadyExists-bytes-}[`++ERC7579MultisigAlreadyExists(signer)++`]
+* {xref-ERC7579Multisig-ERC7579MultisigNonexistentSigner-bytes-}[`++ERC7579MultisigNonexistentSigner(signer)++`]
+* {xref-ERC7579Multisig-ERC7579MultisigInvalidSigner-bytes-}[`++ERC7579MultisigInvalidSigner(signer)++`]
+* {xref-ERC7579Multisig-ERC7579MultisigZeroThreshold--}[`++ERC7579MultisigZeroThreshold()++`]
+* {xref-ERC7579Multisig-ERC7579MultisigUnreachableThreshold-uint64-uint64-}[`++ERC7579MultisigUnreachableThreshold(signers, threshold)++`]
 
 [.contract-subindex-inherited]
 .ERC7579Validator
@@ -1642,6 +1930,17 @@ The `threshold` is unreachable given the number of `signers`.
 :_validateReachableThreshold: pass:normal[xref:#ERC7579MultisigWeighted-_validateReachableThreshold-address-[`++_validateReachableThreshold++`]]
 :_validateThreshold: pass:normal[xref:#ERC7579MultisigWeighted-_validateThreshold-address-bytes---[`++_validateThreshold++`]]
 
+:onInstall-bytes: pass:normal[xref:#ERC7579MultisigWeighted-onInstall-bytes-[`++onInstall++`]]
+:onUninstall-bytes: pass:normal[xref:#ERC7579MultisigWeighted-onUninstall-bytes-[`++onUninstall++`]]
+:signerWeight-address-bytes: pass:normal[xref:#ERC7579MultisigWeighted-signerWeight-address-bytes-[`++signerWeight++`]]
+:totalWeight-address: pass:normal[xref:#ERC7579MultisigWeighted-totalWeight-address-[`++totalWeight++`]]
+:setSignerWeights-bytes---uint64--: pass:normal[xref:#ERC7579MultisigWeighted-setSignerWeights-bytes---uint64---[`++setSignerWeights++`]]
+:_setSignerWeights-address-bytes---uint64--: pass:normal[xref:#ERC7579MultisigWeighted-_setSignerWeights-address-bytes---uint64---[`++_setSignerWeights++`]]
+:_addSigners-address-bytes--: pass:normal[xref:#ERC7579MultisigWeighted-_addSigners-address-bytes---[`++_addSigners++`]]
+:_removeSigners-address-bytes--: pass:normal[xref:#ERC7579MultisigWeighted-_removeSigners-address-bytes---[`++_removeSigners++`]]
+:_validateReachableThreshold-address: pass:normal[xref:#ERC7579MultisigWeighted-_validateReachableThreshold-address-[`++_validateReachableThreshold++`]]
+:_validateThreshold-address-bytes--: pass:normal[xref:#ERC7579MultisigWeighted-_validateThreshold-address-bytes---[`++_validateThreshold++`]]
+
 [.contract]
 [[ERC7579MultisigWeighted]]
 === `++ERC7579MultisigWeighted++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/account/modules/ERC7579MultisigWeighted.sol[{github-icon},role=heading-link]
@@ -1671,35 +1970,35 @@ signatures with a total weight of at least 4 (e.g., one with weight 1 and one wi
 [.contract-index]
 .Functions
 --
-* `++onInstall(initData)++`
-* `++onUninstall(data)++`
-* `++signerWeight(account, signer)++`
-* `++totalWeight(account)++`
-* `++setSignerWeights(signers, weights)++`
-* `++_setSignerWeights(account, signers, weights)++`
-* `++_addSigners(account, newSigners)++`
-* `++_removeSigners(account, oldSigners)++`
-* `++_validateReachableThreshold(account)++`
-* `++_validateThreshold(account, validatingSigners)++`
+* {xref-ERC7579MultisigWeighted-onInstall-bytes-}[`++onInstall(initData)++`]
+* {xref-ERC7579MultisigWeighted-onUninstall-bytes-}[`++onUninstall(data)++`]
+* {xref-ERC7579MultisigWeighted-signerWeight-address-bytes-}[`++signerWeight(account, signer)++`]
+* {xref-ERC7579MultisigWeighted-totalWeight-address-}[`++totalWeight(account)++`]
+* {xref-ERC7579MultisigWeighted-setSignerWeights-bytes---uint64---}[`++setSignerWeights(signers, weights)++`]
+* {xref-ERC7579MultisigWeighted-_setSignerWeights-address-bytes---uint64---}[`++_setSignerWeights(account, signers, weights)++`]
+* {xref-ERC7579MultisigWeighted-_addSigners-address-bytes---}[`++_addSigners(account, newSigners)++`]
+* {xref-ERC7579MultisigWeighted-_removeSigners-address-bytes---}[`++_removeSigners(account, oldSigners)++`]
+* {xref-ERC7579MultisigWeighted-_validateReachableThreshold-address-}[`++_validateReachableThreshold(account)++`]
+* {xref-ERC7579MultisigWeighted-_validateThreshold-address-bytes---}[`++_validateThreshold(account, validatingSigners)++`]
 
 [.contract-subindex-inherited]
 .ERC7579Multisig
-* `++getSigners(account, start, end)++`
-* `++getSignerCount(account)++`
-* `++isSigner(account, signer)++`
-* `++threshold(account)++`
-* `++addSigners(newSigners)++`
-* `++removeSigners(oldSigners)++`
-* `++setThreshold(newThreshold)++`
-* `++_rawERC7579Validation(account, hash, signature)++`
-* `++_setThreshold(account, newThreshold)++`
-* `++_validateSignatures(account, hash, signingSigners, signatures)++`
+* {xref-ERC7579Multisig-getSigners-address-uint64-uint64-}[`++getSigners(account, start, end)++`]
+* {xref-ERC7579Multisig-getSignerCount-address-}[`++getSignerCount(account)++`]
+* {xref-ERC7579Multisig-isSigner-address-bytes-}[`++isSigner(account, signer)++`]
+* {xref-ERC7579Multisig-threshold-address-}[`++threshold(account)++`]
+* {xref-ERC7579Multisig-addSigners-bytes---}[`++addSigners(newSigners)++`]
+* {xref-ERC7579Multisig-removeSigners-bytes---}[`++removeSigners(oldSigners)++`]
+* {xref-ERC7579Multisig-setThreshold-uint64-}[`++setThreshold(newThreshold)++`]
+* {xref-ERC7579Multisig-_rawERC7579Validation-address-bytes32-bytes-}[`++_rawERC7579Validation(account, hash, signature)++`]
+* {xref-ERC7579Multisig-_setThreshold-address-uint64-}[`++_setThreshold(account, newThreshold)++`]
+* {xref-ERC7579Multisig-_validateSignatures-address-bytes32-bytes---bytes---}[`++_validateSignatures(account, hash, signingSigners, signatures)++`]
 
 [.contract-subindex-inherited]
 .ERC7579Validator
-* `++isModuleType(moduleTypeId)++`
-* `++validateUserOp(userOp, userOpHash)++`
-* `++isValidSignatureWithSender(, hash, signature)++`
+* {xref-ERC7579Validator-isModuleType-uint256-}[`++isModuleType(moduleTypeId)++`]
+* {xref-ERC7579Validator-validateUserOp-struct-PackedUserOperation-bytes32-}[`++validateUserOp(userOp, userOpHash)++`]
+* {xref-ERC7579Validator-isValidSignatureWithSender-address-bytes32-bytes-}[`++isValidSignatureWithSender(, hash, signature)++`]
 
 [.contract-subindex-inherited]
 .IERC7579Validator
@@ -1712,13 +2011,13 @@ signatures with a total weight of at least 4 (e.g., one with weight 1 and one wi
 [.contract-index]
 .Events
 --
-* `++ERC7579MultisigWeightChanged(account, signer, weight)++`
+* {xref-ERC7579MultisigWeighted-ERC7579MultisigWeightChanged-address-bytes-uint64-}[`++ERC7579MultisigWeightChanged(account, signer, weight)++`]
 
 [.contract-subindex-inherited]
 .ERC7579Multisig
-* `++ERC7913SignerAdded(account, signer)++`
-* `++ERC7913SignerRemoved(account, signer)++`
-* `++ERC7913ThresholdSet(account, threshold)++`
+* {xref-ERC7579Multisig-ERC7913SignerAdded-address-bytes-}[`++ERC7913SignerAdded(account, signer)++`]
+* {xref-ERC7579Multisig-ERC7913SignerRemoved-address-bytes-}[`++ERC7913SignerRemoved(account, signer)++`]
+* {xref-ERC7579Multisig-ERC7913ThresholdSet-address-uint64-}[`++ERC7913ThresholdSet(account, threshold)++`]
 
 [.contract-subindex-inherited]
 .ERC7579Validator
@@ -1734,16 +2033,16 @@ signatures with a total weight of at least 4 (e.g., one with weight 1 and one wi
 [.contract-index]
 .Errors
 --
-* `++ERC7579MultisigInvalidWeight(signer, weight)++`
-* `++ERC7579MultisigMismatchedLength()++`
+* {xref-ERC7579MultisigWeighted-ERC7579MultisigInvalidWeight-bytes-uint64-}[`++ERC7579MultisigInvalidWeight(signer, weight)++`]
+* {xref-ERC7579MultisigWeighted-ERC7579MultisigMismatchedLength--}[`++ERC7579MultisigMismatchedLength()++`]
 
 [.contract-subindex-inherited]
 .ERC7579Multisig
-* `++ERC7579MultisigAlreadyExists(signer)++`
-* `++ERC7579MultisigNonexistentSigner(signer)++`
-* `++ERC7579MultisigInvalidSigner(signer)++`
-* `++ERC7579MultisigZeroThreshold()++`
-* `++ERC7579MultisigUnreachableThreshold(signers, threshold)++`
+* {xref-ERC7579Multisig-ERC7579MultisigAlreadyExists-bytes-}[`++ERC7579MultisigAlreadyExists(signer)++`]
+* {xref-ERC7579Multisig-ERC7579MultisigNonexistentSigner-bytes-}[`++ERC7579MultisigNonexistentSigner(signer)++`]
+* {xref-ERC7579Multisig-ERC7579MultisigInvalidSigner-bytes-}[`++ERC7579MultisigInvalidSigner(signer)++`]
+* {xref-ERC7579Multisig-ERC7579MultisigZeroThreshold--}[`++ERC7579MultisigZeroThreshold()++`]
+* {xref-ERC7579Multisig-ERC7579MultisigUnreachableThreshold-uint64-uint64-}[`++ERC7579MultisigUnreachableThreshold(signers, threshold)++`]
 
 [.contract-subindex-inherited]
 .ERC7579Validator
@@ -1882,6 +2181,9 @@ Thrown when the arrays lengths don't match.
 :_signableConfirmationHash: pass:normal[xref:#ERC7579MultisigConfirmation-_signableConfirmationHash-address-uint256-[`++_signableConfirmationHash++`]]
 :_addSigners: pass:normal[xref:#ERC7579MultisigConfirmation-_addSigners-address-bytes---[`++_addSigners++`]]
 
+:_signableConfirmationHash-address-uint256: pass:normal[xref:#ERC7579MultisigConfirmation-_signableConfirmationHash-address-uint256-[`++_signableConfirmationHash++`]]
+:_addSigners-address-bytes--: pass:normal[xref:#ERC7579MultisigConfirmation-_addSigners-address-bytes---[`++_addSigners++`]]
+
 [.contract]
 [[ERC7579MultisigConfirmation]]
 === `++ERC7579MultisigConfirmation++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/account/modules/ERC7579MultisigConfirmation.sol[{github-icon},role=heading-link]
@@ -1904,8 +2206,8 @@ explicitly agreed to their roles.
 [.contract-index]
 .Functions
 --
-* `++_signableConfirmationHash(account, deadline)++`
-* `++_addSigners(account, newSigners)++`
+* {xref-ERC7579MultisigConfirmation-_signableConfirmationHash-address-uint256-}[`++_signableConfirmationHash(account, deadline)++`]
+* {xref-ERC7579MultisigConfirmation-_addSigners-address-bytes---}[`++_addSigners(account, newSigners)++`]
 
 [.contract-subindex-inherited]
 .EIP712
@@ -1920,27 +2222,27 @@ explicitly agreed to their roles.
 
 [.contract-subindex-inherited]
 .ERC7579Multisig
-* `++onInstall(initData)++`
-* `++onUninstall()++`
-* `++getSigners(account, start, end)++`
-* `++getSignerCount(account)++`
-* `++isSigner(account, signer)++`
-* `++threshold(account)++`
-* `++addSigners(newSigners)++`
-* `++removeSigners(oldSigners)++`
-* `++setThreshold(newThreshold)++`
-* `++_rawERC7579Validation(account, hash, signature)++`
-* `++_removeSigners(account, oldSigners)++`
-* `++_setThreshold(account, newThreshold)++`
-* `++_validateReachableThreshold(account)++`
-* `++_validateSignatures(account, hash, signingSigners, signatures)++`
-* `++_validateThreshold(account, validatingSigners)++`
+* {xref-ERC7579Multisig-onInstall-bytes-}[`++onInstall(initData)++`]
+* {xref-ERC7579Multisig-onUninstall-bytes-}[`++onUninstall()++`]
+* {xref-ERC7579Multisig-getSigners-address-uint64-uint64-}[`++getSigners(account, start, end)++`]
+* {xref-ERC7579Multisig-getSignerCount-address-}[`++getSignerCount(account)++`]
+* {xref-ERC7579Multisig-isSigner-address-bytes-}[`++isSigner(account, signer)++`]
+* {xref-ERC7579Multisig-threshold-address-}[`++threshold(account)++`]
+* {xref-ERC7579Multisig-addSigners-bytes---}[`++addSigners(newSigners)++`]
+* {xref-ERC7579Multisig-removeSigners-bytes---}[`++removeSigners(oldSigners)++`]
+* {xref-ERC7579Multisig-setThreshold-uint64-}[`++setThreshold(newThreshold)++`]
+* {xref-ERC7579Multisig-_rawERC7579Validation-address-bytes32-bytes-}[`++_rawERC7579Validation(account, hash, signature)++`]
+* {xref-ERC7579Multisig-_removeSigners-address-bytes---}[`++_removeSigners(account, oldSigners)++`]
+* {xref-ERC7579Multisig-_setThreshold-address-uint64-}[`++_setThreshold(account, newThreshold)++`]
+* {xref-ERC7579Multisig-_validateReachableThreshold-address-}[`++_validateReachableThreshold(account)++`]
+* {xref-ERC7579Multisig-_validateSignatures-address-bytes32-bytes---bytes---}[`++_validateSignatures(account, hash, signingSigners, signatures)++`]
+* {xref-ERC7579Multisig-_validateThreshold-address-bytes---}[`++_validateThreshold(account, validatingSigners)++`]
 
 [.contract-subindex-inherited]
 .ERC7579Validator
-* `++isModuleType(moduleTypeId)++`
-* `++validateUserOp(userOp, userOpHash)++`
-* `++isValidSignatureWithSender(, hash, signature)++`
+* {xref-ERC7579Validator-isModuleType-uint256-}[`++isModuleType(moduleTypeId)++`]
+* {xref-ERC7579Validator-validateUserOp-struct-PackedUserOperation-bytes32-}[`++validateUserOp(userOp, userOpHash)++`]
+* {xref-ERC7579Validator-isValidSignatureWithSender-address-bytes32-bytes-}[`++isValidSignatureWithSender(, hash, signature)++`]
 
 [.contract-subindex-inherited]
 .IERC7579Validator
@@ -1963,9 +2265,9 @@ explicitly agreed to their roles.
 
 [.contract-subindex-inherited]
 .ERC7579Multisig
-* `++ERC7913SignerAdded(account, signer)++`
-* `++ERC7913SignerRemoved(account, signer)++`
-* `++ERC7913ThresholdSet(account, threshold)++`
+* {xref-ERC7579Multisig-ERC7913SignerAdded-address-bytes-}[`++ERC7913SignerAdded(account, signer)++`]
+* {xref-ERC7579Multisig-ERC7913SignerRemoved-address-bytes-}[`++ERC7913SignerRemoved(account, signer)++`]
+* {xref-ERC7579Multisig-ERC7913ThresholdSet-address-uint64-}[`++ERC7913ThresholdSet(account, threshold)++`]
 
 [.contract-subindex-inherited]
 .ERC7579Validator
@@ -1981,8 +2283,8 @@ explicitly agreed to their roles.
 [.contract-index]
 .Errors
 --
-* `++ERC7579MultisigInvalidConfirmationSignature(signer)++`
-* `++ERC7579MultisigExpiredConfirmation(deadline)++`
+* {xref-ERC7579MultisigConfirmation-ERC7579MultisigInvalidConfirmationSignature-bytes-}[`++ERC7579MultisigInvalidConfirmationSignature(signer)++`]
+* {xref-ERC7579MultisigConfirmation-ERC7579MultisigExpiredConfirmation-uint256-}[`++ERC7579MultisigExpiredConfirmation(deadline)++`]
 
 [.contract-subindex-inherited]
 .EIP712
@@ -1992,11 +2294,11 @@ explicitly agreed to their roles.
 
 [.contract-subindex-inherited]
 .ERC7579Multisig
-* `++ERC7579MultisigAlreadyExists(signer)++`
-* `++ERC7579MultisigNonexistentSigner(signer)++`
-* `++ERC7579MultisigInvalidSigner(signer)++`
-* `++ERC7579MultisigZeroThreshold()++`
-* `++ERC7579MultisigUnreachableThreshold(signers, threshold)++`
+* {xref-ERC7579Multisig-ERC7579MultisigAlreadyExists-bytes-}[`++ERC7579MultisigAlreadyExists(signer)++`]
+* {xref-ERC7579Multisig-ERC7579MultisigNonexistentSigner-bytes-}[`++ERC7579MultisigNonexistentSigner(signer)++`]
+* {xref-ERC7579Multisig-ERC7579MultisigInvalidSigner-bytes-}[`++ERC7579MultisigInvalidSigner(signer)++`]
+* {xref-ERC7579Multisig-ERC7579MultisigZeroThreshold--}[`++ERC7579MultisigZeroThreshold()++`]
+* {xref-ERC7579Multisig-ERC7579MultisigUnreachableThreshold-uint64-uint64-}[`++ERC7579MultisigUnreachableThreshold(signers, threshold)++`]
 
 [.contract-subindex-inherited]
 .ERC7579Validator
@@ -2049,6 +2351,10 @@ Error thrown when a confirmation signature has expired
 :presign: pass:normal[xref:#ERC7579MultisigStorage-presign-address-bytes-bytes32-bytes-[`++presign++`]]
 :_validateSignatures: pass:normal[xref:#ERC7579MultisigStorage-_validateSignatures-address-bytes32-bytes---bytes---[`++_validateSignatures++`]]
 
+:presigned-address-bytes-bytes32: pass:normal[xref:#ERC7579MultisigStorage-presigned-address-bytes-bytes32-[`++presigned++`]]
+:presign-address-bytes-bytes32-bytes: pass:normal[xref:#ERC7579MultisigStorage-presign-address-bytes-bytes32-bytes-[`++presign++`]]
+:_validateSignatures-address-bytes32-bytes---bytes--: pass:normal[xref:#ERC7579MultisigStorage-_validateSignatures-address-bytes32-bytes---bytes---[`++_validateSignatures++`]]
+
 [.contract]
 [[ERC7579MultisigStorage]]
 === `++ERC7579MultisigStorage++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/account/modules/ERC7579MultisigStorage.sol[{github-icon},role=heading-link]
@@ -2071,33 +2377,33 @@ and the validation will check the storage mapping instead of cryptographic verif
 [.contract-index]
 .Functions
 --
-* `++presigned(account, signer, hash)++`
-* `++presign(account, signer, hash, signature)++`
-* `++_validateSignatures(account, hash, signingSigners, signatures)++`
+* {xref-ERC7579MultisigStorage-presigned-address-bytes-bytes32-}[`++presigned(account, signer, hash)++`]
+* {xref-ERC7579MultisigStorage-presign-address-bytes-bytes32-bytes-}[`++presign(account, signer, hash, signature)++`]
+* {xref-ERC7579MultisigStorage-_validateSignatures-address-bytes32-bytes---bytes---}[`++_validateSignatures(account, hash, signingSigners, signatures)++`]
 
 [.contract-subindex-inherited]
 .ERC7579Multisig
-* `++onInstall(initData)++`
-* `++onUninstall()++`
-* `++getSigners(account, start, end)++`
-* `++getSignerCount(account)++`
-* `++isSigner(account, signer)++`
-* `++threshold(account)++`
-* `++addSigners(newSigners)++`
-* `++removeSigners(oldSigners)++`
-* `++setThreshold(newThreshold)++`
-* `++_rawERC7579Validation(account, hash, signature)++`
-* `++_addSigners(account, newSigners)++`
-* `++_removeSigners(account, oldSigners)++`
-* `++_setThreshold(account, newThreshold)++`
-* `++_validateReachableThreshold(account)++`
-* `++_validateThreshold(account, validatingSigners)++`
+* {xref-ERC7579Multisig-onInstall-bytes-}[`++onInstall(initData)++`]
+* {xref-ERC7579Multisig-onUninstall-bytes-}[`++onUninstall()++`]
+* {xref-ERC7579Multisig-getSigners-address-uint64-uint64-}[`++getSigners(account, start, end)++`]
+* {xref-ERC7579Multisig-getSignerCount-address-}[`++getSignerCount(account)++`]
+* {xref-ERC7579Multisig-isSigner-address-bytes-}[`++isSigner(account, signer)++`]
+* {xref-ERC7579Multisig-threshold-address-}[`++threshold(account)++`]
+* {xref-ERC7579Multisig-addSigners-bytes---}[`++addSigners(newSigners)++`]
+* {xref-ERC7579Multisig-removeSigners-bytes---}[`++removeSigners(oldSigners)++`]
+* {xref-ERC7579Multisig-setThreshold-uint64-}[`++setThreshold(newThreshold)++`]
+* {xref-ERC7579Multisig-_rawERC7579Validation-address-bytes32-bytes-}[`++_rawERC7579Validation(account, hash, signature)++`]
+* {xref-ERC7579Multisig-_addSigners-address-bytes---}[`++_addSigners(account, newSigners)++`]
+* {xref-ERC7579Multisig-_removeSigners-address-bytes---}[`++_removeSigners(account, oldSigners)++`]
+* {xref-ERC7579Multisig-_setThreshold-address-uint64-}[`++_setThreshold(account, newThreshold)++`]
+* {xref-ERC7579Multisig-_validateReachableThreshold-address-}[`++_validateReachableThreshold(account)++`]
+* {xref-ERC7579Multisig-_validateThreshold-address-bytes---}[`++_validateThreshold(account, validatingSigners)++`]
 
 [.contract-subindex-inherited]
 .ERC7579Validator
-* `++isModuleType(moduleTypeId)++`
-* `++validateUserOp(userOp, userOpHash)++`
-* `++isValidSignatureWithSender(, hash, signature)++`
+* {xref-ERC7579Validator-isModuleType-uint256-}[`++isModuleType(moduleTypeId)++`]
+* {xref-ERC7579Validator-validateUserOp-struct-PackedUserOperation-bytes32-}[`++validateUserOp(userOp, userOpHash)++`]
+* {xref-ERC7579Validator-isValidSignatureWithSender-address-bytes32-bytes-}[`++isValidSignatureWithSender(, hash, signature)++`]
 
 [.contract-subindex-inherited]
 .IERC7579Validator
@@ -2110,13 +2416,13 @@ and the validation will check the storage mapping instead of cryptographic verif
 [.contract-index]
 .Events
 --
-* `++ERC7579MultisigStoragePresigned(account, hash, signer)++`
+* {xref-ERC7579MultisigStorage-ERC7579MultisigStoragePresigned-address-bytes32-bytes-}[`++ERC7579MultisigStoragePresigned(account, hash, signer)++`]
 
 [.contract-subindex-inherited]
 .ERC7579Multisig
-* `++ERC7913SignerAdded(account, signer)++`
-* `++ERC7913SignerRemoved(account, signer)++`
-* `++ERC7913ThresholdSet(account, threshold)++`
+* {xref-ERC7579Multisig-ERC7913SignerAdded-address-bytes-}[`++ERC7913SignerAdded(account, signer)++`]
+* {xref-ERC7579Multisig-ERC7913SignerRemoved-address-bytes-}[`++ERC7913SignerRemoved(account, signer)++`]
+* {xref-ERC7579Multisig-ERC7913ThresholdSet-address-uint64-}[`++ERC7913ThresholdSet(account, threshold)++`]
 
 [.contract-subindex-inherited]
 .ERC7579Validator
@@ -2135,11 +2441,11 @@ and the validation will check the storage mapping instead of cryptographic verif
 
 [.contract-subindex-inherited]
 .ERC7579Multisig
-* `++ERC7579MultisigAlreadyExists(signer)++`
-* `++ERC7579MultisigNonexistentSigner(signer)++`
-* `++ERC7579MultisigInvalidSigner(signer)++`
-* `++ERC7579MultisigZeroThreshold()++`
-* `++ERC7579MultisigUnreachableThreshold(signers, threshold)++`
+* {xref-ERC7579Multisig-ERC7579MultisigAlreadyExists-bytes-}[`++ERC7579MultisigAlreadyExists(signer)++`]
+* {xref-ERC7579Multisig-ERC7579MultisigNonexistentSigner-bytes-}[`++ERC7579MultisigNonexistentSigner(signer)++`]
+* {xref-ERC7579Multisig-ERC7579MultisigInvalidSigner-bytes-}[`++ERC7579MultisigInvalidSigner(signer)++`]
+* {xref-ERC7579Multisig-ERC7579MultisigZeroThreshold--}[`++ERC7579MultisigZeroThreshold()++`]
+* {xref-ERC7579Multisig-ERC7579MultisigUnreachableThreshold-uint64-uint64-}[`++ERC7579MultisigUnreachableThreshold(signers, threshold)++`]
 
 [.contract-subindex-inherited]
 .ERC7579Validator

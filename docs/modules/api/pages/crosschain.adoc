@@ -3,6 +3,101 @@
 :ERC7786Attributes: pass:normal[xref:crosschain.adoc#ERC7786Attributes[`ERC7786Attributes`]]
 :AxelarGatewayAdapter: pass:normal[xref:crosschain.adoc#AxelarGatewayAdapter[`AxelarGatewayAdapter`]]
 :WormholeGatewayAdapter: pass:normal[xref:crosschain.adoc#WormholeGatewayAdapter[`WormholeGatewayAdapter`]]
+:xref-ERC7786OpenBridge-constructor-address-address---uint8-: xref:crosschain.adoc#ERC7786OpenBridge-constructor-address-address---uint8-
+:xref-ERC7786OpenBridge-supportsAttribute-bytes4-: xref:crosschain.adoc#ERC7786OpenBridge-supportsAttribute-bytes4-
+:xref-ERC7786OpenBridge-sendMessage-bytes-bytes-bytes---: xref:crosschain.adoc#ERC7786OpenBridge-sendMessage-bytes-bytes-bytes---
+:xref-ERC7786OpenBridge-receiveMessage-bytes32-bytes-bytes-: xref:crosschain.adoc#ERC7786OpenBridge-receiveMessage-bytes32-bytes-bytes-
+:xref-ERC7786OpenBridge-getGateways--: xref:crosschain.adoc#ERC7786OpenBridge-getGateways--
+:xref-ERC7786OpenBridge-getThreshold--: xref:crosschain.adoc#ERC7786OpenBridge-getThreshold--
+:xref-ERC7786OpenBridge-getRemoteBridge-bytes-: xref:crosschain.adoc#ERC7786OpenBridge-getRemoteBridge-bytes-
+:xref-ERC7786OpenBridge-getRemoteBridge-bytes2-bytes-: xref:crosschain.adoc#ERC7786OpenBridge-getRemoteBridge-bytes2-bytes-
+:xref-ERC7786OpenBridge-addGateway-address-: xref:crosschain.adoc#ERC7786OpenBridge-addGateway-address-
+:xref-ERC7786OpenBridge-removeGateway-address-: xref:crosschain.adoc#ERC7786OpenBridge-removeGateway-address-
+:xref-ERC7786OpenBridge-setThreshold-uint8-: xref:crosschain.adoc#ERC7786OpenBridge-setThreshold-uint8-
+:xref-ERC7786OpenBridge-registerRemoteBridge-bytes-: xref:crosschain.adoc#ERC7786OpenBridge-registerRemoteBridge-bytes-
+:xref-ERC7786OpenBridge-pause--: xref:crosschain.adoc#ERC7786OpenBridge-pause--
+:xref-ERC7786OpenBridge-unpause--: xref:crosschain.adoc#ERC7786OpenBridge-unpause--
+:xref-ERC7786OpenBridge-sweep-address-payable-: xref:crosschain.adoc#ERC7786OpenBridge-sweep-address-payable-
+:xref-ERC7786OpenBridge-_addGateway-address-: xref:crosschain.adoc#ERC7786OpenBridge-_addGateway-address-
+:xref-ERC7786OpenBridge-_removeGateway-address-: xref:crosschain.adoc#ERC7786OpenBridge-_removeGateway-address-
+:xref-ERC7786OpenBridge-_setThreshold-uint8-: xref:crosschain.adoc#ERC7786OpenBridge-_setThreshold-uint8-
+:xref-ERC7786OpenBridge-_registerRemoteBridge-bytes-: xref:crosschain.adoc#ERC7786OpenBridge-_registerRemoteBridge-bytes-
+:xref-ERC7786OpenBridge-OutboxDetails-bytes32-struct-ERC7786OpenBridge-Outbox---: xref:crosschain.adoc#ERC7786OpenBridge-OutboxDetails-bytes32-struct-ERC7786OpenBridge-Outbox---
+:xref-ERC7786OpenBridge-Received-bytes32-address-: xref:crosschain.adoc#ERC7786OpenBridge-Received-bytes32-address-
+:xref-ERC7786OpenBridge-ExecutionSuccess-bytes32-: xref:crosschain.adoc#ERC7786OpenBridge-ExecutionSuccess-bytes32-
+:xref-ERC7786OpenBridge-ExecutionFailed-bytes32-: xref:crosschain.adoc#ERC7786OpenBridge-ExecutionFailed-bytes32-
+:xref-ERC7786OpenBridge-GatewayAdded-address-: xref:crosschain.adoc#ERC7786OpenBridge-GatewayAdded-address-
+:xref-ERC7786OpenBridge-GatewayRemoved-address-: xref:crosschain.adoc#ERC7786OpenBridge-GatewayRemoved-address-
+:xref-ERC7786OpenBridge-ERC7786OpenBridgeSendMessageFailed-address-: xref:crosschain.adoc#ERC7786OpenBridge-ERC7786OpenBridgeSendMessageFailed-address-
+:xref-ERC7786OpenBridge-ThresholdUpdated-uint8-: xref:crosschain.adoc#ERC7786OpenBridge-ThresholdUpdated-uint8-
+:xref-ERC7786OpenBridge-RemoteRegistered-bytes-: xref:crosschain.adoc#ERC7786OpenBridge-RemoteRegistered-bytes-
+:xref-ERC7786OpenBridge-UnsupportedNativeTransfer--: xref:crosschain.adoc#ERC7786OpenBridge-UnsupportedNativeTransfer--
+:xref-ERC7786OpenBridge-ERC7786OpenBridgeInvalidCrosschainSender--: xref:crosschain.adoc#ERC7786OpenBridge-ERC7786OpenBridgeInvalidCrosschainSender--
+:xref-ERC7786OpenBridge-ERC7786OpenBridgeAlreadyExecuted--: xref:crosschain.adoc#ERC7786OpenBridge-ERC7786OpenBridgeAlreadyExecuted--
+:xref-ERC7786OpenBridge-ERC7786OpenBridgeRemoteNotRegistered-bytes2-bytes-: xref:crosschain.adoc#ERC7786OpenBridge-ERC7786OpenBridgeRemoteNotRegistered-bytes2-bytes-
+:xref-ERC7786OpenBridge-ERC7786OpenBridgeGatewayNotAContract-address-: xref:crosschain.adoc#ERC7786OpenBridge-ERC7786OpenBridgeGatewayNotAContract-address-
+:xref-ERC7786OpenBridge-ERC7786OpenBridgeGatewayAlreadyRegistered-address-: xref:crosschain.adoc#ERC7786OpenBridge-ERC7786OpenBridgeGatewayAlreadyRegistered-address-
+:xref-ERC7786OpenBridge-ERC7786OpenBridgeGatewayNotRegistered-address-: xref:crosschain.adoc#ERC7786OpenBridge-ERC7786OpenBridgeGatewayNotRegistered-address-
+:xref-ERC7786OpenBridge-ERC7786OpenBridgeThresholdViolation--: xref:crosschain.adoc#ERC7786OpenBridge-ERC7786OpenBridgeThresholdViolation--
+:xref-ERC7786OpenBridge-ERC7786OpenBridgeInvalidExecutionReturnValue--: xref:crosschain.adoc#ERC7786OpenBridge-ERC7786OpenBridgeInvalidExecutionReturnValue--
+:xref-ERC7786OpenBridge-ERC7786OpenBridgeInsufficientGateways--: xref:crosschain.adoc#ERC7786OpenBridge-ERC7786OpenBridgeInsufficientGateways--
+:xref-ERC7786Attributes-tryDecodeRequestRelay-bytes-: xref:crosschain.adoc#ERC7786Attributes-tryDecodeRequestRelay-bytes-
+:xref-AxelarGatewayAdapter-constructor-contract-IAxelarGateway-address-: xref:crosschain.adoc#AxelarGatewayAdapter-constructor-contract-IAxelarGateway-address-
+:xref-AxelarGatewayAdapter-getAxelarChain-bytes-: xref:crosschain.adoc#AxelarGatewayAdapter-getAxelarChain-bytes-
+:xref-AxelarGatewayAdapter-getErc7930Chain-string-: xref:crosschain.adoc#AxelarGatewayAdapter-getErc7930Chain-string-
+:xref-AxelarGatewayAdapter-getRemoteGateway-bytes-: xref:crosschain.adoc#AxelarGatewayAdapter-getRemoteGateway-bytes-
+:xref-AxelarGatewayAdapter-getRemoteGateway-bytes2-bytes-: xref:crosschain.adoc#AxelarGatewayAdapter-getRemoteGateway-bytes2-bytes-
+:xref-AxelarGatewayAdapter-registerChainEquivalence-bytes-string-: xref:crosschain.adoc#AxelarGatewayAdapter-registerChainEquivalence-bytes-string-
+:xref-AxelarGatewayAdapter-registerRemoteGateway-bytes-: xref:crosschain.adoc#AxelarGatewayAdapter-registerRemoteGateway-bytes-
+:xref-AxelarGatewayAdapter-supportsAttribute-bytes4-: xref:crosschain.adoc#AxelarGatewayAdapter-supportsAttribute-bytes4-
+:xref-AxelarGatewayAdapter-sendMessage-bytes-bytes-bytes---: xref:crosschain.adoc#AxelarGatewayAdapter-sendMessage-bytes-bytes-bytes---
+:xref-AxelarGatewayAdapter-_execute-bytes32-string-string-bytes-: xref:crosschain.adoc#AxelarGatewayAdapter-_execute-bytes32-string-string-bytes-
+:xref-AxelarGatewayAdapter-_stringifyAddress-bytes2-bytes-: xref:crosschain.adoc#AxelarGatewayAdapter-_stringifyAddress-bytes2-bytes-
+:xref-AxelarGatewayAdapter-RegisteredRemoteGateway-bytes-: xref:crosschain.adoc#AxelarGatewayAdapter-RegisteredRemoteGateway-bytes-
+:xref-AxelarGatewayAdapter-RegisteredChainEquivalence-bytes-string-: xref:crosschain.adoc#AxelarGatewayAdapter-RegisteredChainEquivalence-bytes-string-
+:xref-AxelarGatewayAdapter-UnsupportedNativeTransfer--: xref:crosschain.adoc#AxelarGatewayAdapter-UnsupportedNativeTransfer--
+:xref-AxelarGatewayAdapter-InvalidOriginGateway-string-string-: xref:crosschain.adoc#AxelarGatewayAdapter-InvalidOriginGateway-string-string-
+:xref-AxelarGatewayAdapter-RecipientExecutionFailed--: xref:crosschain.adoc#AxelarGatewayAdapter-RecipientExecutionFailed--
+:xref-AxelarGatewayAdapter-UnsupportedChainType-bytes2-: xref:crosschain.adoc#AxelarGatewayAdapter-UnsupportedChainType-bytes2-
+:xref-AxelarGatewayAdapter-UnsupportedERC7930Chain-bytes-: xref:crosschain.adoc#AxelarGatewayAdapter-UnsupportedERC7930Chain-bytes-
+:xref-AxelarGatewayAdapter-UnsupportedAxelarChain-string-: xref:crosschain.adoc#AxelarGatewayAdapter-UnsupportedAxelarChain-string-
+:xref-AxelarGatewayAdapter-InvalidChainIdentifier-bytes-: xref:crosschain.adoc#AxelarGatewayAdapter-InvalidChainIdentifier-bytes-
+:xref-AxelarGatewayAdapter-ChainEquivalenceAlreadyRegistered-bytes-string-: xref:crosschain.adoc#AxelarGatewayAdapter-ChainEquivalenceAlreadyRegistered-bytes-string-
+:xref-AxelarGatewayAdapter-RemoteGatewayAlreadyRegistered-bytes2-bytes-: xref:crosschain.adoc#AxelarGatewayAdapter-RemoteGatewayAlreadyRegistered-bytes2-bytes-
+:xref-WormholeGatewayAdapter-onlyWormholeRelayer--: xref:crosschain.adoc#WormholeGatewayAdapter-onlyWormholeRelayer--
+:xref-WormholeGatewayAdapter-constructor-contract-IWormholeRelayer-address-: xref:crosschain.adoc#WormholeGatewayAdapter-constructor-contract-IWormholeRelayer-address-
+:xref-WormholeGatewayAdapter-relayer--: xref:crosschain.adoc#WormholeGatewayAdapter-relayer--
+:xref-WormholeGatewayAdapter-supportedChain-bytes-: xref:crosschain.adoc#WormholeGatewayAdapter-supportedChain-bytes-
+:xref-WormholeGatewayAdapter-supportedChain-uint256-: xref:crosschain.adoc#WormholeGatewayAdapter-supportedChain-uint256-
+:xref-WormholeGatewayAdapter-getWormholeChain-bytes-: xref:crosschain.adoc#WormholeGatewayAdapter-getWormholeChain-bytes-
+:xref-WormholeGatewayAdapter-getWormholeChain-uint256-: xref:crosschain.adoc#WormholeGatewayAdapter-getWormholeChain-uint256-
+:xref-WormholeGatewayAdapter-getChainId-uint16-: xref:crosschain.adoc#WormholeGatewayAdapter-getChainId-uint16-
+:xref-WormholeGatewayAdapter-getRemoteGateway-bytes-: xref:crosschain.adoc#WormholeGatewayAdapter-getRemoteGateway-bytes-
+:xref-WormholeGatewayAdapter-getRemoteGateway-uint256-: xref:crosschain.adoc#WormholeGatewayAdapter-getRemoteGateway-uint256-
+:xref-WormholeGatewayAdapter-registerChainEquivalence-bytes-uint16-: xref:crosschain.adoc#WormholeGatewayAdapter-registerChainEquivalence-bytes-uint16-
+:xref-WormholeGatewayAdapter-registerChainEquivalence-uint256-uint16-: xref:crosschain.adoc#WormholeGatewayAdapter-registerChainEquivalence-uint256-uint16-
+:xref-WormholeGatewayAdapter-registerRemoteGateway-bytes-: xref:crosschain.adoc#WormholeGatewayAdapter-registerRemoteGateway-bytes-
+:xref-WormholeGatewayAdapter-registerRemoteGateway-uint256-address-: xref:crosschain.adoc#WormholeGatewayAdapter-registerRemoteGateway-uint256-address-
+:xref-WormholeGatewayAdapter-supportsAttribute-bytes4-: xref:crosschain.adoc#WormholeGatewayAdapter-supportsAttribute-bytes4-
+:xref-WormholeGatewayAdapter-sendMessage-bytes-bytes-bytes---: xref:crosschain.adoc#WormholeGatewayAdapter-sendMessage-bytes-bytes-bytes---
+:xref-WormholeGatewayAdapter-quoteRelay-bytes-bytes-bytes---uint256-uint256-address-: xref:crosschain.adoc#WormholeGatewayAdapter-quoteRelay-bytes-bytes-bytes---uint256-uint256-address-
+:xref-WormholeGatewayAdapter-requestRelay-bytes32-uint256-address-: xref:crosschain.adoc#WormholeGatewayAdapter-requestRelay-bytes32-uint256-address-
+:xref-WormholeGatewayAdapter-receiveWormholeMessages-bytes-bytes---bytes32-uint16-bytes32-: xref:crosschain.adoc#WormholeGatewayAdapter-receiveWormholeMessages-bytes-bytes---bytes32-uint16-bytes32-
+:xref-WormholeGatewayAdapter-MessageRelayed-bytes32-: xref:crosschain.adoc#WormholeGatewayAdapter-MessageRelayed-bytes32-
+:xref-WormholeGatewayAdapter-RegisteredRemoteGateway-uint256-address-: xref:crosschain.adoc#WormholeGatewayAdapter-RegisteredRemoteGateway-uint256-address-
+:xref-WormholeGatewayAdapter-RegisteredChainEquivalence-uint256-uint16-: xref:crosschain.adoc#WormholeGatewayAdapter-RegisteredChainEquivalence-uint256-uint16-
+:xref-WormholeGatewayAdapter-InvalidAttributeEncoding-bytes-: xref:crosschain.adoc#WormholeGatewayAdapter-InvalidAttributeEncoding-bytes-
+:xref-WormholeGatewayAdapter-DuplicatedAttribute--: xref:crosschain.adoc#WormholeGatewayAdapter-DuplicatedAttribute--
+:xref-WormholeGatewayAdapter-UnauthorizedCaller-address-: xref:crosschain.adoc#WormholeGatewayAdapter-UnauthorizedCaller-address-
+:xref-WormholeGatewayAdapter-InvalidOriginGateway-uint16-bytes32-: xref:crosschain.adoc#WormholeGatewayAdapter-InvalidOriginGateway-uint16-bytes32-
+:xref-WormholeGatewayAdapter-RecipientExecutionFailed--: xref:crosschain.adoc#WormholeGatewayAdapter-RecipientExecutionFailed--
+:xref-WormholeGatewayAdapter-UnsupportedChainId-uint256-: xref:crosschain.adoc#WormholeGatewayAdapter-UnsupportedChainId-uint256-
+:xref-WormholeGatewayAdapter-UnsupportedWormholeChain-uint16-: xref:crosschain.adoc#WormholeGatewayAdapter-UnsupportedWormholeChain-uint16-
+:xref-WormholeGatewayAdapter-ChainEquivalenceAlreadyRegistered-uint256-uint16-: xref:crosschain.adoc#WormholeGatewayAdapter-ChainEquivalenceAlreadyRegistered-uint256-uint16-
+:xref-WormholeGatewayAdapter-RemoteGatewayAlreadyRegistered-uint256-: xref:crosschain.adoc#WormholeGatewayAdapter-RemoteGatewayAlreadyRegistered-uint256-
+:xref-WormholeGatewayAdapter-InvalidSendId-bytes32-: xref:crosschain.adoc#WormholeGatewayAdapter-InvalidSendId-bytes32-
+:xref-WormholeGatewayAdapter-AdditionalMessagesNotSupported--: xref:crosschain.adoc#WormholeGatewayAdapter-AdditionalMessagesNotSupported--
+:xref-WormholeGatewayAdapter-MessageAlreadyExecuted-uint256-bytes32-: xref:crosschain.adoc#WormholeGatewayAdapter-MessageAlreadyExecuted-uint256-bytes32-
 = Crosschain
 
 [.readme-notice]
@@ -61,6 +156,26 @@ Developers can access interoperability protocols through gateway adapters. The l
 :_setThreshold: pass:normal[xref:#ERC7786OpenBridge-_setThreshold-uint8-[`++_setThreshold++`]]
 :_registerRemoteBridge: pass:normal[xref:#ERC7786OpenBridge-_registerRemoteBridge-bytes-[`++_registerRemoteBridge++`]]
 
+:constructor-address-address---uint8: pass:normal[xref:#ERC7786OpenBridge-constructor-address-address---uint8-[`++constructor++`]]
+:supportsAttribute-bytes4: pass:normal[xref:#ERC7786OpenBridge-supportsAttribute-bytes4-[`++supportsAttribute++`]]
+:sendMessage-bytes-bytes-bytes--: pass:normal[xref:#ERC7786OpenBridge-sendMessage-bytes-bytes-bytes---[`++sendMessage++`]]
+:receiveMessage-bytes32-bytes-bytes: pass:normal[xref:#ERC7786OpenBridge-receiveMessage-bytes32-bytes-bytes-[`++receiveMessage++`]]
+:getGateways-: pass:normal[xref:#ERC7786OpenBridge-getGateways--[`++getGateways++`]]
+:getThreshold-: pass:normal[xref:#ERC7786OpenBridge-getThreshold--[`++getThreshold++`]]
+:getRemoteBridge-bytes: pass:normal[xref:#ERC7786OpenBridge-getRemoteBridge-bytes-[`++getRemoteBridge++`]]
+:getRemoteBridge-bytes2-bytes: pass:normal[xref:#ERC7786OpenBridge-getRemoteBridge-bytes2-bytes-[`++getRemoteBridge++`]]
+:addGateway-address: pass:normal[xref:#ERC7786OpenBridge-addGateway-address-[`++addGateway++`]]
+:removeGateway-address: pass:normal[xref:#ERC7786OpenBridge-removeGateway-address-[`++removeGateway++`]]
+:setThreshold-uint8: pass:normal[xref:#ERC7786OpenBridge-setThreshold-uint8-[`++setThreshold++`]]
+:registerRemoteBridge-bytes: pass:normal[xref:#ERC7786OpenBridge-registerRemoteBridge-bytes-[`++registerRemoteBridge++`]]
+:pause-: pass:normal[xref:#ERC7786OpenBridge-pause--[`++pause++`]]
+:unpause-: pass:normal[xref:#ERC7786OpenBridge-unpause--[`++unpause++`]]
+:sweep-address-payable: pass:normal[xref:#ERC7786OpenBridge-sweep-address-payable-[`++sweep++`]]
+:_addGateway-address: pass:normal[xref:#ERC7786OpenBridge-_addGateway-address-[`++_addGateway++`]]
+:_removeGateway-address: pass:normal[xref:#ERC7786OpenBridge-_removeGateway-address-[`++_removeGateway++`]]
+:_setThreshold-uint8: pass:normal[xref:#ERC7786OpenBridge-_setThreshold-uint8-[`++_setThreshold++`]]
+:_registerRemoteBridge-bytes: pass:normal[xref:#ERC7786OpenBridge-_registerRemoteBridge-bytes-[`++_registerRemoteBridge++`]]
+
 [.contract]
 [[ERC7786OpenBridge]]
 === `++ERC7786OpenBridge++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/crosschain/ERC7786OpenBridge.sol[{github-icon},role=heading-link]
@@ -76,25 +191,25 @@ equivalent bridge on the destination chain if N of the M gateways agree.
 [.contract-index]
 .Functions
 --
-* `++constructor(owner_, gateways_, threshold_)++`
-* `++supportsAttribute()++`
-* `++sendMessage(recipient, payload, attributes)++`
-* `++receiveMessage(, sender, payload)++`
-* `++getGateways()++`
-* `++getThreshold()++`
-* `++getRemoteBridge(chain)++`
-* `++getRemoteBridge(chainType, chainReference)++`
-* `++addGateway(gateway)++`
-* `++removeGateway(gateway)++`
-* `++setThreshold(newThreshold)++`
-* `++registerRemoteBridge(bridge)++`
-* `++pause()++`
-* `++unpause()++`
-* `++sweep(to)++`
-* `++_addGateway(gateway)++`
-* `++_removeGateway(gateway)++`
-* `++_setThreshold(newThreshold)++`
-* `++_registerRemoteBridge(bridge)++`
+* {xref-ERC7786OpenBridge-constructor-address-address---uint8-}[`++constructor(owner_, gateways_, threshold_)++`]
+* {xref-ERC7786OpenBridge-supportsAttribute-bytes4-}[`++supportsAttribute()++`]
+* {xref-ERC7786OpenBridge-sendMessage-bytes-bytes-bytes---}[`++sendMessage(recipient, payload, attributes)++`]
+* {xref-ERC7786OpenBridge-receiveMessage-bytes32-bytes-bytes-}[`++receiveMessage(, sender, payload)++`]
+* {xref-ERC7786OpenBridge-getGateways--}[`++getGateways()++`]
+* {xref-ERC7786OpenBridge-getThreshold--}[`++getThreshold()++`]
+* {xref-ERC7786OpenBridge-getRemoteBridge-bytes-}[`++getRemoteBridge(chain)++`]
+* {xref-ERC7786OpenBridge-getRemoteBridge-bytes2-bytes-}[`++getRemoteBridge(chainType, chainReference)++`]
+* {xref-ERC7786OpenBridge-addGateway-address-}[`++addGateway(gateway)++`]
+* {xref-ERC7786OpenBridge-removeGateway-address-}[`++removeGateway(gateway)++`]
+* {xref-ERC7786OpenBridge-setThreshold-uint8-}[`++setThreshold(newThreshold)++`]
+* {xref-ERC7786OpenBridge-registerRemoteBridge-bytes-}[`++registerRemoteBridge(bridge)++`]
+* {xref-ERC7786OpenBridge-pause--}[`++pause()++`]
+* {xref-ERC7786OpenBridge-unpause--}[`++unpause()++`]
+* {xref-ERC7786OpenBridge-sweep-address-payable-}[`++sweep(to)++`]
+* {xref-ERC7786OpenBridge-_addGateway-address-}[`++_addGateway(gateway)++`]
+* {xref-ERC7786OpenBridge-_removeGateway-address-}[`++_removeGateway(gateway)++`]
+* {xref-ERC7786OpenBridge-_setThreshold-uint8-}[`++_setThreshold(newThreshold)++`]
+* {xref-ERC7786OpenBridge-_registerRemoteBridge-bytes-}[`++_registerRemoteBridge(bridge)++`]
 
 [.contract-subindex-inherited]
 .Pausable
@@ -103,6 +218,9 @@ equivalent bridge on the destination chain if N of the M gateways agree.
 * `++_requirePaused()++`
 * `++_pause()++`
 * `++_unpause()++`
+
+[.contract-subindex-inherited]
+.IPausable
 
 [.contract-subindex-inherited]
 .Ownable
@@ -123,18 +241,21 @@ equivalent bridge on the destination chain if N of the M gateways agree.
 [.contract-index]
 .Events
 --
-* `++OutboxDetails(sendId, outbox)++`
-* `++Received(receiveId, gateway)++`
-* `++ExecutionSuccess(receiveId)++`
-* `++ExecutionFailed(receiveId)++`
-* `++GatewayAdded(gateway)++`
-* `++GatewayRemoved(gateway)++`
-* `++ERC7786OpenBridgeSendMessageFailed(gateway)++`
-* `++ThresholdUpdated(threshold)++`
-* `++RemoteRegistered(remote)++`
+* {xref-ERC7786OpenBridge-OutboxDetails-bytes32-struct-ERC7786OpenBridge-Outbox---}[`++OutboxDetails(sendId, outbox)++`]
+* {xref-ERC7786OpenBridge-Received-bytes32-address-}[`++Received(receiveId, gateway)++`]
+* {xref-ERC7786OpenBridge-ExecutionSuccess-bytes32-}[`++ExecutionSuccess(receiveId)++`]
+* {xref-ERC7786OpenBridge-ExecutionFailed-bytes32-}[`++ExecutionFailed(receiveId)++`]
+* {xref-ERC7786OpenBridge-GatewayAdded-address-}[`++GatewayAdded(gateway)++`]
+* {xref-ERC7786OpenBridge-GatewayRemoved-address-}[`++GatewayRemoved(gateway)++`]
+* {xref-ERC7786OpenBridge-ERC7786OpenBridgeSendMessageFailed-address-}[`++ERC7786OpenBridgeSendMessageFailed(gateway)++`]
+* {xref-ERC7786OpenBridge-ThresholdUpdated-uint8-}[`++ThresholdUpdated(threshold)++`]
+* {xref-ERC7786OpenBridge-RemoteRegistered-bytes-}[`++RemoteRegistered(remote)++`]
 
 [.contract-subindex-inherited]
 .Pausable
+
+[.contract-subindex-inherited]
+.IPausable
 * `++Paused(account)++`
 * `++Unpaused(account)++`
 
@@ -154,21 +275,24 @@ equivalent bridge on the destination chain if N of the M gateways agree.
 [.contract-index]
 .Errors
 --
-* `++UnsupportedNativeTransfer()++`
-* `++ERC7786OpenBridgeInvalidCrosschainSender()++`
-* `++ERC7786OpenBridgeAlreadyExecuted()++`
-* `++ERC7786OpenBridgeRemoteNotRegistered(chainType, chainReference)++`
-* `++ERC7786OpenBridgeGatewayNotAContract(gateway)++`
-* `++ERC7786OpenBridgeGatewayAlreadyRegistered(gateway)++`
-* `++ERC7786OpenBridgeGatewayNotRegistered(gateway)++`
-* `++ERC7786OpenBridgeThresholdViolation()++`
-* `++ERC7786OpenBridgeInvalidExecutionReturnValue()++`
-* `++ERC7786OpenBridgeInsufficientGateways()++`
+* {xref-ERC7786OpenBridge-UnsupportedNativeTransfer--}[`++UnsupportedNativeTransfer()++`]
+* {xref-ERC7786OpenBridge-ERC7786OpenBridgeInvalidCrosschainSender--}[`++ERC7786OpenBridgeInvalidCrosschainSender()++`]
+* {xref-ERC7786OpenBridge-ERC7786OpenBridgeAlreadyExecuted--}[`++ERC7786OpenBridgeAlreadyExecuted()++`]
+* {xref-ERC7786OpenBridge-ERC7786OpenBridgeRemoteNotRegistered-bytes2-bytes-}[`++ERC7786OpenBridgeRemoteNotRegistered(chainType, chainReference)++`]
+* {xref-ERC7786OpenBridge-ERC7786OpenBridgeGatewayNotAContract-address-}[`++ERC7786OpenBridgeGatewayNotAContract(gateway)++`]
+* {xref-ERC7786OpenBridge-ERC7786OpenBridgeGatewayAlreadyRegistered-address-}[`++ERC7786OpenBridgeGatewayAlreadyRegistered(gateway)++`]
+* {xref-ERC7786OpenBridge-ERC7786OpenBridgeGatewayNotRegistered-address-}[`++ERC7786OpenBridgeGatewayNotRegistered(gateway)++`]
+* {xref-ERC7786OpenBridge-ERC7786OpenBridgeThresholdViolation--}[`++ERC7786OpenBridgeThresholdViolation()++`]
+* {xref-ERC7786OpenBridge-ERC7786OpenBridgeInvalidExecutionReturnValue--}[`++ERC7786OpenBridgeInvalidExecutionReturnValue()++`]
+* {xref-ERC7786OpenBridge-ERC7786OpenBridgeInsufficientGateways--}[`++ERC7786OpenBridgeInsufficientGateways()++`]
 
 [.contract-subindex-inherited]
 .Pausable
 * `++EnforcedPause()++`
 * `++ExpectedPause()++`
+
+[.contract-subindex-inherited]
+.IPausable
 
 [.contract-subindex-inherited]
 .Ownable
@@ -415,6 +539,8 @@ from the gateway-level events (or the transaction trace) that carried the messag
 
 :tryDecodeRequestRelay: pass:normal[xref:#ERC7786Attributes-tryDecodeRequestRelay-bytes-[`++tryDecodeRequestRelay++`]]
 
+:tryDecodeRequestRelay-bytes: pass:normal[xref:#ERC7786Attributes-tryDecodeRequestRelay-bytes-[`++tryDecodeRequestRelay++`]]
+
 [.contract]
 [[ERC7786Attributes]]
 === `++ERC7786Attributes++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/crosschain/utils/ERC7786Attributes.sol[{github-icon},role=heading-link]
@@ -429,7 +555,7 @@ Library of helper to parse/process ERC-7786 attributes
 [.contract-index]
 .Functions
 --
-* `++tryDecodeRequestRelay(attribute)++`
+* {xref-ERC7786Attributes-tryDecodeRequestRelay-bytes-}[`++tryDecodeRequestRelay(attribute)++`]
 
 --
 
@@ -466,6 +592,18 @@ Parse the `requestRelay(uint256,uint256,address)` (0x4cbb573a) attribute into it
 :_execute: pass:normal[xref:#AxelarGatewayAdapter-_execute-bytes32-string-string-bytes-[`++_execute++`]]
 :_stringifyAddress: pass:normal[xref:#AxelarGatewayAdapter-_stringifyAddress-bytes2-bytes-[`++_stringifyAddress++`]]
 
+:constructor-contract-IAxelarGateway-address: pass:normal[xref:#AxelarGatewayAdapter-constructor-contract-IAxelarGateway-address-[`++constructor++`]]
+:getAxelarChain-bytes: pass:normal[xref:#AxelarGatewayAdapter-getAxelarChain-bytes-[`++getAxelarChain++`]]
+:getErc7930Chain-string: pass:normal[xref:#AxelarGatewayAdapter-getErc7930Chain-string-[`++getErc7930Chain++`]]
+:getRemoteGateway-bytes: pass:normal[xref:#AxelarGatewayAdapter-getRemoteGateway-bytes-[`++getRemoteGateway++`]]
+:getRemoteGateway-bytes2-bytes: pass:normal[xref:#AxelarGatewayAdapter-getRemoteGateway-bytes2-bytes-[`++getRemoteGateway++`]]
+:registerChainEquivalence-bytes-string: pass:normal[xref:#AxelarGatewayAdapter-registerChainEquivalence-bytes-string-[`++registerChainEquivalence++`]]
+:registerRemoteGateway-bytes: pass:normal[xref:#AxelarGatewayAdapter-registerRemoteGateway-bytes-[`++registerRemoteGateway++`]]
+:supportsAttribute-bytes4: pass:normal[xref:#AxelarGatewayAdapter-supportsAttribute-bytes4-[`++supportsAttribute++`]]
+:sendMessage-bytes-bytes-bytes--: pass:normal[xref:#AxelarGatewayAdapter-sendMessage-bytes-bytes-bytes---[`++sendMessage++`]]
+:_execute-bytes32-string-string-bytes: pass:normal[xref:#AxelarGatewayAdapter-_execute-bytes32-string-string-bytes-[`++_execute++`]]
+:_stringifyAddress-bytes2-bytes: pass:normal[xref:#AxelarGatewayAdapter-_stringifyAddress-bytes2-bytes-[`++_stringifyAddress++`]]
+
 [.contract]
 [[AxelarGatewayAdapter]]
 === `++AxelarGatewayAdapter++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/crosschain/axelar/AxelarGatewayAdapter.sol[{github-icon},role=heading-link]
@@ -489,17 +627,17 @@ networks (could be base58, base64, ...) but Axelar doesn't support that.
 [.contract-index]
 .Functions
 --
-* `++constructor(gateway, initialOwner)++`
-* `++getAxelarChain(input)++`
-* `++getErc7930Chain(input)++`
-* `++getRemoteGateway(chain)++`
-* `++getRemoteGateway(chainType, chainReference)++`
-* `++registerChainEquivalence(chain, axelar)++`
-* `++registerRemoteGateway(remote)++`
-* `++supportsAttribute()++`
-* `++sendMessage(recipient, payload, attributes)++`
-* `++_execute(commandId, axelarSourceChain, axelarSourceAddress, adapterPayload)++`
-* `++_stringifyAddress(chainType, addr)++`
+* {xref-AxelarGatewayAdapter-constructor-contract-IAxelarGateway-address-}[`++constructor(gateway, initialOwner)++`]
+* {xref-AxelarGatewayAdapter-getAxelarChain-bytes-}[`++getAxelarChain(input)++`]
+* {xref-AxelarGatewayAdapter-getErc7930Chain-string-}[`++getErc7930Chain(input)++`]
+* {xref-AxelarGatewayAdapter-getRemoteGateway-bytes-}[`++getRemoteGateway(chain)++`]
+* {xref-AxelarGatewayAdapter-getRemoteGateway-bytes2-bytes-}[`++getRemoteGateway(chainType, chainReference)++`]
+* {xref-AxelarGatewayAdapter-registerChainEquivalence-bytes-string-}[`++registerChainEquivalence(chain, axelar)++`]
+* {xref-AxelarGatewayAdapter-registerRemoteGateway-bytes-}[`++registerRemoteGateway(remote)++`]
+* {xref-AxelarGatewayAdapter-supportsAttribute-bytes4-}[`++supportsAttribute()++`]
+* {xref-AxelarGatewayAdapter-sendMessage-bytes-bytes-bytes---}[`++sendMessage(recipient, payload, attributes)++`]
+* {xref-AxelarGatewayAdapter-_execute-bytes32-string-string-bytes-}[`++_execute(commandId, axelarSourceChain, axelarSourceAddress, adapterPayload)++`]
+* {xref-AxelarGatewayAdapter-_stringifyAddress-bytes2-bytes-}[`++_stringifyAddress(chainType, addr)++`]
 
 [.contract-subindex-inherited]
 .AxelarExecutable
@@ -525,8 +663,8 @@ networks (could be base58, base64, ...) but Axelar doesn't support that.
 [.contract-index]
 .Events
 --
-* `++RegisteredRemoteGateway(remote)++`
-* `++RegisteredChainEquivalence(erc7930binary, axelar)++`
+* {xref-AxelarGatewayAdapter-RegisteredRemoteGateway-bytes-}[`++RegisteredRemoteGateway(remote)++`]
+* {xref-AxelarGatewayAdapter-RegisteredChainEquivalence-bytes-string-}[`++RegisteredChainEquivalence(erc7930binary, axelar)++`]
 
 [.contract-subindex-inherited]
 .AxelarExecutable
@@ -547,15 +685,15 @@ networks (could be base58, base64, ...) but Axelar doesn't support that.
 [.contract-index]
 .Errors
 --
-* `++UnsupportedNativeTransfer()++`
-* `++InvalidOriginGateway(axelarSourceChain, axelarSourceAddress)++`
-* `++RecipientExecutionFailed()++`
-* `++UnsupportedChainType(chainType)++`
-* `++UnsupportedERC7930Chain(erc7930binary)++`
-* `++UnsupportedAxelarChain(axelar)++`
-* `++InvalidChainIdentifier(erc7930binary)++`
-* `++ChainEquivalenceAlreadyRegistered(erc7930binary, axelar)++`
-* `++RemoteGatewayAlreadyRegistered(chainType, chainReference)++`
+* {xref-AxelarGatewayAdapter-UnsupportedNativeTransfer--}[`++UnsupportedNativeTransfer()++`]
+* {xref-AxelarGatewayAdapter-InvalidOriginGateway-string-string-}[`++InvalidOriginGateway(axelarSourceChain, axelarSourceAddress)++`]
+* {xref-AxelarGatewayAdapter-RecipientExecutionFailed--}[`++RecipientExecutionFailed()++`]
+* {xref-AxelarGatewayAdapter-UnsupportedChainType-bytes2-}[`++UnsupportedChainType(chainType)++`]
+* {xref-AxelarGatewayAdapter-UnsupportedERC7930Chain-bytes-}[`++UnsupportedERC7930Chain(erc7930binary)++`]
+* {xref-AxelarGatewayAdapter-UnsupportedAxelarChain-string-}[`++UnsupportedAxelarChain(axelar)++`]
+* {xref-AxelarGatewayAdapter-InvalidChainIdentifier-bytes-}[`++InvalidChainIdentifier(erc7930binary)++`]
+* {xref-AxelarGatewayAdapter-ChainEquivalenceAlreadyRegistered-bytes-string-}[`++ChainEquivalenceAlreadyRegistered(erc7930binary, axelar)++`]
+* {xref-AxelarGatewayAdapter-RemoteGatewayAlreadyRegistered-bytes2-bytes-}[`++RemoteGatewayAlreadyRegistered(chainType, chainReference)++`]
 
 [.contract-subindex-inherited]
 .AxelarExecutable
@@ -741,6 +879,25 @@ A chain equivalence has been registered.
 :requestRelay: pass:normal[xref:#WormholeGatewayAdapter-requestRelay-bytes32-uint256-address-[`++requestRelay++`]]
 :receiveWormholeMessages: pass:normal[xref:#WormholeGatewayAdapter-receiveWormholeMessages-bytes-bytes---bytes32-uint16-bytes32-[`++receiveWormholeMessages++`]]
 
+:constructor-contract-IWormholeRelayer-address: pass:normal[xref:#WormholeGatewayAdapter-constructor-contract-IWormholeRelayer-address-[`++constructor++`]]
+:relayer-: pass:normal[xref:#WormholeGatewayAdapter-relayer--[`++relayer++`]]
+:supportedChain-bytes: pass:normal[xref:#WormholeGatewayAdapter-supportedChain-bytes-[`++supportedChain++`]]
+:supportedChain-uint256: pass:normal[xref:#WormholeGatewayAdapter-supportedChain-uint256-[`++supportedChain++`]]
+:getWormholeChain-bytes: pass:normal[xref:#WormholeGatewayAdapter-getWormholeChain-bytes-[`++getWormholeChain++`]]
+:getWormholeChain-uint256: pass:normal[xref:#WormholeGatewayAdapter-getWormholeChain-uint256-[`++getWormholeChain++`]]
+:getChainId-uint16: pass:normal[xref:#WormholeGatewayAdapter-getChainId-uint16-[`++getChainId++`]]
+:getRemoteGateway-bytes: pass:normal[xref:#WormholeGatewayAdapter-getRemoteGateway-bytes-[`++getRemoteGateway++`]]
+:getRemoteGateway-uint256: pass:normal[xref:#WormholeGatewayAdapter-getRemoteGateway-uint256-[`++getRemoteGateway++`]]
+:registerChainEquivalence-bytes-uint16: pass:normal[xref:#WormholeGatewayAdapter-registerChainEquivalence-bytes-uint16-[`++registerChainEquivalence++`]]
+:registerChainEquivalence-uint256-uint16: pass:normal[xref:#WormholeGatewayAdapter-registerChainEquivalence-uint256-uint16-[`++registerChainEquivalence++`]]
+:registerRemoteGateway-bytes: pass:normal[xref:#WormholeGatewayAdapter-registerRemoteGateway-bytes-[`++registerRemoteGateway++`]]
+:registerRemoteGateway-uint256-address: pass:normal[xref:#WormholeGatewayAdapter-registerRemoteGateway-uint256-address-[`++registerRemoteGateway++`]]
+:supportsAttribute-bytes4: pass:normal[xref:#WormholeGatewayAdapter-supportsAttribute-bytes4-[`++supportsAttribute++`]]
+:sendMessage-bytes-bytes-bytes--: pass:normal[xref:#WormholeGatewayAdapter-sendMessage-bytes-bytes-bytes---[`++sendMessage++`]]
+:quoteRelay-bytes-bytes-bytes---uint256-uint256-address: pass:normal[xref:#WormholeGatewayAdapter-quoteRelay-bytes-bytes-bytes---uint256-uint256-address-[`++quoteRelay++`]]
+:requestRelay-bytes32-uint256-address: pass:normal[xref:#WormholeGatewayAdapter-requestRelay-bytes32-uint256-address-[`++requestRelay++`]]
+:receiveWormholeMessages-bytes-bytes---bytes32-uint16-bytes32: pass:normal[xref:#WormholeGatewayAdapter-receiveWormholeMessages-bytes-bytes---bytes32-uint16-bytes32-[`++receiveWormholeMessages++`]]
+
 [.contract]
 [[WormholeGatewayAdapter]]
 === `++WormholeGatewayAdapter++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/crosschain/wormhole/WormholeGatewayAdapter.sol[{github-icon},role=heading-link]
@@ -757,30 +914,30 @@ Note: only EVM chains are currently supported
 [.contract-index]
 .Modifiers
 --
-* `++onlyWormholeRelayer()++`
+* {xref-WormholeGatewayAdapter-onlyWormholeRelayer--}[`++onlyWormholeRelayer()++`]
 --
 
 [.contract-index]
 .Functions
 --
-* `++constructor(wormholeRelayer, initialOwner)++`
-* `++relayer()++`
-* `++supportedChain(chain)++`
-* `++supportedChain(chainId)++`
-* `++getWormholeChain(chain)++`
-* `++getWormholeChain(chainId)++`
-* `++getChainId(wormholeId)++`
-* `++getRemoteGateway(chain)++`
-* `++getRemoteGateway(chainId)++`
-* `++registerChainEquivalence(chain, wormholeId)++`
-* `++registerChainEquivalence(chainId, wormholeId)++`
-* `++registerRemoteGateway(remote)++`
-* `++registerRemoteGateway(chainId, addr)++`
-* `++supportsAttribute(selector)++`
-* `++sendMessage(recipient, payload, attributes)++`
-* `++quoteRelay(recipient, , , value, gasLimit, )++`
-* `++requestRelay(sendId, gasLimit, refundRecipient)++`
-* `++receiveWormholeMessages(adapterPayload, additionalMessages, wormholeSourceAddress, wormholeSourceChain, deliveryHash)++`
+* {xref-WormholeGatewayAdapter-constructor-contract-IWormholeRelayer-address-}[`++constructor(wormholeRelayer, initialOwner)++`]
+* {xref-WormholeGatewayAdapter-relayer--}[`++relayer()++`]
+* {xref-WormholeGatewayAdapter-supportedChain-bytes-}[`++supportedChain(chain)++`]
+* {xref-WormholeGatewayAdapter-supportedChain-uint256-}[`++supportedChain(chainId)++`]
+* {xref-WormholeGatewayAdapter-getWormholeChain-bytes-}[`++getWormholeChain(chain)++`]
+* {xref-WormholeGatewayAdapter-getWormholeChain-uint256-}[`++getWormholeChain(chainId)++`]
+* {xref-WormholeGatewayAdapter-getChainId-uint16-}[`++getChainId(wormholeId)++`]
+* {xref-WormholeGatewayAdapter-getRemoteGateway-bytes-}[`++getRemoteGateway(chain)++`]
+* {xref-WormholeGatewayAdapter-getRemoteGateway-uint256-}[`++getRemoteGateway(chainId)++`]
+* {xref-WormholeGatewayAdapter-registerChainEquivalence-bytes-uint16-}[`++registerChainEquivalence(chain, wormholeId)++`]
+* {xref-WormholeGatewayAdapter-registerChainEquivalence-uint256-uint16-}[`++registerChainEquivalence(chainId, wormholeId)++`]
+* {xref-WormholeGatewayAdapter-registerRemoteGateway-bytes-}[`++registerRemoteGateway(remote)++`]
+* {xref-WormholeGatewayAdapter-registerRemoteGateway-uint256-address-}[`++registerRemoteGateway(chainId, addr)++`]
+* {xref-WormholeGatewayAdapter-supportsAttribute-bytes4-}[`++supportsAttribute(selector)++`]
+* {xref-WormholeGatewayAdapter-sendMessage-bytes-bytes-bytes---}[`++sendMessage(recipient, payload, attributes)++`]
+* {xref-WormholeGatewayAdapter-quoteRelay-bytes-bytes-bytes---uint256-uint256-address-}[`++quoteRelay(recipient, , , value, gasLimit, )++`]
+* {xref-WormholeGatewayAdapter-requestRelay-bytes32-uint256-address-}[`++requestRelay(sendId, gasLimit, refundRecipient)++`]
+* {xref-WormholeGatewayAdapter-receiveWormholeMessages-bytes-bytes---bytes32-uint16-bytes32-}[`++receiveWormholeMessages(adapterPayload, additionalMessages, wormholeSourceAddress, wormholeSourceChain, deliveryHash)++`]
 
 [.contract-subindex-inherited]
 .Ownable
@@ -801,9 +958,9 @@ Note: only EVM chains are currently supported
 [.contract-index]
 .Events
 --
-* `++MessageRelayed(sendId)++`
-* `++RegisteredRemoteGateway(chainId, remote)++`
-* `++RegisteredChainEquivalence(chainId, wormholeId)++`
+* {xref-WormholeGatewayAdapter-MessageRelayed-bytes32-}[`++MessageRelayed(sendId)++`]
+* {xref-WormholeGatewayAdapter-RegisteredRemoteGateway-uint256-address-}[`++RegisteredRemoteGateway(chainId, remote)++`]
+* {xref-WormholeGatewayAdapter-RegisteredChainEquivalence-uint256-uint16-}[`++RegisteredChainEquivalence(chainId, wormholeId)++`]
 
 [.contract-subindex-inherited]
 .Ownable
@@ -821,18 +978,18 @@ Note: only EVM chains are currently supported
 [.contract-index]
 .Errors
 --
-* `++InvalidAttributeEncoding(attribute)++`
-* `++DuplicatedAttribute()++`
-* `++UnauthorizedCaller()++`
-* `++InvalidOriginGateway(wormholeSourceChain, wormholeSourceAddress)++`
-* `++RecipientExecutionFailed()++`
-* `++UnsupportedChainId(chainId)++`
-* `++UnsupportedWormholeChain(wormholeId)++`
-* `++ChainEquivalenceAlreadyRegistered(chainId, wormhole)++`
-* `++RemoteGatewayAlreadyRegistered(chainId)++`
-* `++InvalidSendId(sendId)++`
-* `++AdditionalMessagesNotSupported()++`
-* `++MessageAlreadyExecuted(chainId, outboxId)++`
+* {xref-WormholeGatewayAdapter-InvalidAttributeEncoding-bytes-}[`++InvalidAttributeEncoding(attribute)++`]
+* {xref-WormholeGatewayAdapter-DuplicatedAttribute--}[`++DuplicatedAttribute()++`]
+* {xref-WormholeGatewayAdapter-UnauthorizedCaller-address-}[`++UnauthorizedCaller()++`]
+* {xref-WormholeGatewayAdapter-InvalidOriginGateway-uint16-bytes32-}[`++InvalidOriginGateway(wormholeSourceChain, wormholeSourceAddress)++`]
+* {xref-WormholeGatewayAdapter-RecipientExecutionFailed--}[`++RecipientExecutionFailed()++`]
+* {xref-WormholeGatewayAdapter-UnsupportedChainId-uint256-}[`++UnsupportedChainId(chainId)++`]
+* {xref-WormholeGatewayAdapter-UnsupportedWormholeChain-uint16-}[`++UnsupportedWormholeChain(wormholeId)++`]
+* {xref-WormholeGatewayAdapter-ChainEquivalenceAlreadyRegistered-uint256-uint16-}[`++ChainEquivalenceAlreadyRegistered(chainId, wormhole)++`]
+* {xref-WormholeGatewayAdapter-RemoteGatewayAlreadyRegistered-uint256-}[`++RemoteGatewayAlreadyRegistered(chainId)++`]
+* {xref-WormholeGatewayAdapter-InvalidSendId-bytes32-}[`++InvalidSendId(sendId)++`]
+* {xref-WormholeGatewayAdapter-AdditionalMessagesNotSupported--}[`++AdditionalMessagesNotSupported()++`]
+* {xref-WormholeGatewayAdapter-MessageAlreadyExecuted-uint256-bytes32-}[`++MessageAlreadyExecuted(chainId, outboxId)++`]
 
 [.contract-subindex-inherited]
 .Ownable

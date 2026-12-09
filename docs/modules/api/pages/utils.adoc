@@ -2,6 +2,51 @@
 :EnumerableSetExtended: pass:normal[xref:utils.adoc#EnumerableSetExtended[`EnumerableSetExtended`]]
 :EnumerableMapExtended: pass:normal[xref:utils.adoc#EnumerableMapExtended[`EnumerableMapExtended`]]
 :Masks: pass:normal[xref:utils.adoc#Masks[`Masks`]]
+:xref-EnumerableSetExtended-add-struct-EnumerableSetExtended-Bytes32x2Set-bytes32-2--: xref:utils.adoc#EnumerableSetExtended-add-struct-EnumerableSetExtended-Bytes32x2Set-bytes32-2--
+:xref-EnumerableSetExtended-remove-struct-EnumerableSetExtended-Bytes32x2Set-bytes32-2--: xref:utils.adoc#EnumerableSetExtended-remove-struct-EnumerableSetExtended-Bytes32x2Set-bytes32-2--
+:xref-EnumerableSetExtended-removeAt-struct-EnumerableSetExtended-Bytes32x2Set-uint256-: xref:utils.adoc#EnumerableSetExtended-removeAt-struct-EnumerableSetExtended-Bytes32x2Set-uint256-
+:xref-EnumerableSetExtended-clear-struct-EnumerableSetExtended-Bytes32x2Set-: xref:utils.adoc#EnumerableSetExtended-clear-struct-EnumerableSetExtended-Bytes32x2Set-
+:xref-EnumerableSetExtended-contains-struct-EnumerableSetExtended-Bytes32x2Set-bytes32-2--: xref:utils.adoc#EnumerableSetExtended-contains-struct-EnumerableSetExtended-Bytes32x2Set-bytes32-2--
+:xref-EnumerableSetExtended-length-struct-EnumerableSetExtended-Bytes32x2Set-: xref:utils.adoc#EnumerableSetExtended-length-struct-EnumerableSetExtended-Bytes32x2Set-
+:xref-EnumerableSetExtended-at-struct-EnumerableSetExtended-Bytes32x2Set-uint256-: xref:utils.adoc#EnumerableSetExtended-at-struct-EnumerableSetExtended-Bytes32x2Set-uint256-
+:xref-EnumerableSetExtended-pos-struct-EnumerableSetExtended-Bytes32x2Set-uint256-: xref:utils.adoc#EnumerableSetExtended-pos-struct-EnumerableSetExtended-Bytes32x2Set-uint256-
+:xref-EnumerableSetExtended-values-struct-EnumerableSetExtended-Bytes32x2Set-: xref:utils.adoc#EnumerableSetExtended-values-struct-EnumerableSetExtended-Bytes32x2Set-
+:xref-EnumerableSetExtended-values-struct-EnumerableSetExtended-Bytes32x2Set-uint256-uint256-: xref:utils.adoc#EnumerableSetExtended-values-struct-EnumerableSetExtended-Bytes32x2Set-uint256-uint256-
+:xref-EnumerableMapExtended-set-struct-EnumerableMapExtended-BytesToUintMap-bytes-uint256-: xref:utils.adoc#EnumerableMapExtended-set-struct-EnumerableMapExtended-BytesToUintMap-bytes-uint256-
+:xref-EnumerableMapExtended-remove-struct-EnumerableMapExtended-BytesToUintMap-bytes-: xref:utils.adoc#EnumerableMapExtended-remove-struct-EnumerableMapExtended-BytesToUintMap-bytes-
+:xref-EnumerableMapExtended-removeAt-struct-EnumerableMapExtended-BytesToUintMap-uint256-: xref:utils.adoc#EnumerableMapExtended-removeAt-struct-EnumerableMapExtended-BytesToUintMap-uint256-
+:xref-EnumerableMapExtended-clear-struct-EnumerableMapExtended-BytesToUintMap-: xref:utils.adoc#EnumerableMapExtended-clear-struct-EnumerableMapExtended-BytesToUintMap-
+:xref-EnumerableMapExtended-contains-struct-EnumerableMapExtended-BytesToUintMap-bytes-: xref:utils.adoc#EnumerableMapExtended-contains-struct-EnumerableMapExtended-BytesToUintMap-bytes-
+:xref-EnumerableMapExtended-length-struct-EnumerableMapExtended-BytesToUintMap-: xref:utils.adoc#EnumerableMapExtended-length-struct-EnumerableMapExtended-BytesToUintMap-
+:xref-EnumerableMapExtended-at-struct-EnumerableMapExtended-BytesToUintMap-uint256-: xref:utils.adoc#EnumerableMapExtended-at-struct-EnumerableMapExtended-BytesToUintMap-uint256-
+:xref-EnumerableMapExtended-pos-struct-EnumerableMapExtended-BytesToUintMap-uint256-: xref:utils.adoc#EnumerableMapExtended-pos-struct-EnumerableMapExtended-BytesToUintMap-uint256-
+:xref-EnumerableMapExtended-tryGet-struct-EnumerableMapExtended-BytesToUintMap-bytes-: xref:utils.adoc#EnumerableMapExtended-tryGet-struct-EnumerableMapExtended-BytesToUintMap-bytes-
+:xref-EnumerableMapExtended-get-struct-EnumerableMapExtended-BytesToUintMap-bytes-: xref:utils.adoc#EnumerableMapExtended-get-struct-EnumerableMapExtended-BytesToUintMap-bytes-
+:xref-EnumerableMapExtended-keys-struct-EnumerableMapExtended-BytesToUintMap-: xref:utils.adoc#EnumerableMapExtended-keys-struct-EnumerableMapExtended-BytesToUintMap-
+:xref-EnumerableMapExtended-keys-struct-EnumerableMapExtended-BytesToUintMap-uint256-uint256-: xref:utils.adoc#EnumerableMapExtended-keys-struct-EnumerableMapExtended-BytesToUintMap-uint256-uint256-
+:xref-EnumerableMapExtended-set-struct-EnumerableMapExtended-StringToStringMap-string-string-: xref:utils.adoc#EnumerableMapExtended-set-struct-EnumerableMapExtended-StringToStringMap-string-string-
+:xref-EnumerableMapExtended-remove-struct-EnumerableMapExtended-StringToStringMap-string-: xref:utils.adoc#EnumerableMapExtended-remove-struct-EnumerableMapExtended-StringToStringMap-string-
+:xref-EnumerableMapExtended-removeAt-struct-EnumerableMapExtended-StringToStringMap-uint256-: xref:utils.adoc#EnumerableMapExtended-removeAt-struct-EnumerableMapExtended-StringToStringMap-uint256-
+:xref-EnumerableMapExtended-clear-struct-EnumerableMapExtended-StringToStringMap-: xref:utils.adoc#EnumerableMapExtended-clear-struct-EnumerableMapExtended-StringToStringMap-
+:xref-EnumerableMapExtended-contains-struct-EnumerableMapExtended-StringToStringMap-string-: xref:utils.adoc#EnumerableMapExtended-contains-struct-EnumerableMapExtended-StringToStringMap-string-
+:xref-EnumerableMapExtended-length-struct-EnumerableMapExtended-StringToStringMap-: xref:utils.adoc#EnumerableMapExtended-length-struct-EnumerableMapExtended-StringToStringMap-
+:xref-EnumerableMapExtended-at-struct-EnumerableMapExtended-StringToStringMap-uint256-: xref:utils.adoc#EnumerableMapExtended-at-struct-EnumerableMapExtended-StringToStringMap-uint256-
+:xref-EnumerableMapExtended-pos-struct-EnumerableMapExtended-StringToStringMap-uint256-: xref:utils.adoc#EnumerableMapExtended-pos-struct-EnumerableMapExtended-StringToStringMap-uint256-
+:xref-EnumerableMapExtended-tryGet-struct-EnumerableMapExtended-StringToStringMap-string-: xref:utils.adoc#EnumerableMapExtended-tryGet-struct-EnumerableMapExtended-StringToStringMap-string-
+:xref-EnumerableMapExtended-get-struct-EnumerableMapExtended-StringToStringMap-string-: xref:utils.adoc#EnumerableMapExtended-get-struct-EnumerableMapExtended-StringToStringMap-string-
+:xref-EnumerableMapExtended-keys-struct-EnumerableMapExtended-StringToStringMap-: xref:utils.adoc#EnumerableMapExtended-keys-struct-EnumerableMapExtended-StringToStringMap-
+:xref-EnumerableMapExtended-keys-struct-EnumerableMapExtended-StringToStringMap-uint256-uint256-: xref:utils.adoc#EnumerableMapExtended-keys-struct-EnumerableMapExtended-StringToStringMap-uint256-uint256-
+:xref-EnumerableMapExtended-EnumerableMapNonexistentBytesKey-bytes-: xref:utils.adoc#EnumerableMapExtended-EnumerableMapNonexistentBytesKey-bytes-
+:xref-EnumerableMapExtended-EnumerableMapNonexistentStringKey-string-: xref:utils.adoc#EnumerableMapExtended-EnumerableMapNonexistentStringKey-string-
+:xref-Masks-toMask-uint8-: xref:utils.adoc#Masks-toMask-uint8-
+:xref-Masks-toMask-uint8---: xref:utils.adoc#Masks-toMask-uint8---
+:xref-Masks-get-Masks-Mask-uint8-: xref:utils.adoc#Masks-get-Masks-Mask-uint8-
+:xref-Masks-isEmpty-Masks-Mask-: xref:utils.adoc#Masks-isEmpty-Masks-Mask-
+:xref-Masks-complement-Masks-Mask-: xref:utils.adoc#Masks-complement-Masks-Mask-
+:xref-Masks-union-Masks-Mask-Masks-Mask-: xref:utils.adoc#Masks-union-Masks-Mask-Masks-Mask-
+:xref-Masks-intersection-Masks-Mask-Masks-Mask-: xref:utils.adoc#Masks-intersection-Masks-Mask-Masks-Mask-
+:xref-Masks-difference-Masks-Mask-Masks-Mask-: xref:utils.adoc#Masks-difference-Masks-Mask-Masks-Mask-
+:xref-Masks-symmetricDifference-Masks-Mask-Masks-Mask-: xref:utils.adoc#Masks-symmetricDifference-Masks-Mask-Masks-Mask-
 = Utilities
 
 [.readme-notice]
@@ -17,12 +62,25 @@ Miscellaneous contracts and libraries containing utility functions you can use t
 :Bytes32x2Set: pass:normal[xref:#EnumerableSetExtended-Bytes32x2Set[`++Bytes32x2Set++`]]
 :add: pass:normal[xref:#EnumerableSetExtended-add-struct-EnumerableSetExtended-Bytes32x2Set-bytes32-2--[`++add++`]]
 :remove: pass:normal[xref:#EnumerableSetExtended-remove-struct-EnumerableSetExtended-Bytes32x2Set-bytes32-2--[`++remove++`]]
+:removeAt: pass:normal[xref:#EnumerableSetExtended-removeAt-struct-EnumerableSetExtended-Bytes32x2Set-uint256-[`++removeAt++`]]
 :clear: pass:normal[xref:#EnumerableSetExtended-clear-struct-EnumerableSetExtended-Bytes32x2Set-[`++clear++`]]
 :contains: pass:normal[xref:#EnumerableSetExtended-contains-struct-EnumerableSetExtended-Bytes32x2Set-bytes32-2--[`++contains++`]]
 :length: pass:normal[xref:#EnumerableSetExtended-length-struct-EnumerableSetExtended-Bytes32x2Set-[`++length++`]]
 :at: pass:normal[xref:#EnumerableSetExtended-at-struct-EnumerableSetExtended-Bytes32x2Set-uint256-[`++at++`]]
+:pos: pass:normal[xref:#EnumerableSetExtended-pos-struct-EnumerableSetExtended-Bytes32x2Set-uint256-[`++pos++`]]
 :values: pass:normal[xref:#EnumerableSetExtended-values-struct-EnumerableSetExtended-Bytes32x2Set-[`++values++`]]
 :values: pass:normal[xref:#EnumerableSetExtended-values-struct-EnumerableSetExtended-Bytes32x2Set-uint256-uint256-[`++values++`]]
+
+:add-struct-EnumerableSetExtended-Bytes32x2Set-bytes32-2-: pass:normal[xref:#EnumerableSetExtended-add-struct-EnumerableSetExtended-Bytes32x2Set-bytes32-2--[`++add++`]]
+:remove-struct-EnumerableSetExtended-Bytes32x2Set-bytes32-2-: pass:normal[xref:#EnumerableSetExtended-remove-struct-EnumerableSetExtended-Bytes32x2Set-bytes32-2--[`++remove++`]]
+:removeAt-struct-EnumerableSetExtended-Bytes32x2Set-uint256: pass:normal[xref:#EnumerableSetExtended-removeAt-struct-EnumerableSetExtended-Bytes32x2Set-uint256-[`++removeAt++`]]
+:clear-struct-EnumerableSetExtended-Bytes32x2Set: pass:normal[xref:#EnumerableSetExtended-clear-struct-EnumerableSetExtended-Bytes32x2Set-[`++clear++`]]
+:contains-struct-EnumerableSetExtended-Bytes32x2Set-bytes32-2-: pass:normal[xref:#EnumerableSetExtended-contains-struct-EnumerableSetExtended-Bytes32x2Set-bytes32-2--[`++contains++`]]
+:length-struct-EnumerableSetExtended-Bytes32x2Set: pass:normal[xref:#EnumerableSetExtended-length-struct-EnumerableSetExtended-Bytes32x2Set-[`++length++`]]
+:at-struct-EnumerableSetExtended-Bytes32x2Set-uint256: pass:normal[xref:#EnumerableSetExtended-at-struct-EnumerableSetExtended-Bytes32x2Set-uint256-[`++at++`]]
+:pos-struct-EnumerableSetExtended-Bytes32x2Set-uint256: pass:normal[xref:#EnumerableSetExtended-pos-struct-EnumerableSetExtended-Bytes32x2Set-uint256-[`++pos++`]]
+:values-struct-EnumerableSetExtended-Bytes32x2Set: pass:normal[xref:#EnumerableSetExtended-values-struct-EnumerableSetExtended-Bytes32x2Set-[`++values++`]]
+:values-struct-EnumerableSetExtended-Bytes32x2Set-uint256-uint256: pass:normal[xref:#EnumerableSetExtended-values-struct-EnumerableSetExtended-Bytes32x2Set-uint256-uint256-[`++values++`]]
 
 [.contract]
 [[EnumerableSetExtended]]
@@ -72,14 +130,16 @@ NOTE: This is an extension of openzeppelin/contracts/utils/struct/EnumerableSet.
 [.contract-index]
 .Functions
 --
-* `++add(self, value)++`
-* `++remove(self, value)++`
-* `++clear(self)++`
-* `++contains(self, value)++`
-* `++length(self)++`
-* `++at(self, index)++`
-* `++values(self)++`
-* `++values(set, start, end)++`
+* {xref-EnumerableSetExtended-add-struct-EnumerableSetExtended-Bytes32x2Set-bytes32-2--}[`++add(self, value)++`]
+* {xref-EnumerableSetExtended-remove-struct-EnumerableSetExtended-Bytes32x2Set-bytes32-2--}[`++remove(self, value)++`]
+* {xref-EnumerableSetExtended-removeAt-struct-EnumerableSetExtended-Bytes32x2Set-uint256-}[`++removeAt(self, index)++`]
+* {xref-EnumerableSetExtended-clear-struct-EnumerableSetExtended-Bytes32x2Set-}[`++clear(self)++`]
+* {xref-EnumerableSetExtended-contains-struct-EnumerableSetExtended-Bytes32x2Set-bytes32-2--}[`++contains(self, value)++`]
+* {xref-EnumerableSetExtended-length-struct-EnumerableSetExtended-Bytes32x2Set-}[`++length(self)++`]
+* {xref-EnumerableSetExtended-at-struct-EnumerableSetExtended-Bytes32x2Set-uint256-}[`++at(self, index)++`]
+* {xref-EnumerableSetExtended-pos-struct-EnumerableSetExtended-Bytes32x2Set-uint256-}[`++pos(self, index)++`]
+* {xref-EnumerableSetExtended-values-struct-EnumerableSetExtended-Bytes32x2Set-}[`++values(self)++`]
+* {xref-EnumerableSetExtended-values-struct-EnumerableSetExtended-Bytes32x2Set-uint256-uint256-}[`++values(self, start, end)++`]
 
 --
 
@@ -100,6 +160,24 @@ Removes a value from a set. O(1).
 
 Returns true if the value was removed from the set, that is if it was
 present.
+
+[.contract-item]
+[[EnumerableSetExtended-removeAt-struct-EnumerableSetExtended-Bytes32x2Set-uint256-]]
+==== `[.contract-item-name]#++removeAt++#++(struct EnumerableSetExtended.Bytes32x2Set self, uint256 index) → bytes32[2] value++` [.item-kind]#internal#
+
+Removes the value stored at position `index` from a set. O(1).
+
+Returns the removed value.
+
+This is cheaper than {remove} when the caller already knows the index, because it skips the position lookup
+that {remove} performs.
+
+Note that there are no guarantees on the ordering of values inside the array, and it may change when more
+values are added or removed.
+
+Requirements:
+
+- `index` must be strictly less than {length}.
 
 [.contract-item]
 [[EnumerableSetExtended-clear-struct-EnumerableSetExtended-Bytes32x2Set-]]
@@ -135,6 +213,24 @@ Requirements:
 
 - `index` must be strictly less than {length}.
 
+IMPORTANT: Deprecated. This function's name clashes with a keyword scheduled for inclusion in Solidity. Developers
+should use {pos} instead.
+
+[.contract-item]
+[[EnumerableSetExtended-pos-struct-EnumerableSetExtended-Bytes32x2Set-uint256-]]
+==== `[.contract-item-name]#++pos++#++(struct EnumerableSetExtended.Bytes32x2Set self, uint256 index) → bytes32[2]++` [.item-kind]#internal#
+
+Returns the value stored at position `index` in the set. O(1).
+
+Note that there are no guarantees on the ordering of values inside the
+array, and it may change when more values are added or removed.
+
+Requirements:
+
+- `index` must be strictly less than {length}.
+
+Replacement of the deprecated {at} function.
+
 [.contract-item]
 [[EnumerableSetExtended-values-struct-EnumerableSetExtended-Bytes32x2Set-]]
 ==== `[.contract-item-name]#++values++#++(struct EnumerableSetExtended.Bytes32x2Set self) → bytes32[2][]++` [.item-kind]#internal#
@@ -148,7 +244,7 @@ uncallable if the set grows to a point where copying to memory consumes too much
 
 [.contract-item]
 [[EnumerableSetExtended-values-struct-EnumerableSetExtended-Bytes32x2Set-uint256-uint256-]]
-==== `[.contract-item-name]#++values++#++(struct EnumerableSetExtended.Bytes32x2Set set, uint256 start, uint256 end) → bytes32[2][]++` [.item-kind]#internal#
+==== `[.contract-item-name]#++values++#++(struct EnumerableSetExtended.Bytes32x2Set self, uint256 start, uint256 end) → bytes32[2][]++` [.item-kind]#internal#
 
 Return a slice of the set in an array
 
@@ -161,10 +257,12 @@ uncallable if the set grows to a point where copying to memory consumes too much
 :BytesToUintMap: pass:normal[xref:#EnumerableMapExtended-BytesToUintMap[`++BytesToUintMap++`]]
 :set: pass:normal[xref:#EnumerableMapExtended-set-struct-EnumerableMapExtended-BytesToUintMap-bytes-uint256-[`++set++`]]
 :remove: pass:normal[xref:#EnumerableMapExtended-remove-struct-EnumerableMapExtended-BytesToUintMap-bytes-[`++remove++`]]
+:removeAt: pass:normal[xref:#EnumerableMapExtended-removeAt-struct-EnumerableMapExtended-BytesToUintMap-uint256-[`++removeAt++`]]
 :clear: pass:normal[xref:#EnumerableMapExtended-clear-struct-EnumerableMapExtended-BytesToUintMap-[`++clear++`]]
 :contains: pass:normal[xref:#EnumerableMapExtended-contains-struct-EnumerableMapExtended-BytesToUintMap-bytes-[`++contains++`]]
 :length: pass:normal[xref:#EnumerableMapExtended-length-struct-EnumerableMapExtended-BytesToUintMap-[`++length++`]]
 :at: pass:normal[xref:#EnumerableMapExtended-at-struct-EnumerableMapExtended-BytesToUintMap-uint256-[`++at++`]]
+:pos: pass:normal[xref:#EnumerableMapExtended-pos-struct-EnumerableMapExtended-BytesToUintMap-uint256-[`++pos++`]]
 :tryGet: pass:normal[xref:#EnumerableMapExtended-tryGet-struct-EnumerableMapExtended-BytesToUintMap-bytes-[`++tryGet++`]]
 :get: pass:normal[xref:#EnumerableMapExtended-get-struct-EnumerableMapExtended-BytesToUintMap-bytes-[`++get++`]]
 :keys: pass:normal[xref:#EnumerableMapExtended-keys-struct-EnumerableMapExtended-BytesToUintMap-[`++keys++`]]
@@ -173,14 +271,41 @@ uncallable if the set grows to a point where copying to memory consumes too much
 :StringToStringMap: pass:normal[xref:#EnumerableMapExtended-StringToStringMap[`++StringToStringMap++`]]
 :set: pass:normal[xref:#EnumerableMapExtended-set-struct-EnumerableMapExtended-StringToStringMap-string-string-[`++set++`]]
 :remove: pass:normal[xref:#EnumerableMapExtended-remove-struct-EnumerableMapExtended-StringToStringMap-string-[`++remove++`]]
+:removeAt: pass:normal[xref:#EnumerableMapExtended-removeAt-struct-EnumerableMapExtended-StringToStringMap-uint256-[`++removeAt++`]]
 :clear: pass:normal[xref:#EnumerableMapExtended-clear-struct-EnumerableMapExtended-StringToStringMap-[`++clear++`]]
 :contains: pass:normal[xref:#EnumerableMapExtended-contains-struct-EnumerableMapExtended-StringToStringMap-string-[`++contains++`]]
 :length: pass:normal[xref:#EnumerableMapExtended-length-struct-EnumerableMapExtended-StringToStringMap-[`++length++`]]
 :at: pass:normal[xref:#EnumerableMapExtended-at-struct-EnumerableMapExtended-StringToStringMap-uint256-[`++at++`]]
+:pos: pass:normal[xref:#EnumerableMapExtended-pos-struct-EnumerableMapExtended-StringToStringMap-uint256-[`++pos++`]]
 :tryGet: pass:normal[xref:#EnumerableMapExtended-tryGet-struct-EnumerableMapExtended-StringToStringMap-string-[`++tryGet++`]]
 :get: pass:normal[xref:#EnumerableMapExtended-get-struct-EnumerableMapExtended-StringToStringMap-string-[`++get++`]]
 :keys: pass:normal[xref:#EnumerableMapExtended-keys-struct-EnumerableMapExtended-StringToStringMap-[`++keys++`]]
 :keys: pass:normal[xref:#EnumerableMapExtended-keys-struct-EnumerableMapExtended-StringToStringMap-uint256-uint256-[`++keys++`]]
+
+:set-struct-EnumerableMapExtended-BytesToUintMap-bytes-uint256: pass:normal[xref:#EnumerableMapExtended-set-struct-EnumerableMapExtended-BytesToUintMap-bytes-uint256-[`++set++`]]
+:remove-struct-EnumerableMapExtended-BytesToUintMap-bytes: pass:normal[xref:#EnumerableMapExtended-remove-struct-EnumerableMapExtended-BytesToUintMap-bytes-[`++remove++`]]
+:removeAt-struct-EnumerableMapExtended-BytesToUintMap-uint256: pass:normal[xref:#EnumerableMapExtended-removeAt-struct-EnumerableMapExtended-BytesToUintMap-uint256-[`++removeAt++`]]
+:clear-struct-EnumerableMapExtended-BytesToUintMap: pass:normal[xref:#EnumerableMapExtended-clear-struct-EnumerableMapExtended-BytesToUintMap-[`++clear++`]]
+:contains-struct-EnumerableMapExtended-BytesToUintMap-bytes: pass:normal[xref:#EnumerableMapExtended-contains-struct-EnumerableMapExtended-BytesToUintMap-bytes-[`++contains++`]]
+:length-struct-EnumerableMapExtended-BytesToUintMap: pass:normal[xref:#EnumerableMapExtended-length-struct-EnumerableMapExtended-BytesToUintMap-[`++length++`]]
+:at-struct-EnumerableMapExtended-BytesToUintMap-uint256: pass:normal[xref:#EnumerableMapExtended-at-struct-EnumerableMapExtended-BytesToUintMap-uint256-[`++at++`]]
+:pos-struct-EnumerableMapExtended-BytesToUintMap-uint256: pass:normal[xref:#EnumerableMapExtended-pos-struct-EnumerableMapExtended-BytesToUintMap-uint256-[`++pos++`]]
+:tryGet-struct-EnumerableMapExtended-BytesToUintMap-bytes: pass:normal[xref:#EnumerableMapExtended-tryGet-struct-EnumerableMapExtended-BytesToUintMap-bytes-[`++tryGet++`]]
+:get-struct-EnumerableMapExtended-BytesToUintMap-bytes: pass:normal[xref:#EnumerableMapExtended-get-struct-EnumerableMapExtended-BytesToUintMap-bytes-[`++get++`]]
+:keys-struct-EnumerableMapExtended-BytesToUintMap: pass:normal[xref:#EnumerableMapExtended-keys-struct-EnumerableMapExtended-BytesToUintMap-[`++keys++`]]
+:keys-struct-EnumerableMapExtended-BytesToUintMap-uint256-uint256: pass:normal[xref:#EnumerableMapExtended-keys-struct-EnumerableMapExtended-BytesToUintMap-uint256-uint256-[`++keys++`]]
+:set-struct-EnumerableMapExtended-StringToStringMap-string-string: pass:normal[xref:#EnumerableMapExtended-set-struct-EnumerableMapExtended-StringToStringMap-string-string-[`++set++`]]
+:remove-struct-EnumerableMapExtended-StringToStringMap-string: pass:normal[xref:#EnumerableMapExtended-remove-struct-EnumerableMapExtended-StringToStringMap-string-[`++remove++`]]
+:removeAt-struct-EnumerableMapExtended-StringToStringMap-uint256: pass:normal[xref:#EnumerableMapExtended-removeAt-struct-EnumerableMapExtended-StringToStringMap-uint256-[`++removeAt++`]]
+:clear-struct-EnumerableMapExtended-StringToStringMap: pass:normal[xref:#EnumerableMapExtended-clear-struct-EnumerableMapExtended-StringToStringMap-[`++clear++`]]
+:contains-struct-EnumerableMapExtended-StringToStringMap-string: pass:normal[xref:#EnumerableMapExtended-contains-struct-EnumerableMapExtended-StringToStringMap-string-[`++contains++`]]
+:length-struct-EnumerableMapExtended-StringToStringMap: pass:normal[xref:#EnumerableMapExtended-length-struct-EnumerableMapExtended-StringToStringMap-[`++length++`]]
+:at-struct-EnumerableMapExtended-StringToStringMap-uint256: pass:normal[xref:#EnumerableMapExtended-at-struct-EnumerableMapExtended-StringToStringMap-uint256-[`++at++`]]
+:pos-struct-EnumerableMapExtended-StringToStringMap-uint256: pass:normal[xref:#EnumerableMapExtended-pos-struct-EnumerableMapExtended-StringToStringMap-uint256-[`++pos++`]]
+:tryGet-struct-EnumerableMapExtended-StringToStringMap-string: pass:normal[xref:#EnumerableMapExtended-tryGet-struct-EnumerableMapExtended-StringToStringMap-string-[`++tryGet++`]]
+:get-struct-EnumerableMapExtended-StringToStringMap-string: pass:normal[xref:#EnumerableMapExtended-get-struct-EnumerableMapExtended-StringToStringMap-string-[`++get++`]]
+:keys-struct-EnumerableMapExtended-StringToStringMap: pass:normal[xref:#EnumerableMapExtended-keys-struct-EnumerableMapExtended-StringToStringMap-[`++keys++`]]
+:keys-struct-EnumerableMapExtended-StringToStringMap-uint256-uint256: pass:normal[xref:#EnumerableMapExtended-keys-struct-EnumerableMapExtended-StringToStringMap-uint256-uint256-[`++keys++`]]
 
 [.contract]
 [[EnumerableMapExtended]]
@@ -227,39 +352,43 @@ In order to clean an EnumerableMap, you can either remove all elements one by on
 array of EnumerableMap.
 ====
 
-NOTE: Extensions of openzeppelin/contracts/utils/struct/EnumerableMap.sol.
+NOTE: Extensions of openzeppelin/contracts/utils/structs/EnumerableMap.sol.
 
 [.contract-index]
 .Functions
 --
-* `++set(map, key, value)++`
-* `++remove(map, key)++`
-* `++clear(map)++`
-* `++contains(map, key)++`
-* `++length(map)++`
-* `++at(map, index)++`
-* `++tryGet(map, key)++`
-* `++get(map, key)++`
-* `++keys(map)++`
-* `++keys(map, start, end)++`
-* `++set(map, key, value)++`
-* `++remove(map, key)++`
-* `++clear(map)++`
-* `++contains(map, key)++`
-* `++length(map)++`
-* `++at(map, index)++`
-* `++tryGet(map, key)++`
-* `++get(map, key)++`
-* `++keys(map)++`
-* `++keys(map, start, end)++`
+* {xref-EnumerableMapExtended-set-struct-EnumerableMapExtended-BytesToUintMap-bytes-uint256-}[`++set(map, key, value)++`]
+* {xref-EnumerableMapExtended-remove-struct-EnumerableMapExtended-BytesToUintMap-bytes-}[`++remove(map, key)++`]
+* {xref-EnumerableMapExtended-removeAt-struct-EnumerableMapExtended-BytesToUintMap-uint256-}[`++removeAt(map, index)++`]
+* {xref-EnumerableMapExtended-clear-struct-EnumerableMapExtended-BytesToUintMap-}[`++clear(map)++`]
+* {xref-EnumerableMapExtended-contains-struct-EnumerableMapExtended-BytesToUintMap-bytes-}[`++contains(map, key)++`]
+* {xref-EnumerableMapExtended-length-struct-EnumerableMapExtended-BytesToUintMap-}[`++length(map)++`]
+* {xref-EnumerableMapExtended-at-struct-EnumerableMapExtended-BytesToUintMap-uint256-}[`++at(map, index)++`]
+* {xref-EnumerableMapExtended-pos-struct-EnumerableMapExtended-BytesToUintMap-uint256-}[`++pos(map, index)++`]
+* {xref-EnumerableMapExtended-tryGet-struct-EnumerableMapExtended-BytesToUintMap-bytes-}[`++tryGet(map, key)++`]
+* {xref-EnumerableMapExtended-get-struct-EnumerableMapExtended-BytesToUintMap-bytes-}[`++get(map, key)++`]
+* {xref-EnumerableMapExtended-keys-struct-EnumerableMapExtended-BytesToUintMap-}[`++keys(map)++`]
+* {xref-EnumerableMapExtended-keys-struct-EnumerableMapExtended-BytesToUintMap-uint256-uint256-}[`++keys(map, start, end)++`]
+* {xref-EnumerableMapExtended-set-struct-EnumerableMapExtended-StringToStringMap-string-string-}[`++set(map, key, value)++`]
+* {xref-EnumerableMapExtended-remove-struct-EnumerableMapExtended-StringToStringMap-string-}[`++remove(map, key)++`]
+* {xref-EnumerableMapExtended-removeAt-struct-EnumerableMapExtended-StringToStringMap-uint256-}[`++removeAt(map, index)++`]
+* {xref-EnumerableMapExtended-clear-struct-EnumerableMapExtended-StringToStringMap-}[`++clear(map)++`]
+* {xref-EnumerableMapExtended-contains-struct-EnumerableMapExtended-StringToStringMap-string-}[`++contains(map, key)++`]
+* {xref-EnumerableMapExtended-length-struct-EnumerableMapExtended-StringToStringMap-}[`++length(map)++`]
+* {xref-EnumerableMapExtended-at-struct-EnumerableMapExtended-StringToStringMap-uint256-}[`++at(map, index)++`]
+* {xref-EnumerableMapExtended-pos-struct-EnumerableMapExtended-StringToStringMap-uint256-}[`++pos(map, index)++`]
+* {xref-EnumerableMapExtended-tryGet-struct-EnumerableMapExtended-StringToStringMap-string-}[`++tryGet(map, key)++`]
+* {xref-EnumerableMapExtended-get-struct-EnumerableMapExtended-StringToStringMap-string-}[`++get(map, key)++`]
+* {xref-EnumerableMapExtended-keys-struct-EnumerableMapExtended-StringToStringMap-}[`++keys(map)++`]
+* {xref-EnumerableMapExtended-keys-struct-EnumerableMapExtended-StringToStringMap-uint256-uint256-}[`++keys(map, start, end)++`]
 
 --
 
 [.contract-index]
 .Errors
 --
-* `++EnumerableMapNonexistentBytesKey(key)++`
-* `++EnumerableMapNonexistentStringKey(key)++`
+* {xref-EnumerableMapExtended-EnumerableMapNonexistentBytesKey-bytes-}[`++EnumerableMapNonexistentBytesKey(key)++`]
+* {xref-EnumerableMapExtended-EnumerableMapNonexistentStringKey-string-}[`++EnumerableMapNonexistentStringKey(key)++`]
 
 --
 
@@ -280,6 +409,24 @@ already present.
 Removes a key-value pair from a map. O(1).
 
 Returns true if the key was removed from the map, that is if it was present.
+
+[.contract-item]
+[[EnumerableMapExtended-removeAt-struct-EnumerableMapExtended-BytesToUintMap-uint256-]]
+==== `[.contract-item-name]#++removeAt++#++(struct EnumerableMapExtended.BytesToUintMap map, uint256 index) → bytes key, uint256 value++` [.item-kind]#internal#
+
+Removes the key-value pair stored at position `index` in the map. O(1).
+
+Returns the removed key and its associated value.
+
+This is cheaper than {remove} when the caller already knows the index, because it skips the position lookup
+that {remove} performs.
+
+Note that there are no guarantees on the ordering of the entries inside the map, and it may change when more
+entries are added or removed.
+
+Requirements:
+
+- `index` must be strictly less than {length}.
 
 [.contract-item]
 [[EnumerableMapExtended-clear-struct-EnumerableMapExtended-BytesToUintMap-]]
@@ -315,11 +462,28 @@ Requirements:
 
 - `index` must be strictly less than {length}.
 
+IMPORTANT: Deprecated. This function's name clashes with a keyword scheduled for inclusion in Solidity. Developers
+should use {pos} instead.
+
+[.contract-item]
+[[EnumerableMapExtended-pos-struct-EnumerableMapExtended-BytesToUintMap-uint256-]]
+==== `[.contract-item-name]#++pos++#++(struct EnumerableMapExtended.BytesToUintMap map, uint256 index) → bytes key, uint256 value++` [.item-kind]#internal#
+
+Returns the element stored at position `index` in the map. O(1).
+Note that there are no guarantees on the ordering of values inside the
+array, and it may change when more values are added or removed.
+
+Requirements:
+
+- `index` must be strictly less than {length}.
+
+Replacement of the deprecated {at} function.
+
 [.contract-item]
 [[EnumerableMapExtended-tryGet-struct-EnumerableMapExtended-BytesToUintMap-bytes-]]
 ==== `[.contract-item-name]#++tryGet++#++(struct EnumerableMapExtended.BytesToUintMap map, bytes key) → bool exists, uint256 value++` [.item-kind]#internal#
 
-Tries to returns the value associated with `key`. O(1).
+Tries to return the value associated with `key`. O(1).
 Does not revert if `key` is not in the map.
 
 [.contract-item]
@@ -373,6 +537,24 @@ Removes a key-value pair from a map. O(1).
 Returns true if the key was removed from the map, that is if it was present.
 
 [.contract-item]
+[[EnumerableMapExtended-removeAt-struct-EnumerableMapExtended-StringToStringMap-uint256-]]
+==== `[.contract-item-name]#++removeAt++#++(struct EnumerableMapExtended.StringToStringMap map, uint256 index) → string key, string value++` [.item-kind]#internal#
+
+Removes the key-value pair stored at position `index` in the map. O(1).
+
+Returns the removed key and its associated value.
+
+This is cheaper than {remove} when the caller already knows the index, because it skips the position lookup
+that {remove} performs.
+
+Note that there are no guarantees on the ordering of the entries inside the map, and it may change when more
+entries are added or removed.
+
+Requirements:
+
+- `index` must be strictly less than {length}.
+
+[.contract-item]
 [[EnumerableMapExtended-clear-struct-EnumerableMapExtended-StringToStringMap-]]
 ==== `[.contract-item-name]#++clear++#++(struct EnumerableMapExtended.StringToStringMap map)++` [.item-kind]#internal#
 
@@ -406,11 +588,28 @@ Requirements:
 
 - `index` must be strictly less than {length}.
 
+IMPORTANT: Deprecated. This function's name clashes with a keyword scheduled for inclusion in Solidity. Developers
+should use {pos} instead.
+
+[.contract-item]
+[[EnumerableMapExtended-pos-struct-EnumerableMapExtended-StringToStringMap-uint256-]]
+==== `[.contract-item-name]#++pos++#++(struct EnumerableMapExtended.StringToStringMap map, uint256 index) → string key, string value++` [.item-kind]#internal#
+
+Returns the element stored at position `index` in the map. O(1).
+Note that there are no guarantees on the ordering of values inside the
+array, and it may change when more values are added or removed.
+
+Requirements:
+
+- `index` must be strictly less than {length}.
+
+Replacement of the deprecated {at} function.
+
 [.contract-item]
 [[EnumerableMapExtended-tryGet-struct-EnumerableMapExtended-StringToStringMap-string-]]
 ==== `[.contract-item-name]#++tryGet++#++(struct EnumerableMapExtended.StringToStringMap map, string key) → bool exists, string value++` [.item-kind]#internal#
 
-Tries to returns the value associated with `key`. O(1).
+Tries to return the value associated with `key`. O(1).
 Does not revert if `key` is not in the map.
 
 [.contract-item]
@@ -470,6 +669,16 @@ Query for a nonexistent map key.
 :difference: pass:normal[xref:#Masks-difference-Masks-Mask-Masks-Mask-[`++difference++`]]
 :symmetricDifference: pass:normal[xref:#Masks-symmetricDifference-Masks-Mask-Masks-Mask-[`++symmetricDifference++`]]
 
+:toMask-uint8: pass:normal[xref:#Masks-toMask-uint8-[`++toMask++`]]
+:toMask-uint8--: pass:normal[xref:#Masks-toMask-uint8---[`++toMask++`]]
+:get-Masks-Mask-uint8: pass:normal[xref:#Masks-get-Masks-Mask-uint8-[`++get++`]]
+:isEmpty-Masks-Mask: pass:normal[xref:#Masks-isEmpty-Masks-Mask-[`++isEmpty++`]]
+:complement-Masks-Mask: pass:normal[xref:#Masks-complement-Masks-Mask-[`++complement++`]]
+:union-Masks-Mask-Masks-Mask: pass:normal[xref:#Masks-union-Masks-Mask-Masks-Mask-[`++union++`]]
+:intersection-Masks-Mask-Masks-Mask: pass:normal[xref:#Masks-intersection-Masks-Mask-Masks-Mask-[`++intersection++`]]
+:difference-Masks-Mask-Masks-Mask: pass:normal[xref:#Masks-difference-Masks-Mask-Masks-Mask-[`++difference++`]]
+:symmetricDifference-Masks-Mask-Masks-Mask: pass:normal[xref:#Masks-symmetricDifference-Masks-Mask-Masks-Mask-[`++symmetricDifference++`]]
+
 [.contract]
 [[Masks]]
 === `++Masks++` link:https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/utils/Masks.sol[{github-icon},role=heading-link]
@@ -484,15 +693,15 @@ Library for handling bit masks
 [.contract-index]
 .Functions
 --
-* `++toMask(group)++`
-* `++toMask(groups)++`
-* `++get(self, group)++`
-* `++isEmpty(self)++`
-* `++complement(m1)++`
-* `++union(m1, m2)++`
-* `++intersection(m1, m2)++`
-* `++difference(m1, m2)++`
-* `++symmetricDifference(m1, m2)++`
+* {xref-Masks-toMask-uint8-}[`++toMask(group)++`]
+* {xref-Masks-toMask-uint8---}[`++toMask(groups)++`]
+* {xref-Masks-get-Masks-Mask-uint8-}[`++get(self, group)++`]
+* {xref-Masks-isEmpty-Masks-Mask-}[`++isEmpty(self)++`]
+* {xref-Masks-complement-Masks-Mask-}[`++complement(m1)++`]
+* {xref-Masks-union-Masks-Mask-Masks-Mask-}[`++union(m1, m2)++`]
+* {xref-Masks-intersection-Masks-Mask-Masks-Mask-}[`++intersection(m1, m2)++`]
+* {xref-Masks-difference-Masks-Mask-Masks-Mask-}[`++difference(m1, m2)++`]
+* {xref-Masks-symmetricDifference-Masks-Mask-Masks-Mask-}[`++symmetricDifference(m1, m2)++`]
 
 --
 
