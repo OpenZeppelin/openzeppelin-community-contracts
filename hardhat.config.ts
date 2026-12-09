@@ -78,6 +78,7 @@ export default defineConfig({
       '@openzeppelin/contracts/access/manager/AccessManager.sol',
       '@openzeppelin/contracts/mocks/CallReceiverMock.sol',
       '@openzeppelin/contracts/mocks/account/AccountMock.sol',
+      '@openzeppelin/contracts/mocks/token/ERC20Mock.sol',
       '@openzeppelin/contracts/mocks/token/ERC20Reentrant.sol',
       '@openzeppelin/contracts/proxy/beacon/UpgradeableBeacon.sol',
       '@openzeppelin/contracts/token/ERC1155/ERC1155.sol',
