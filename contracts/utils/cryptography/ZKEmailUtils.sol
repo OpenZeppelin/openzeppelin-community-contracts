@@ -27,8 +27,8 @@ import {CommandUtils} from "@zk-email/email-tx-builder/src/libraries/CommandUtil
  *
  * NOTE: The `IDKIMRegistry` used by this library is zk-email's interface
  * (from the zk-email contracts package), not the ERC-7969 `IDKIMRegistry` implemented by this library's
- * {DKIMRegistry} contract. The two interfaces are not compatible, and passing an ERC-7969
- * registry here will revert on the validation call.
+ * {DKIMRegistry} contract. The two interfaces are not compatible, and passing a registry that
+ * implements only the ERC-7969 interface here will revert on the validation call.
  */
 library ZKEmailUtils {
     using CommandUtils for bytes[];
