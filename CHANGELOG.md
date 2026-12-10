@@ -1,3 +1,11 @@
+## 10-12-2026
+
+- `ERC3643IdentityRegistry`: Add an ERC-3643 identity registry that verifies a wallet against the required claim topics and trusted issuers, checking ERC-735 claims by default.
+- `ERC3643IdentityRegistryStorage`: Add an ERC-3643 identity registry storage writable by the identity registries bound to it.
+- `ERC3643TrustedIssuersRegistry`: Add an ERC-3643 trusted issuers registry indexing the issuers of each claim topic.
+- `ERC3643ClaimTopicsRegistry`: Add an ERC-3643 claim topics registry.
+- `IERC735`: Add the ERC-735 claim holder getter and the `IERC735ClaimIssuer` claim validity interface.
+
 ## 17-11-2026
 
 - Remove `IERC7540`, `IERC7575`, `ERC7540`, `ERC7540AdminDeposit`, `ERC7540AdminRedeem`, `ERC7540DelayDeposit`, `ERC7540DelayRedeem`, `ERC7540EpochDeposit`, `ERC7540EpochRedeem`, `ERC7540SyncDeposit` and `ERC7540SyncRedeem`. These contracts were migrated to `@openzeppelin/contracts` (OpenZeppelin/openzeppelin-contracts#6847).

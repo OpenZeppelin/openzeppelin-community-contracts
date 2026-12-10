@@ -7,12 +7,17 @@ NOTE: This document is better viewed at https://docs.openzeppelin.com/contracts/
 
 These interfaces are available as `.sol` files. These are useful to interact with third party contracts that implement them.
 
+- {IERC735}, {IERC735ClaimIssuer}: ERC-735 claim holder getter and the claim validity check of its issuers.
 - {IERC7786Attributes}: Standard attributes for ERC-7786 cross-chain messaging.
 - {IERC7913SignatureVerifier}
 - {IERC7943}: ERC-20 based interface for RWA tokens with account restrictions, asset freezing, and forced transfers.
 - {IERC7969} (`IDKIMRegistry`): Onchain DKIM public key registry interface for email-based authentication.
 
 == Detailed ABI
+
+{{IERC735}}
+
+{{IERC735ClaimIssuer}}
 
 {{IERC7786Attributes}}
 
