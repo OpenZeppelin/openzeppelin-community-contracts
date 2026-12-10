@@ -24,6 +24,11 @@ import {CommandUtils} from "@zk-email/email-tx-builder/src/libraries/CommandUtil
  * mechanism to ensure the email command matches the expected format and parameters.
  * * A https://docs.zk.email/architecture/zk-proofs#how-zk-email-uses-zero-knowledge-proofs[zero-knowledge proof] verification
  * mechanism to ensure the email was actually sent and received without revealing its contents. Defined by an `IGroth16Verifier` interface.
+ *
+ * NOTE: The `IDKIMRegistry` used by this library is zk-email's interface
+ * (from the zk-email contracts package), not the ERC-7969 `IDKIMRegistry` implemented by this library's
+ * {DKIMRegistry} contract. The two interfaces are not compatible, and passing an ERC-7969
+ * registry here will revert on the validation call.
  */
 library ZKEmailUtils {
     using CommandUtils for bytes[];

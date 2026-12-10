@@ -14,7 +14,10 @@ import {IDKIMRegistry} from "../../interfaces/IERC7969.sol";
  * The contract stores mappings of domain hashes to DKIM public key hashes, where:
  *
  * * Domain hash: keccak256 hash of the lowercase domain name
- * * Key hash: keccak256 hash of the DKIM public key
+ * * Key hash: a cryptographic hash of the DKIM public key. ERC-7969 allows any cryptographically
+ *   secure hash function (e.g. keccak256 or Poseidon), so the registered hash must match the one
+ *   expected by the verifier consuming this registry. In particular, ZK Email circuits expose a
+ *   Poseidon hash of the key, which a keccak256 hash will not match.
  *
  * Example of usage:
  *
