@@ -18,15 +18,6 @@ Set of extensions and utilities for tokens (e.g ERC-20, ERC-721, ERC-1155) and d
  * {ERC3643IdentityRegistryStorage}: ERC-3643 storage of the identity and country of each wallet, shared by the identity registries bound to it.
  * {ERC3643TrustedIssuersRegistry}: ERC-3643 registry of the claim issuers trusted by an identity registry and the claim topics each of them is trusted for.
  * {ERC3643ClaimTopicsRegistry}: ERC-3643 registry of the claim topics an identity must hold a valid claim for.
- * {ERC7540}: Implementation of ERC-7540 "Asynchronous ERC-4626 Tokenized Vaults", providing a base for vaults with asynchronous deposit and/or redemption flows.
- * {ERC7540AdminDeposit}: Admin-controlled (operator-triggered) fulfillment strategy for asynchronous deposits in ERC-7540 vaults.
- * {ERC7540AdminRedeem}: Admin-controlled (operator-triggered) fulfillment strategy for asynchronous redemptions in ERC-7540 vaults.
- * {ERC7540DelayDeposit}: Time-delay fulfillment strategy for asynchronous deposits, becoming permissionlessly claimable after a configurable waiting period.
- * {ERC7540DelayRedeem}: Time-delay fulfillment strategy for asynchronous redemptions, becoming permissionlessly claimable after a configurable waiting period.
- * {ERC7540SyncDeposit}: Module for enabling synchronous (ERC-4626) deposit flow in an ERC-7540 vault.
- * {ERC7540SyncRedeem}: Module for enabling synchronous (ERC-4626) redeem flow in an ERC-7540 vault.
- * {ERC7540EpochDeposit}: Epoch-based batch fulfillment strategy for asynchronous deposits, batching requests submitted in the same epoch and settling them at a single locked rate.
- * {ERC7540EpochRedeem}: Epoch-based batch fulfillment strategy for asynchronous redemptions, batching requests submitted in the same epoch and settling them at a single locked rate.
 
 == General
 
@@ -59,23 +50,3 @@ Set of extensions and utilities for tokens (e.g ERC-20, ERC-721, ERC-1155) and d
 {{ERC3643TrustedIssuersRegistry}}
 
 {{ERC3643ClaimTopicsRegistry}}
-
-== ERC7540
-
-{{ERC7540}}
-
-{{ERC7540AdminDeposit}}
-
-{{ERC7540AdminRedeem}}
-
-{{ERC7540DelayDeposit}}
-
-{{ERC7540DelayRedeem}}
-
-{{ERC7540SyncDeposit}}
-
-{{ERC7540SyncRedeem}}
-
-{{ERC7540EpochDeposit}}
-
-{{ERC7540EpochRedeem}}

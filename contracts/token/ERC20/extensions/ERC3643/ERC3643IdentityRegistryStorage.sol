@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 
-pragma solidity ^0.8.27;
+pragma solidity ^0.8.31;
 
 import {IERC3643Identity, IERC3643IdentityRegistryStorage} from "@openzeppelin/contracts/interfaces/IERC3643.sol";
 import {Context} from "@openzeppelin/contracts/utils/Context.sol";
