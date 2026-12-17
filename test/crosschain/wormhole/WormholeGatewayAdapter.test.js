@@ -1,17 +1,22 @@
-const { ethers } = require('hardhat');
-const { expect } = require('chai');
-const { loadFixture } = require('@nomicfoundation/hardhat-network-helpers');
-const { anyValue } = require('@nomicfoundation/hardhat-chai-matchers/withArgs');
-
-const ERC7786Attributes = require('../../helpers/erc7786attributes');
-const WormholeHelper = require('./WormholeHelper');
+import { network } from 'hardhat';
+import { expect } from 'chai';
+import { anyValue } from '@nomicfoundation/hardhat-ethers-chai-matchers/withArgs';
+import ERC7786Attributes from '../../helpers/erc7786attributes';
+import * as WormholeHelper from './WormholeHelper';
 
 const value = 1_000n;
+
+const connection = await network.create();
+const {
+  ethers,
+  helpers: { chain },
+  networkHelpers: { loadFixture },
+} = connection;
 
 async function fixture() {
   const [owner, sender, ...accounts] = await ethers.getSigners();
 
-  const { chain, wormholeChainId, wormhole, gatewayA, gatewayB } = await WormholeHelper.deploy(owner);
+  const { wormholeChainId, wormhole, gatewayA, gatewayB } = await WormholeHelper.deploy(connection, owner);
 
   const recipient = await ethers.deployContract('$ERC7786RecipientMock', [gatewayB]);
   const invalidRecipient = await ethers.deployContract('$ERC7786RecipientInvalidMock');
@@ -83,7 +88,7 @@ describe('WormholeGatewayAdapter', function () {
       .to.emit(this.gatewayA, 'MessageSent')
       .withArgs(sendId, erc7930Sender, erc7930Recipient, payload, value, attributes);
 
-    await expect(this.gatewayA.requestRelay(sendId, 100_000n, ethers.ZeroAddress))
+    await expect(this.gatewayA.requestRelay(sendId, 1_000_000n, ethers.ZeroAddress))
       .to.emit(this.gatewayA, 'MessageRelayed')
       .withArgs(sendId)
       .to.emit(this.recipient, 'MessageReceived')
@@ -94,7 +99,7 @@ describe('WormholeGatewayAdapter', function () {
     const erc7930Sender = this.chain.toErc7930(this.sender);
     const erc7930Recipient = this.chain.toErc7930(this.recipient);
     const payload = ethers.randomBytes(128);
-    const attributes = [ERC7786Attributes.encodeFunctionData('requestRelay', [value, 100_000n, ethers.ZeroAddress])];
+    const attributes = [ERC7786Attributes.encodeFunctionData('requestRelay', [value, 1_000_000n, ethers.ZeroAddress])];
     // const encoded = ethers.AbiCoder.defaultAbiCoder().encode(
     //   ['bytes32', 'string', 'string', 'bytes', 'bytes[]'],
     //   [sendId, getAddress(this.sender), getAddress(this.recipient), payload, attributes],
@@ -112,7 +117,7 @@ describe('WormholeGatewayAdapter', function () {
       .connect(this.sender)
       .sendMessage(this.chain.toErc7930(this.invalidRecipient), ethers.randomBytes(128), []);
 
-    await expect(this.gatewayA.requestRelay(sendId, 100_000n, ethers.ZeroAddress)).to.be.revertedWithCustomError(
+    await expect(this.gatewayA.requestRelay(sendId, 1_000_000n, ethers.ZeroAddress)).to.be.revertedWithCustomError(
       this.gatewayB,
       'RecipientExecutionFailed',
     );
@@ -123,11 +128,11 @@ describe('WormholeGatewayAdapter', function () {
       .connect(this.sender)
       .sendMessage(this.chain.toErc7930(this.accounts[0]), ethers.randomBytes(128), []);
 
-    await expect(this.gatewayA.requestRelay(sendId, 100_000n, ethers.ZeroAddress)).to.be.revertedWithoutReason();
+    await expect(this.gatewayA.requestRelay(sendId, 1_000_000n, ethers.ZeroAddress)).to.be.revertedWithoutReason();
   });
 
   it('invalid sendId', async function () {
-    await expect(this.gatewayA.requestRelay(sendId, 100_000n, ethers.ZeroAddress))
+    await expect(this.gatewayA.requestRelay(sendId, 1_000_000n, ethers.ZeroAddress))
       .to.be.revertedWithCustomError(this.gatewayA, 'InvalidSendId')
       .withArgs(sendId);
   });

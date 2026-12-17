@@ -1,38 +1,42 @@
 #!/usr/bin/env node
 
-const cp = require('child_process');
-const fs = require('fs');
-const path = require('path');
-const format = require('@openzeppelin/contracts/scripts/generate/format-lines');
+import fs from 'fs';
+import path from 'path';
+import prettier from 'prettier';
+import { Eta } from 'eta';
 
-function getVersion(path) {
-  try {
-    return fs.readFileSync(path, 'utf8').match(/\/\/ OpenZeppelin Community Contracts \(last updated v[^)]+\)/)[0];
-  } catch {
-    return null;
-  }
-}
+import * as context from './data.js';
 
-function generateFromTemplate(file, template, outputPrefix = '') {
-  const script = path.relative(path.join(__dirname, '../..'), __filename);
-  const input = path.join(path.dirname(script), template);
-  const output = path.join(outputPrefix, file);
-  const version = getVersion(output);
-  const content = format(
+const repoRoot = path.join(import.meta.dirname, '../..');
+const templatesDir = path.join(import.meta.dirname, 'templates');
+const eta = new Eta({ views: templatesDir, autoEscape: false, autoTrim: false, defaultExtension: '' });
+
+for (const [filepath, needsPrettier] of Object.entries({
+  'contracts/utils/structs/EnumerableSetExtended.sol': false,
+  'contracts/utils/structs/EnumerableMapExtended.sol': true,
+})) {
+  console.log(`Generating ${filepath}`);
+  const template = `${path.basename(filepath)}.eta`;
+  const input = path.relative(repoRoot, path.join(templatesDir, template));
+  const version =
+    fs.existsSync(filepath) &&
+    fs.readFileSync(filepath, 'utf8').match(/^\/\/ OpenZeppelin Contracts \(last updated v[^)]+\) \([^)]+\)$/m)?.[0];
+  const content = [
     '// SPDX-License-Identifier: MIT',
-    ...(version ? [version + ` (${file})`] : []),
+    ...(version ? [version] : []),
     `// This file was procedurally generated from ${input}.`,
     '',
-    require(template).trimEnd(),
-  );
-  fs.writeFileSync(output, content);
-  cp.execFileSync('prettier', ['--write', output]);
-}
+    eta.render(template, context),
+  ].join('\n');
 
-// Contracts
-for (const [file, template] of Object.entries({
-  'utils/structs/EnumerableSetExtended.sol': './templates/EnumerableSetExtended.js',
-  'utils/structs/EnumerableMapExtended.sol': './templates/EnumerableMapExtended.js',
-})) {
-  generateFromTemplate(file, template, './contracts/');
+  await (
+    needsPrettier
+      ? prettier
+          .resolveConfig(filepath)
+          .then(prettierConfig => prettier.format(content, { ...prettierConfig, filepath }))
+      : Promise.resolve(content)
+  ).then(formatted => {
+    fs.mkdirSync(path.dirname(filepath), { recursive: true });
+    fs.writeFileSync(filepath, formatted);
+  });
 }

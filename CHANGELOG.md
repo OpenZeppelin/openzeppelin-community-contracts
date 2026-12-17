@@ -1,6 +1,10 @@
-## 08-11-2026
+## 17-12-2026
 
 - `TimelockControllerEnumerable`: `operations(start, end)` and `operationsBatch(start, end)` return an empty array for an empty range instead of reverting, so `operations()` and `operationsBatch()` no longer revert when nothing is scheduled. An `end` past the number of entries now reverts with `InvalidIndexRange` instead of an array out-of-bounds panic.
+
+## 17-11-2026
+
+- Remove `IERC7540`, `IERC7575`, `ERC7540`, `ERC7540AdminDeposit`, `ERC7540AdminRedeem`, `ERC7540DelayDeposit`, `ERC7540DelayRedeem`, `ERC7540EpochDeposit`, `ERC7540EpochRedeem`, `ERC7540SyncDeposit` and `ERC7540SyncRedeem`. These contracts were migrated to `@openzeppelin/contracts` (OpenZeppelin/openzeppelin-contracts#6847).
 
 ## 04-11-2026
 
