@@ -3,8 +3,6 @@
 pragma solidity ^0.8.31;
 
 import {ERC4626} from "@openzeppelin/contracts/token/ERC20/extensions/ERC4626.sol";
-import {IERC20} from "@openzeppelin/contracts/token/ERC20/IERC20.sol";
-import {SafeERC20} from "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol";
 import {Math} from "@openzeppelin/contracts/utils/math/Math.sol";
 
 /// @dev ERC-4626 vault with entry/exit fees expressed in https://en.wikipedia.org/wiki/Basis_point[basis point (bp)].
@@ -40,7 +38,7 @@ abstract contract ERC4626Fees is ERC4626 {
         return assets - _feeOnTotal(assets, _exitFeeBasisPoints());
     }
 
-    /// @dev Send entry fee to {_entryFeeRecipient}. See {IERC4626-_deposit}.
+    /// @dev Send entry fee to {_entryFeeRecipient}. See {ERC4626-_deposit}.
     function _deposit(address caller, address receiver, uint256 assets, uint256 shares) internal virtual override {
         uint256 fee = _feeOnTotal(assets, _entryFeeBasisPoints());
         address recipient = _entryFeeRecipient();
@@ -48,11 +46,11 @@ abstract contract ERC4626Fees is ERC4626 {
         super._deposit(caller, receiver, assets, shares);
 
         if (fee > 0 && recipient != address(this)) {
-            SafeERC20.safeTransfer(IERC20(asset()), recipient, fee);
+            _transferOut(recipient, fee);
         }
     }
 
-    /// @dev Send exit fee to {_exitFeeRecipient}. See {IERC4626-_deposit}.
+    /// @dev Send exit fee to {_exitFeeRecipient}. See {ERC4626-_withdraw}.
     function _withdraw(
         address caller,
         address receiver,
@@ -63,11 +61,13 @@ abstract contract ERC4626Fees is ERC4626 {
         uint256 fee = _feeOnRaw(assets, _exitFeeBasisPoints());
         address recipient = _exitFeeRecipient();
 
-        super._withdraw(caller, receiver, owner, assets, shares);
-
+        // Pay the fee before sending the assets, so that `receiver` can only reenter once the vault is settled. The
+        // fee recipient gets control before the shares are burned, so it must be trusted not to reenter the vault.
         if (fee > 0 && recipient != address(this)) {
-            SafeERC20.safeTransfer(IERC20(asset()), recipient, fee);
+            _transferOut(recipient, fee);
         }
+
+        super._withdraw(caller, receiver, owner, assets, shares);
     }
 
     // === Fee configuration ===
